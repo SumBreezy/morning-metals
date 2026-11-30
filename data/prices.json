@@ -2,38 +2,38 @@
  {
   "group": "Precious & PGMs",
   "metal": "Gold",
-  "price": 3565.5,
+  "price": 3653.0,
   "unit": "$/oz",
-  "change_pct": -0.63,
-  "as_of": "2026-11-26",
-  "source": "Kitco Nov 26 close ~$3,565.50 (Kitco PM report 5:07pm EST: -$22.50 / -0.63%; Kitco 23:36 EST bid $3,632.60 / ask $3,634.60, +$67.10 vs that close); USAGOLD early Nov 26 $3,578.73; Fri Nov 27 early spot ~$3,650 (Swissquote via FinanceFeeds); % vs Nov 25 close $3,588"
+  "change_pct": 2.45,
+  "as_of": "2026-11-27",
+  "source": "Kitco PM report Nov 27 (4:46pm EST) ~$3,653.00, +$87.50 / +2.45% vs Nov 26 close $3,565.50; range $3,569.60-3,686.00; USAGOLD intraday $3,643-3,654; Kitco Mon Nov 30 1:41am EST bid $3,655.30"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Silver",
-  "price": 41.42,
+  "price": 43.62,
   "unit": "$/oz",
-  "change_pct": 0.34,
-  "as_of": "2026-11-26",
-  "source": "Kitco Nov 26 close ~$41.42 (Kitco PM report: +$0.136 / +0.33%; Kitco 23:36 EST bid $43.33 / ask $43.58, +$1.918); USAGOLD early Nov 26 $42.27; Fri Nov 27 early ~$44 (+6%); % vs Nov 25 close $41.28"
+  "change_pct": 5.32,
+  "as_of": "2026-11-27",
+  "source": "Kitco PM report Nov 27 (4:46pm EST) ~$43.62, +$2.205 / +5.32% vs Nov 26 close $41.42; range $41.63-44.69; USAGOLD intraday $43.75 (+5.66%); Kitco Mon Nov 30 1:41am EST bid $44.11"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Platinum",
-  "price": 1294.0,
+  "price": 1325.0,
   "unit": "$/oz",
-  "change_pct": 1.09,
-  "as_of": "2026-11-26",
-  "source": "Kitco Nov 26 close ~$1,294 (implied: Kitco 23:36 EST bid $1,335 / ask $1,345, +$41 / +3.17%); USAGOLD ticker $1,298.60; % vs Nov 25 close $1,280"
+  "change_pct": 2.4,
+  "as_of": "2026-11-27",
+  "source": "Kitco Nov 27 close ~$1,325 (implied: Kitco Mon Nov 30 1:41am EST bid $1,339 / ask $1,349, +$14 vs Friday close); USAGOLD Friday intraday $1,331.70 (+2.90%); % vs Nov 26 history row $1,294"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Palladium",
-  "price": 861.0,
+  "price": 878.0,
   "unit": "$/oz",
-  "change_pct": 1.77,
-  "as_of": "2026-11-26",
-  "source": "Kitco Nov 26 close ~$861 (implied: Kitco 23:36 EST bid $894 / ask $934, +$33 / +3.83%; wide spread); % vs Nov 25 close $846"
+  "change_pct": 1.97,
+  "as_of": "2026-11-27",
+  "source": "Kitco Nov 27 close ~$878 (implied: Kitco Mon Nov 30 1:41am EST bid $884 / ask $924, +$6 vs Friday close; Kitco opinion: high $907.75 then pulled back toward $877); USAGOLD Friday intraday $894.11 (+3.10%); % vs Nov 26 history row $861"
  },
  {
   "group": "Precious & PGMs",
@@ -41,89 +41,89 @@
   "price": 8650.0,
   "unit": "$/oz",
   "change_pct": 0.0,
-  "as_of": "2026-11-26",
-  "source": "Kitco midpoint: price page bid $7,950 / ask $9,350 stamped Nov 26, 2026 18:00 EST; rhodium chart page bid $8,150 / ask $9,150 (Nov 26 7:50am EST); both midpoints $8,650, unchanged. Johnson Matthey: platinum.matthey.com price tables and prices pages returned fetch errors, not used. Trading Economics $8,850 (Nov 26, flat). Umicore 10am price $8,800 (Nov 25; $8,850 Nov 24). Money Metals $9,450 (Nov 27 5:26am EST, unchanged). dailymetalprice.com fetch failed. % vs Nov 25 history row ($8,650)"
+  "as_of": "2026-11-27",
+  "source": "Kitco bid $7,950 / ask $9,350 midpoint $8,650 (quote stamped Sun Nov 29 18:00 EST, unchanged since Friday; day range $7,200-10,600), unchanged vs Nov 26 row. Johnson Matthey: platinum.matthey.com redirected to matthey.com homepage, no price tables found. Trading Economics rhodium not reached this run. dailymetalprice.com returned a client error. Umicore $8,800 (Nov 25, from yesterday's check)"
  },
  {
   "group": "Base metals",
   "metal": "Copper (COMEX)",
-  "price": 5.36,
+  "price": 5.64,
   "unit": "$/lb",
-  "change_pct": 0.37,
-  "as_of": "2026-11-26",
-  "source": "Trading Economics previous close $5.36 for Nov 26 (US futures closed for Thanksgiving, no CME settlement; last settle Nov 25 $5.3325); Fri Nov 27 trading ~$5.59-5.61 (+4.4%); % vs Nov 25 close $5.34"
+  "change_pct": 5.27,
+  "as_of": "2026-11-27",
+  "source": "Trading Economics Nov 27: copper up 5.27% to $5.6423/lb (vs Nov 26 $5.36); TE CFD Mon Nov 30 early ~$5.53; LME 3M Mon 0317 GMT $12,289 (+0.31%, Reuters via Business Recorder)"
  },
  {
   "group": "Base metals",
   "metal": "Copper (LME official)",
-  "price": 11965.0,
+  "price": 12311.5,
   "unit": "$/t",
-  "change_pct": 2.24,
-  "as_of": "2026-11-26",
-  "source": "LME official, Nov 26 (KME 'LME Officials' table dated 26.11.2026; Westmetall had not posted Nov 26 yet); 3-month settled $11,872 (+1.91%) after touching $11,682 (Le Private Banker); % vs Nov 25 official cash $11,703"
+  "change_pct": 2.9,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall): $12,311.50 vs $11,965 Nov 26; 3-month $12,330; stocks 338,325 t (+400); copper on track for worst month since 2011 (-13%, Reuters)"
  },
  {
   "group": "Base metals",
   "metal": "Aluminum (LME)",
-  "price": 2849.0,
+  "price": 2983.0,
   "unit": "$/t",
-  "change_pct": -8.7,
-  "as_of": "2026-11-25",
-  "source": "LME official cash, Nov 25 (Westmetall, from $3,120.50 Nov 24); 3-month $2,760, backwardation collapsed after LME cut its lending threshold to 30% from 50%; stocks 219,200 t (-1,150); 3M at a 13-month low | Nov 27 check: Nov 26 LME official cash not yet published (Westmetall latest Nov 25; KME table omits aluminium), so Nov 25 row kept; Nov 26 3-month closed ~$2,807.50-2,808.50 (SMM, Le Private Banker)"
+  "change_pct": 0.1,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall): $2,983 vs $2,980 Nov 26 (Nov 26 now published; was $2,849 Nov 25); 3-month $2,835.50; stocks 215,625 t (-1,025)"
  },
  {
   "group": "Base metals",
   "metal": "Zinc (LME)",
-  "price": 3646.0,
+  "price": 3677.0,
   "unit": "$/t",
-  "change_pct": 3.56,
-  "as_of": "2026-11-26",
-  "source": "LME official, Nov 26 (KME 'LME Officials' 26.11.2026); 3-month close ~$3,504.50 (+3.3%, Le Private Banker); % vs Nov 25 official cash $3,520.50"
+  "change_pct": 0.85,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall): $3,677 vs $3,646 Nov 26; 3-month $3,565; stocks 143,050 t (-275); WiseVoter: LME zinc closed +$51.5 at $3,563.5 (3M) on Dutch smelter shutdown"
  },
  {
   "group": "Base metals",
   "metal": "Nickel (LME)",
-  "price": 15665.0,
+  "price": 15745.0,
   "unit": "$/t",
-  "change_pct": 4.19,
-  "as_of": "2026-11-26",
-  "source": "LME official, Nov 26 (KME 'LME Officials' 26.11.2026); 3-month close ~$15,731 (+3.7%, Le Private Banker); % vs Nov 25 official cash $15,035"
+  "change_pct": 0.51,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall): $15,745 vs $15,665 Nov 26; 3-month $15,845; stocks 275,604 t (unchanged)"
  },
  {
   "group": "Base metals",
   "metal": "Tin (Shanghai spot)",
-  "price": 38425.0,
+  "price": 40275.0,
   "unit": "$/t",
-  "change_pct": 0.59,
-  "as_of": "2026-11-26",
-  "source": "LME official, Nov 26 (KME 'LME Officials' 26.11.2026), used as no SMM yuan spot found (same basis as prior rows); 3-month close ~$37,893 (Le Private Banker); TE Nov 25 $37,187; LME stocks at a 1-year low ~3,725-3,805 t; % vs Nov 25 official cash $38,200"
+  "change_pct": 4.81,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall), used as no SMM yuan spot in $/t (same basis as prior rows): $40,275 vs $38,425 Nov 26; 3-month $40,200; SMM #1 tin Nov 27 avg 307,200 yuan/t (+3,850); LME 3M traded up ~7% to $40,825 on Indonesia export-rule worries; stocks 3,680 t"
  },
  {
   "group": "Base metals",
   "metal": "Lead (LME spot)",
-  "price": 1844.0,
+  "price": 1840.0,
   "unit": "$/t",
-  "change_pct": 2.9,
-  "as_of": "2026-11-26",
-  "source": "LME official, Nov 26 (KME 'LME Officials' 26.11.2026); 3-month close ~$1,871 (+2.2%, Le Private Banker); % vs Nov 25 official cash $1,792"
+  "change_pct": -0.22,
+  "as_of": "2026-11-27",
+  "source": "LME official cash Nov 27 (Westmetall): $1,840 vs $1,844 Nov 26; 3-month $1,871; stocks 252,225 t (-1,600)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "US Midwest HRC steel",
-  "price": 1435.0,
+  "price": 1407.0,
   "unit": "$/st",
-  "change_pct": 0.28,
-  "as_of": "2026-11-26",
-  "source": "Trading Economics HRC Steel ticker Nov 26 $1,435 (+$5 / +0.35% vs its prior; TE HRC page itself stale, April); Nucor CSP $1,330/st (Nov 23); B.L. Duke cites Midwest HRC ~$1,355/st; % vs Nov 25 history row $1,430.93"
+  "change_pct": 0.3,
+  "as_of": "2026-11-27",
+  "source": "CME Midwest HRC front-month futures (HRC=F) $1,407/st, +0.3% day, Nov 27 10:36am CST (The Hedge Book, delayed Yahoo data); basis differs from prior TE ticker rows ($1,435 Nov 26); Nucor CSP $1,330/st (Nov 23)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "Iron ore (62% Fe)",
-  "price": 90.64,
+  "price": 90.69,
   "unit": "$/t",
-  "change_pct": -0.03,
-  "as_of": "2026-11-25",
-  "source": "Trading Economics (62% Fe CFR Tianjin) Nov 25 $90.64, -0.03% from $90.67; KORE 62% Fe Qingdao $89.2/t CFR Nov 20 (Kallanish via GMK Center); DCE hit 4-year low 647.5 yuan Nov 16 | Nov 27 check: Trading Economics still shows Nov 25 $90.64 as latest, row kept"
+  "change_pct": 0.06,
+  "as_of": "2026-11-27",
+  "source": "Trading Economics (62% Fe CFR) Nov 27 $90.69, +0.06% from $90.64; Dalian most-traded closed 663 yuan (+1.07%) Nov 26, 2-week high (Discovery Alert); KORE 62% Fe Qingdao $89.2 Nov 20"
  },
  {
   "group": "Steel & ferrous",
@@ -132,6 +132,6 @@
   "unit": "$/t",
   "change_pct": 3.04,
   "as_of": "2026-11-11",
-  "source": "GMK Center report published Nov 11: US-origin HMS 1&2 80:20 cargoes at $407/t CFR Turkey around end-Oct/early Nov, US exporters now asking $410; October deep-sea average $397 (-$4); % vs Oct 17 row ($395, Arab Iron and Steel Union) | Nov 17 check: no newer dated HMS 80:20 CFR Turkey price found (GMK Center news list, Argus), row kept. | Nov 20 check: no HMS 80:20 CFR Turkey price dated after Nov 11 found (SteelOrbis, GMK Center, SMM; Mysteel Nov 16 behind login), so Nov 11 row kept | Nov 23 check: still no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (GMK Center scrap tag, SteelOrbis hits were 2025), so Nov 11 row kept | Nov 24 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (GMK Center, SteelOrbis hits were 2025, SMM Nov 6 $395-398.50), so Nov 11 row kept | Nov 25 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SteelOrbis hits were Nov 2025, GMK Center, Fastmarkets paywalled), so Nov 11 row kept | Nov 26 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SMU Nov 22: US export market muted, last confirmed US cargo late Oct ~$398.50 CFR; Turkish mills buying sparingly from Europe), so Nov 11 row kept | Nov 27 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SMM Nov 6 $395-398.50 deep-sea for Dec shipment; SteelOrbis hits were Nov 2025; BigMint fetch failed), so Nov 11 row kept"
+  "source": "GMK Center report published Nov 11: US-origin HMS 1&2 80:20 cargoes at $407/t CFR Turkey around end-Oct/early Nov, US exporters now asking $410; October deep-sea average $397 (-$4); % vs Oct 17 row ($395, Arab Iron and Steel Union) | Nov 17 check: no newer dated HMS 80:20 CFR Turkey price found (GMK Center news list, Argus), row kept. | Nov 20 check: no HMS 80:20 CFR Turkey price dated after Nov 11 found (SteelOrbis, GMK Center, SMM; Mysteel Nov 16 behind login), so Nov 11 row kept | Nov 23 check: still no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (GMK Center scrap tag, SteelOrbis hits were 2025), so Nov 11 row kept | Nov 24 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (GMK Center, SteelOrbis hits were 2025, SMM Nov 6 $395-398.50), so Nov 11 row kept | Nov 25 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SteelOrbis hits were Nov 2025, GMK Center, Fastmarkets paywalled), so Nov 11 row kept | Nov 26 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SMU Nov 22: US export market muted, last confirmed US cargo late Oct ~$398.50 CFR; Turkish mills buying sparingly from Europe), so Nov 11 row kept | Nov 27 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SMM Nov 6 $395-398.50 deep-sea for Dec shipment; SteelOrbis hits were Nov 2025; BigMint fetch failed), so Nov 11 row kept | Nov 30 check: no HMS 80:20 CFR Turkey price dated after Nov 11, 2026 found (SMM Nov 6 $395-398.50 for mainly UK/N. European cargoes; BigMint pages returned errors), so Nov 11 row kept"
  }
 ]

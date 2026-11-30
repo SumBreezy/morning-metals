@@ -2,11 +2,11 @@
  {
   "rank": 1,
   "category": "Copper",
-  "headline": "LME copper rebounds more than 3% from an 11-month low",
-  "detail": "Short covering in thin holiday trade and a weaker dollar lifted copper Thursday; the LME official price rose to $11,965/t from $11,703. Analysts call it a bear-market bounce, with copper still about 20% below its September peak.",
-  "source": "FinScans",
-  "url": "https://finscans.com/news/2026/11/26/copper-rebounds-over-3-after-hitting-11-month-low-on-lme",
-  "date": "2026-11-26"
+  "headline": "LME copper ends week above $12,300 but heads for its worst month since 2011",
+  "detail": "The LME official cash price rose to $12,311.50/t Friday from $11,965, and three-month copper edged up again early Monday, yet it is still down about 13% for November. Margin calls from the stock selloff forced funds out of base metals, so yard copper bids remain well below October levels.",
+  "source": "Business Recorder (Reuters)",
+  "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
+  "date": "2026-11-30"
  },
  {
   "rank": 2,
@@ -20,8 +20,8 @@
  {
   "rank": 3,
   "category": "Copper",
-  "headline": "US copper futures jump above $5.50 a pound Friday",
-  "detail": "COMEX copper is trading near $5.59-5.61/lb early Friday, up over 4% from Wednesday's $5.33 settle, as tech stocks rally; US futures did not settle Thursday for Thanksgiving. Expect yard copper bids to firm if the bounce holds.",
+  "headline": "COMEX copper jumps 5.3% Friday to about $5.64 a pound",
+  "detail": "US copper futures surged with a tech-led stock rally and short covering after Thanksgiving, up from $5.36. If it holds, expect bare bright and #1 bids to firm this week.",
   "source": "Trading Economics",
   "url": "https://tradingeconomics.com/commodity/copper",
   "date": "2026-11-27"
@@ -37,42 +37,51 @@
  },
  {
   "rank": 5,
-  "category": "Fed & dollar",
-  "headline": "Hot core inflation all but locks in a December Fed hike",
-  "detail": "October core PCE rose to 3.3%, above forecasts and the highest in nearly three years, and futures price about 94-99% odds of a quarter-point hike at the Dec 8-9 meeting. Higher rates and a firmer dollar weigh on metals.",
-  "source": "FinScans",
-  "url": "https://finscans.com/news/2026/11/26/us-core-inflation-hits-33-as-markets-price-944-chance-of",
-  "date": "2026-11-25"
+  "category": "Gold & silver",
+  "headline": "Gold climbs above $3,650 and silver surges 5% Friday",
+  "detail": "Gold rose about 2.5% to $3,653 and silver 5.3% to $43.62 as Wall Street rebounded and bargain hunters stepped in after Wednesday's 15-month low. Silver at its best level in weeks helps silver-bearing scrap.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
+  "date": "2026-11-27"
  },
  {
   "rank": 6,
-  "category": "Gold & silver",
-  "headline": "Gold rebounds toward $3,650 and silver jumps 6% early Friday",
-  "detail": "Spot gold climbed about 2.3% to roughly $3,650 early Friday after Thursday's dip to about $3,567, and silver rose to around $44. Gold had touched a 15-month low of $3,446 on Wednesday.",
-  "source": "FinanceFeeds",
-  "url": "https://financefeeds.com/gold-price-today-3650-friday-rebound-from-15-month-low-silver-up-6-percent-bull-3742-bear-3567/",
+  "category": "Fed & dollar",
+  "headline": "Treasury yields jump toward 4.93% as markets bet on a December hike",
+  "detail": "The 10-year yield rose from about 4.85% Friday and futures still lean heavily toward a quarter-point Fed hike at the Dec 8-9 meeting after hot October inflation. Higher rates and a firmer dollar are the main headwind for metals.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
   "date": "2026-11-27"
  },
  {
   "rank": 7,
   "category": "PGMs & converters",
-  "headline": "Platinum and palladium climb 3-4% overnight",
-  "detail": "Kitco quotes late Thursday had platinum near $1,335-1,345 (+3%) and palladium near $894-934 (+4%) after Thursday closes around $1,294 and $861. Better PGM prices help catalytic converter values after a rough month.",
+  "headline": "Platinum and palladium extend their rebound Friday",
+  "detail": "Platinum closed near $1,325 (+2.4%) and palladium near $878 (+2%) after palladium briefly touched $908. Analysts call it a technical recovery, but it lifts catalytic converter values off their lows.",
   "source": "Kitco",
-  "url": "https://www.kitco.com/price/precious-metals",
-  "date": "2026-11-26"
+  "url": "https://www.kitco.com/opinion/2026-11-27/gold-and-palladium-comeback-meets-its-first-test",
+  "date": "2026-11-27"
  },
  {
   "rank": 8,
-  "category": "Aluminum & nickel",
-  "headline": "Nickel and zinc jump more than 3% as base metals bounce",
-  "detail": "Three-month nickel rose about 3.7% to $15,731/t and zinc about 3.3% Thursday, with lead and tin also higher. The LME official nickel price rose to $15,665/t from $15,035.",
-  "source": "Le Private Banker",
-  "url": "https://leprivatebanker.com/2026/11/27/copper-rebounds-from-an-11-month-low-as-tech-rally-and-short-covering-lift-industrial-metals",
+  "category": "Supply shocks",
+  "headline": "Tin jumps 5-7% on Indonesia export rule worries",
+  "detail": "Indonesia's proposals to require direct shipping from its own ports and take a share of export profits rattled a thin market; LME official tin rose to $40,275/t from $38,425. Stocks are near a one-year low at 3,680 t.",
+  "source": "Startup Fortune",
+  "url": "https://startupfortune.com/lme-tin-jumps-7-as-indonesias-export-plans-unsettle-a-thin-market/",
   "date": "2026-11-27"
  },
  {
   "rank": 9,
+  "category": "Supply shocks",
+  "headline": "Dutch zinc smelter shutdown lifts LME zinc",
+  "detail": "Zinc rose about 1.5% Friday on news of a smelter closure in the Netherlands, with LME official cash at $3,677/t, while Shanghai zinc fell. Less European refined supply supports zinc and die-cast scrap.",
+  "source": "WiseVoter",
+  "url": "https://wisevoter.com/world/2026/11/30/lme-zinc-rises-shanghai-futures-fall",
+  "date": "2026-11-30"
+ },
+ {
+  "rank": 10,
   "category": "Steel & iron ore",
   "headline": "Steel lead times stretch past 10 weeks for hot-rolled",
   "detail": "Average mill lead times now reach into mid-February and plate set another record, the longest waits for most sheet since 2021. Tight mills support strong scrap demand into December.",
@@ -81,16 +90,16 @@
   "date": "2026-11-25"
  },
  {
-  "rank": 10,
+  "rank": 11,
   "category": "Aluminum & nickel",
-  "headline": "LME aluminum squeeze eases after lending rule change",
-  "detail": "The LME cut the lending-rule trigger to 30% of available stocks from 50% and halved the wait for new smelter brands to six months, narrowing front-month spreads. Cash aluminum had fallen 8.7% on Wednesday as the squeeze broke.",
-  "source": "FinScans",
-  "url": "https://finscans.com/news/2026/11/25/lme-aluminium-squeeze-eases-as-lending-threshold-drops-to-30",
-  "date": "2026-11-25"
+  "headline": "Aluminum and nickel hold steady after midweek swings",
+  "detail": "LME official aluminum was $2,983/t Friday, little changed from Thursday after the squeeze broke, and nickel edged up to $15,745/t. Aluminum stocks slipped another 1,025 t to 215,625 t.",
+  "source": "Westmetall (LME data)",
+  "url": "https://www.westmetall.com/en/markdaten.php",
+  "date": "2026-11-27"
  },
  {
-  "rank": 11,
+  "rank": 12,
   "category": "Steel & iron ore",
   "headline": "Nucor lifts its hot-rolled coil price to $1,330 a ton",
   "detail": "Nucor raised its weekly consumer spot price $20 to $1,330/st, extending a long run of increases. Strong steel prices keep mills hungry for scrap.",
@@ -99,7 +108,52 @@
   "date": "2026-11-23"
  },
  {
-  "rank": 12,
+  "rank": 13,
+  "category": "China",
+  "headline": "Beijing's stock market support sparks a rebound",
+  "detail": "Chinese shares gained about $700 billion last week after Beijing pledged to boost state-backed buying, and Asian markets kept rising Monday. Better risk mood in China helped base metals bounce.",
+  "source": "Business Recorder (Reuters)",
+  "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
+  "date": "2026-11-30"
+ },
+ {
+  "rank": 14,
+  "category": "Steel & iron ore",
+  "headline": "Dalian iron ore climbs to a two-week high but mills are hurting",
+  "detail": "Dalian iron ore rose 1.1% to 663 yuan/t and 62% Fe was about $90.69 Friday, yet only about 10% of Chinese steelmakers were profitable, down from 38% a year ago. Weak Chinese mills mean cheap steel exports that compete with US product.",
+  "source": "Discovery Alert",
+  "url": "https://discoveryalert.com/news/iron-ore-price-lithium-hydroxide-futures-november-2026/",
+  "date": "2026-11-27"
+ },
+ {
+  "rank": 15,
+  "category": "Aluminum & nickel",
+  "headline": "LME aluminum squeeze eases after lending rule change",
+  "detail": "The LME cut the lending-rule trigger to 30% of available stocks from 50% and halved the wait for new smelter brands to six months, narrowing front-month spreads. Cash aluminum had fallen 8.7% on Wednesday as the squeeze broke.",
+  "source": "FinScans",
+  "url": "https://finscans.com/news/2026/11/25/lme-aluminium-squeeze-eases-as-lending-threshold-drops-to-30",
+  "date": "2026-11-25"
+ },
+ {
+  "rank": 16,
+  "category": "Fed & dollar",
+  "headline": "Hot core inflation all but locks in a December Fed hike",
+  "detail": "October core PCE rose to 3.3%, above forecasts and the highest in nearly three years, and futures price about 94-99% odds of a quarter-point hike at the Dec 8-9 meeting. Higher rates and a firmer dollar weigh on metals.",
+  "source": "FinScans",
+  "url": "https://finscans.com/news/2026/11/26/us-core-inflation-hits-33-as-markets-price-944-chance-of",
+  "date": "2026-11-25"
+ },
+ {
+  "rank": 17,
+  "category": "PGMs & converters",
+  "headline": "Rhodium stuck at $8,650 with very wide dealer quotes",
+  "detail": "Kitco's rhodium bid/ask of $7,950/$9,350 left the midpoint unchanged at $8,650 over the weekend. Wide spreads mean converter buyers are pricing rhodium cautiously.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/price/precious-metals",
+  "date": "2026-11-29"
+ },
+ {
+  "rank": 18,
   "category": "Tariffs & policy",
   "headline": "US proposes new tariffs on 14 economies over overproduction",
   "detail": "USTR proposed Section 301 tariffs of up to about 15-20% on China, the EU, Taiwan and others; comments are due Jan 5 and no start date is set. Broader trade fights add uncertainty for metal demand.",
@@ -108,7 +162,7 @@
   "date": "2026-11-26"
  },
  {
-  "rank": 13,
+  "rank": 19,
   "category": "Tariffs & policy",
   "headline": "US signals it may ease steel, aluminum and auto tariffs for Canada",
   "detail": "Trade chief Jamieson Greer said the US wants a deal that accommodates Canada on steel, aluminum and autos, which now face 25% Section 232 duties set to double in January. A deal would change cross-border metal flows into the Midwest.",
@@ -117,7 +171,7 @@
   "date": "2026-11-25"
  },
  {
-  "rank": 14,
+  "rank": 20,
   "category": "China",
   "headline": "China's industrial profits jump 20% in October",
   "detail": "Profits at Chinese industrial firms rose 20.1% year on year in October, the fastest in five months, led by electronics. Better factory earnings support metal demand, though property remains weak.",
@@ -126,7 +180,7 @@
   "date": "2026-11-26"
  },
  {
-  "rank": 15,
+  "rank": 21,
   "category": "China",
   "headline": "Chinese copper scrap dealers pull back as prices swing",
   "detail": "Shanghai copper fell about 3,600 yuan/t this week and secondary scrap quotes were cut about 6,000 yuan/t, so many suppliers held back material. Thin Chinese scrap flows can support copper cathode demand.",
@@ -135,7 +189,7 @@
   "date": "2026-11-27"
  },
  {
-  "rank": 16,
+  "rank": 22,
   "category": "Aluminum & nickel",
   "headline": "China aluminum stocks fall to a five-year seasonal low",
   "detail": "Chinese aluminum ingot inventories fell 18,000 t on the week, the lowest for this time of year in five years, while LME three-month aluminum closed near $2,808 Thursday. Low stocks limit downside after this week's slide.",
@@ -144,7 +198,7 @@
   "date": "2026-11-27"
  },
  {
-  "rank": 17,
+  "rank": 23,
   "category": "Autos",
   "headline": "Stellantis plans more European plant shutdowns",
   "detail": "Stellantis will pause plants in Mulhouse and Rennes for parts of December and January and cut about 500 temporary jobs at Sochaux, citing weak demand and Chinese competition. Fewer cars built means less steel, aluminum and PGM demand.",
@@ -153,7 +207,7 @@
   "date": "2026-11-27"
  },
  {
-  "rank": 18,
+  "rank": 24,
   "category": "Autos",
   "headline": "Cox sees November US auto sales at a 15.8 million pace",
   "detail": "Cox forecasts about 1.2 million new vehicles sold in November, down 7% from a year ago on fewer selling days, but the annual pace improves to 15.8 million from 15.5 million. Steady sales keep auto scrap and PGM demand stable.",
@@ -162,25 +216,16 @@
   "date": "2026-11-24"
  },
  {
-  "rank": 19,
-  "category": "PGMs & converters",
-  "headline": "Rhodium holds near $8,650 while dealer quotes stay wide",
-  "detail": "Kitco's rhodium bid/ask midpoint was unchanged at $8,650 Thursday, while Umicore's price eased to $8,800 on Nov 25 from $8,950 a week earlier. Softer rhodium trims catalytic converter values.",
-  "source": "Umicore",
-  "url": "https://pmm.umicore.com/en/prices/rhodium/",
-  "date": "2026-11-26"
- },
- {
-  "rank": 20,
+  "rank": 25,
   "category": "Gold & silver",
-  "headline": "Gold slipped Thursday as Fed hike bets held",
-  "detail": "In thin holiday trade, spot gold dipped about 0.6% to near $3,566 Thursday while silver edged up, with markets pricing a December rate hike and a firm dollar.",
+  "headline": "Wall Street turns slightly more bullish on gold before jobs data",
+  "detail": "Six of 15 analysts in Kitco's weekly survey expect higher gold after it bounced from a weekly low of $3,426; Main Street stays bearish. Friday's November jobs report is the next big test.",
   "source": "Kitco",
-  "url": "https://www.kitco.com/news/article/2026-11-26/gold-slips-silver-gains-fed-rate-hike-expectations-persist-holiday-trading",
-  "date": "2026-11-26"
+  "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600",
+  "date": "2026-11-27"
  },
  {
-  "rank": 21,
+  "rank": 26,
   "category": "Scrap",
   "headline": "Scrap expected to keep rising after lagging the steel rally",
   "detail": "Steel Market Update notes hot-rolled coil climbed sharply this year while busheling lagged, and scrap is now expected to firm on seasonal factors and tight supply. That points to a steady-to-higher December settle for prime and obsolete grades.",
@@ -189,7 +234,7 @@
   "date": "2026-11-24"
  },
  {
-  "rank": 22,
+  "rank": 27,
   "category": "Copper",
   "headline": "US copper premium turns to a discount and stockpiled metal heads back to China",
   "detail": "With LME copper about 20% below its September peak, the US price is now below London, so tariff-driven US stocks are being shipped out, mostly to China, where import premiums hit a record. That is bearish for domestic copper scrap spreads.",
@@ -198,7 +243,7 @@
   "date": "2026-11-24"
  },
  {
-  "rank": 23,
+  "rank": 28,
   "category": "China",
   "headline": "Vanke seeks a three-year delay on a bond payment as property stress deepens",
   "detail": "The developer wants to push back a 1.2 billion yuan payment due Dec 15, with its sales down nearly half. More property distress means less construction steel demand in the biggest metals market.",
@@ -207,7 +252,7 @@
   "date": "2026-11-26"
  },
  {
-  "rank": 24,
+  "rank": 29,
   "category": "Construction",
   "headline": "October new home sales jump 14% to the best pace of 2026",
   "detail": "Sales rose to a 701,000 annual pace as builders cut prices, though the Midwest is still down for the year. A modest lift for rebar, wire and HVAC copper demand.",
@@ -216,57 +261,12 @@
   "date": "2026-11-25"
  },
  {
-  "rank": 25,
+  "rank": 30,
   "category": "Construction",
   "headline": "Fed Beige Book says construction weakened while manufacturing grew modestly",
   "detail": "Most districts saw slight growth, but residential real estate and construction softened on high borrowing costs, and contacts named metals and tariffs as cost pressures. Mixed signal for steel and scrap demand.",
   "source": "Federal Reserve",
   "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm",
   "date": "2026-11-25"
- },
- {
-  "rank": 26,
-  "category": "Fed & dollar",
-  "headline": "Dollar holds near 103.75 as Treasury yields slip to a 3-month low",
-  "detail": "The dollar is off its recent 20-month high while the 10-year yield fell to about 4.80% on haven buying. A strong dollar still keeps pressure on dollar-priced metals.",
-  "source": "FinScans",
-  "url": "https://finscans.com/news/2026/11/26/us-dollar-index-stalls-at-10375-as-treasury-yields-drop-to",
-  "date": "2026-11-26"
- },
- {
-  "rank": 27,
-  "category": "Supply shocks",
-  "headline": "First Quantum accepts Panama's terms for talks on Cobre Panama",
-  "detail": "Formal talks on the mine, shut since 2023 and once about 1% of world copper supply, began Nov 23. A restart is still far off but raises the prospect of more copper later.",
-  "source": "Yahoo Finance (Reuters)",
-  "url": "https://ca.finance.yahoo.com/news/panama-says-first-quantum-accepts-191303491.html",
-  "date": "2026-11-23"
- },
- {
-  "rank": 28,
-  "category": "Supply shocks",
-  "headline": "Chinese zinc smelters restart after maintenance",
-  "detail": "Smelters in several provinces came back online, adding refined supply and pushing zinc lower even as mine supply stays tight. Adds pressure on zinc and die-cast scrap values.",
-  "source": "Investing.com India",
-  "url": "https://in.investing.com/news/commodities-news/zinc-prices-fall-as-smelter-restarts-across-china-boost-refined-metal-supplies-5726934",
-  "date": "2026-11-26"
- },
- {
-  "rank": 29,
-  "category": "Steel & iron ore",
-  "headline": "Iron ore stays near a four-year low",
-  "detail": "Chinese iron ore futures hit a four-year low in mid-November and 62% Fe sat near $89-91/t on weak steel output and high port stocks. Cheap ore helps blast furnaces compete with scrap-fed mills overseas.",
-  "source": "GMK Center",
-  "url": "https://gmk.center/en/news/iron-ore-futures-in-china-hit-a-four-year-low/",
-  "date": "2026-11-25"
- },
- {
-  "rank": 30,
-  "category": "Scrap",
-  "headline": "US scrap export market stays quiet as Turkish buying slows",
-  "detail": "The last confirmed US cargo to Turkey was in late October near $398.50/t CFR for HMS 80:20, and Turkish mills have since bought sparingly from Europe. Weak export demand removes a prop for obsolete grades.",
-  "source": "Steel Market Update",
-  "url": "https://www.steelmarketupdate.com/2026/11/22/us-ferrous-scrap-export-market-remains-muted/",
-  "date": "2026-11-22"
  }
 ]
