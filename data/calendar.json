@@ -1,100 +1,114 @@
 [
  {
-  "when": "Mon Nov 30, 8:45am CT",
-  "event": "Chicago Business Barometer / Chicago PMI (Nov)",
-  "why": "Regional Midwest factory gauge, closest macro read for Chicago-area metal demand.",
-  "source": "MNI Chicago PMI publication calendar (09:45 ET)",
-  "url": "https://www.mnimarkets.com/chicago-business-barometer-aka-chicago-pmi-publication-calendar"
- },
- {
-  "when": "Mon Nov 30, 7:45pm CT",
-  "event": "China Caixin manufacturing PMI (Nov; listed as confirmed)",
-  "why": "Private-sector China factory read, key for copper demand.",
-  "source": "FinanceCalendar (09:45 Beijing, Tue Dec 1)",
-  "url": "https://www.financecalendar.com/event/china-caixin-manufacturing-pmi-december-2026/"
+  "when": "Tue Dec 1, 9:00am CT",
+  "event": "ISM Manufacturing PMI (November)",
+  "why": "Read on US factory demand and the prices-paid gauge for metals; consensus near 55.",
+  "source": "ISM",
+  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
  },
  {
   "when": "Tue Dec 1, 9:00am CT",
-  "event": "ISM manufacturing PMI (Nov)",
-  "why": "Headline US factory gauge, including prices paid for metals.",
-  "source": "FinanceCalendar, status confirmed (10:00 ET)",
-  "url": "https://www.financecalendar.com/event/us-ism-manufacturing-pmi-december-2026/"
+  "event": "Construction Spending (October)",
+  "why": "September fell 1.9%; shows demand for rebar, structural steel, wire and aluminum.",
+  "source": "U.S. Census Bureau",
+  "url": "https://www.census.gov/construction/c30/release.html"
  },
  {
   "when": "Tue Dec 1, 9:00am CT",
-  "event": "Construction spending (Oct)",
-  "why": "Construction is a top end-use for steel and copper.",
-  "source": "Census economic indicator calendar (10:00 ET)",
-  "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
- },
- {
-  "when": "Tue Dec 1, 9:00am CT",
-  "event": "JOLTS job openings (Oct)",
-  "why": "Labor demand informs Fed path and dollar.",
-  "source": "BLS December 2026 release schedule (10:00 ET)",
+  "event": "JOLTS job openings (October)",
+  "why": "Labor-market input ahead of the Dec 9 Fed decision.",
+  "source": "BLS",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Tue Dec 1 - Wed Dec 2 (during the day)",
+  "event": "US November auto sales (automaker reports)",
+  "why": "Cox expects about 1.20M units and a 15.8M SAAR; signals auto output and prime scrap generation.",
+  "source": "Cox Automotive",
+  "url": "https://www.coxautoinc.com/insights/cox-automotive-forecast-november-2026-us-auto-sales-forecast/"
  },
  {
   "when": "Wed Dec 2, 7:15am CT",
-  "event": "ADP employment report (Nov)",
-  "why": "Private payroll preview ahead of the jobs report.",
-  "source": "FinanceCalendar, status confirmed (08:15 ET)",
-  "url": "https://www.financecalendar.com/event/us-adp-employment-report-december-2026/"
+  "event": "ADP private payrolls (November)",
+  "why": "Early read on jobs before Friday; consensus about 80K.",
+  "source": "Investing.com",
+  "url": "https://ca.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-4986218"
  },
  {
-  "when": "Wed Dec 2, 9:00am CT",
-  "event": "Metropolitan area employment and unemployment (Oct)",
-  "why": "Includes Chicago-metro and NW Indiana labor data.",
-  "source": "BLS December 2026 release schedule (10:00 ET)",
-  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
- },
- {
-  "when": "Thu Dec 3, 9:00am CT",
-  "event": "ISM services PMI (Nov)",
-  "why": "Broad economic momentum signal affecting rate and dollar expectations.",
-  "source": "Helious December calendar (10:00 ET)",
-  "url": "https://helious.io/calendar/2026-12"
+  "when": "Thu Dec 3, 7:30am CT",
+  "event": "Initial jobless claims",
+  "why": "Weekly labor data; a strong print adds to Fed hike odds.",
+  "source": "Investing.com",
+  "url": "https://ca.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-4986218"
  },
  {
   "when": "Thu Dec 3, 9:00am CT",
-  "event": "Factory orders full report (M3, Oct)",
-  "why": "Final read on durable and nondurable orders tied to metal demand.",
-  "source": "Census economic indicator calendar (10:00 ET)",
-  "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  "event": "ISM Services PMI (November)",
+  "why": "Services strength and price pressure feed the Fed outlook and the dollar.",
+  "source": "ISM",
+  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
  },
  {
   "when": "Fri Dec 4, 7:30am CT",
-  "event": "Employment Situation / nonfarm payrolls (Nov)",
-  "why": "Biggest monthly macro release; can swing the dollar and metals sharply ahead of the Dec 8-9 FOMC.",
-  "source": "BLS December 2026 release schedule (8:30 ET)",
+  "event": "Employment Situation / nonfarm payrolls (November)",
+  "why": "The last big data point before the FOMC; consensus about 90K jobs and 4.1% unemployment. Moves the dollar, yields and metals.",
+  "source": "BLS",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  },
  {
   "when": "Fri Dec 4, 9:00am CT",
-  "event": "Consumer sentiment (Dec)",
-  "why": "Consumer mood and inflation expectations feed Fed and dollar outlook.",
-  "source": "Helious December calendar (10:00 ET)",
-  "url": "https://helious.io/calendar/2026-12"
+  "event": "University of Michigan consumer sentiment (preliminary December)",
+  "why": "Consumer mood and inflation expectations affect big-ticket buying such as cars and homes.",
+  "source": "FinanceCalendar",
+  "url": "https://www.financecalendar.com/event/us-university-of-michigan-consumer-sentiment-december-2026/"
  },
  {
-  "when": "Mon Dec 7, 9:00am CT",
-  "event": "Quarterly Financial Report: manufacturing, mining and trade (Q3)",
-  "why": "Shows manufacturers' profits and spending, a read on metal-using industry health.",
-  "source": "Census economic indicator calendar (10:00 ET)",
-  "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  "when": "Mon Dec 7 (weekly)",
+  "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
+  "why": "Nucor is at $1,345/st and mills ran at 83.6% last week; both are direct signals for ferrous scrap demand.",
+  "source": "Steel Market Update",
+  "url": "https://www.steelmarketupdate.com/2026/11/30/nucor-raises-spot-hr-coil-to-1345-ton/"
  },
  {
   "when": "Tue Dec 8, 7:30am CT",
-  "event": "US international trade in goods and services (Oct)",
-  "why": "Shows metal and steel import/export flows after the tariff moves.",
-  "source": "Census economic indicator calendar (8:30 ET)",
-  "url": "https://www.census.gov/economic-indicators/calendar-listview-2026.html"
+  "event": "US trade balance (October)",
+  "why": "Shows import flows of metals and goods under the tariff regime.",
+  "source": "BEA",
+  "url": "https://bea.gov/news/2026/us-international-trade-goods-and-services-september-2026"
  },
  {
-  "when": "Tue Dec 8 - Wed Dec 9 (decision Wed 1:00pm CT)",
-  "event": "FOMC meeting and rate decision",
-  "why": "Futures price a December rate hike; the decision drives the dollar and metal prices.",
-  "source": "Federal Reserve FOMC calendar",
-  "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  "when": "Tue Dec 8, 7:30am CT",
+  "event": "Productivity and Costs, Q3 revised",
+  "why": "Unit labor costs are an inflation input for the Fed.",
+  "source": "BLS",
+  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Tue Dec 8, 7:30pm CT",
+  "event": "China CPI and PPI (November)",
+  "why": "Chinese factory-gate prices show industrial demand and deflation pressure for metals. NBS lists 9:30am Beijing time on Dec 9, a preliminary date.",
+  "source": "National Bureau of Statistics of China",
+  "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+ },
+ {
+  "when": "Around Dec 7-9 (exact date not confirmed)",
+  "event": "China trade data (November), including copper, ore and steel imports and exports",
+  "why": "Chinese copper and iron ore imports and steel exports drive global prices. October data came out around Nov 10.",
+  "source": "Mitrade",
+  "url": "https://www.mitrade.com/insights/news/live-news/article-6-2243540-20261110"
+ },
+ {
+  "when": "Tue-Wed Dec 8-9; decision Wed Dec 9, 1:00pm CT; press conference 1:30pm CT",
+  "event": "FOMC meeting",
+  "why": "A 25bp hike to 4.00-4.25% is fully priced. Guidance on further hikes will move the dollar, copper and gold.",
+  "source": "Federal Reserve",
+  "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+ },
+ {
+  "when": "Thu Dec 10, 7:30am CT",
+  "event": "Consumer Price Index (November)",
+  "why": "The first inflation read after the Fed decision; it sets expectations for a January hike.",
+  "source": "BLS",
+  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  }
 ]
