@@ -4,7 +4,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Bare bright copper",
-  "price": 4.42,
+  "price": 4.52,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -14,7 +14,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 copper",
-  "price": 4.35,
+  "price": 4.45,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -24,7 +24,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#2 copper",
-  "price": 4.05,
+  "price": 4.15,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -34,16 +34,6 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Sheet copper",
-  "price": 3.95,
-  "unit": "$/lb",
-  "as_of": "",
-  "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
- },
- {
-  "yard": "Big Daddy Scrap",
-  "area": "Chicago Heights",
-  "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
-  "material": "Buss bar",
   "price": 4.05,
   "unit": "$/lb",
   "as_of": "",
@@ -53,8 +43,18 @@
   "yard": "Big Daddy Scrap",
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
+  "material": "Buss bar",
+  "price": 4.15,
+  "unit": "$/lb",
+  "as_of": "",
+  "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
+ },
+ {
+  "yard": "Big Daddy Scrap",
+  "area": "Chicago Heights",
+  "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 insulated wire (90%)",
-  "price": 3.67,
+  "price": 3.76,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -64,7 +64,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 insulated wire (80%)",
-  "price": 3.19,
+  "price": 3.27,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -74,7 +74,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Romex",
-  "price": 2.34,
+  "price": 2.4,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -84,7 +84,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Wire harness",
-  "price": 1.49,
+  "price": 1.53,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -275,7 +275,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "Tin coated copper",
-  "price": 4.05,
+  "price": 4.15,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -285,7 +285,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "#1 house wire",
-  "price": 2.86,
+  "price": 2.93,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -295,7 +295,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "#2 insulated wire (60%)",
-  "price": 2.18,
+  "price": 2.24,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -445,7 +445,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "Heliax wire",
-  "price": 1.91,
+  "price": 1.97,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -564,9 +564,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Bare bright copper",
-  "price": 4.36,
+  "price": 4.35,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -574,9 +574,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 copper",
-  "price": 4.24,
+  "price": 4.21,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -584,9 +584,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#2 copper",
-  "price": 3.78,
+  "price": 3.77,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -594,9 +594,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 insulated wire",
-  "price": 2.63,
+  "price": 2.62,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -606,7 +606,7 @@
   "material": "Yellow brass",
   "price": 2.53,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -614,9 +614,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Red brass",
-  "price": 3.2,
+  "price": 3.19,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -626,7 +626,7 @@
   "material": "Aluminum wheels",
   "price": 0.94,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -636,7 +636,7 @@
   "material": "Cast aluminum",
   "price": 0.38,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -646,7 +646,7 @@
   "material": "Aluminum cans",
   "price": 0.53,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -656,7 +656,7 @@
   "material": "304 stainless",
   "price": 0.32,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -664,9 +664,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Car batteries",
-  "price": 0.23,
+  "price": 0.22,
   "unit": "$/lb",
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-01",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -686,7 +686,7 @@
   "material": "Heavy steel",
   "price": 0.11,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -696,7 +696,7 @@
   "material": "Sheet iron",
   "price": 0.14,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -704,9 +704,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Copper radiators",
-  "price": 1.24,
+  "price": 1.23,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -716,7 +716,7 @@
   "material": "Aluminum extrusions",
   "price": 0.59,
   "unit": "$/lb",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -733,80 +733,20 @@
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Al/Cu Radiators /Fe",
-  "price": 2.4,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Al/Cu Radiators",
-  "price": 2.6,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Breakage",
-  "price": 0.15,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
   "material": "Aluminum Cans",
   "price": 0.6,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Aluminum Car Rims",
-  "price": 0.95,
+  "material": "Aluminum Old Sheet Clean",
+  "price": 0.45,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Radiators /Fe",
-  "price": 0.3,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Radiators",
-  "price": 0.6,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum",
-  "price": 0.6,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -854,19 +794,19 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "#1 Copper",
-  "price": 4.4,
+  "price": 4.15,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "#1 Copper Tube",
-  "price": 4.4,
+  "material": "#1 Insulated Copper Wire",
+  "price": 2.0,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -874,69 +814,19 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "#2 Copper",
-  "price": 4.3,
+  "price": 4.0,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Bare Bright Copper",
-  "price": 4.5,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Copper Radiators",
-  "price": 2.2,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Copper Radiators (Dirty)",
+  "material": "#2 Insulated Copper Wire",
   "price": 1.3,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Copper Sheet",
-  "price": 4.3,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Harness Wire",
-  "price": 1.4,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Xmas Lights",
-  "price": 0.4,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -1004,19 +894,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "304 Stainless Steel",
-  "price": 0.35,
+  "price": 0.3,
   "unit": "$/lb",
-  "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Magnetic Stainless Steel",
-  "price": 0.15,
-  "unit": "$/lb",
-  "as_of": "2026-10-23",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -1076,7 +956,7 @@
   "material": "Shred/Tin",
   "price": 175,
   "unit": "$/ton",
-  "as_of": "2026-10-02",
+  "as_of": "2026-11-12",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {

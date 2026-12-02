@@ -1,33 +1,5 @@
 [
  {
-  "when": "Tue Dec 1, 9:00am CT",
-  "event": "ISM Manufacturing PMI (November)",
-  "why": "Read on US factory demand and the prices-paid gauge for metals; consensus near 55.",
-  "source": "ISM",
-  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
- },
- {
-  "when": "Tue Dec 1, 9:00am CT",
-  "event": "Construction Spending (October)",
-  "why": "September fell 1.9%; shows demand for rebar, structural steel, wire and aluminum.",
-  "source": "U.S. Census Bureau",
-  "url": "https://www.census.gov/construction/c30/release.html"
- },
- {
-  "when": "Tue Dec 1, 9:00am CT",
-  "event": "JOLTS job openings (October)",
-  "why": "Labor-market input ahead of the Dec 9 Fed decision.",
-  "source": "BLS",
-  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
- },
- {
-  "when": "Tue Dec 1 - Wed Dec 2 (during the day)",
-  "event": "US November auto sales (automaker reports)",
-  "why": "Cox expects about 1.20M units and a 15.8M SAAR; signals auto output and prime scrap generation.",
-  "source": "Cox Automotive",
-  "url": "https://www.coxautoinc.com/insights/cox-automotive-forecast-november-2026-us-auto-sales-forecast/"
- },
- {
   "when": "Wed Dec 2, 7:15am CT",
   "event": "ADP private payrolls (November)",
   "why": "Early read on jobs before Friday; consensus about 80K.",
