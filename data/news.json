@@ -10,6 +10,15 @@
  },
  {
   "rank": 2,
+  "category": "Copper",
+  "headline": "Copper slips back under $5.50 as tech stocks sell off",
+  "detail": "COMEX copper fell more than 2% to about $5.49 a pound early Friday, giving back Thursday's gain, after reports that OpenAI would miss a revenue target hit AI-linked stocks. AI and data-center demand has become a big driver of copper sentiment, so tech swings now move scrap copper bids too.",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/commodity/copper",
+  "date": "2026-12-04"
+ },
+ {
+  "rank": 3,
   "category": "Steel & iron ore",
   "headline": "Nucor lifts hot-rolled coil spot price to $1,345 a ton",
   "detail": "Nucor raised its weekly HRC spot price by $15 to $1,345 per short ton, with lead times of three to five weeks. It has held or raised the price every week since late August 2025, up $470 over that stretch, which keeps mill demand for scrap strong.",
@@ -18,7 +27,25 @@
   "date": "2026-11-30"
  },
  {
-  "rank": 3,
+  "rank": 4,
+  "category": "Gold & silver",
+  "headline": "Gold jumps about $73 and silver rises 3% on soft services hiring",
+  "detail": "Spot gold rose about 2% to roughly $3,733 an ounce and silver gained 3.2% to about $45.81 late Thursday as weak services hiring offset solid growth data. Both gave back part of the move in overnight trading ahead of Friday's jobs report.",
+  "source": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
+  "date": "2026-12-03"
+ },
+ {
+  "rank": 5,
+  "category": "Supply shocks",
+  "headline": "LME zinc cash price drops 5% days after Nyrstar's smelter halt",
+  "detail": "The LME official cash zinc price fell to $3,525.50 a ton on Dec 3 from $3,711, and the three-month price slipped about 2%, as the tight nearby market eased. Nyrstar's 315,000-ton Budel smelter has been shut since Nov 30, so supply worries remain for galvanizers.",
+  "source": "Westmetall (LME data)",
+  "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash",
+  "date": "2026-12-03"
+ },
+ {
+  "rank": 6,
   "category": "Steel & iron ore",
   "headline": "US hot-rolled coil index tops $1,400 a ton for the first time since 2022",
   "detail": "SMU's HRC assessment averaged $1,405 per short ton, up $10 on the week and $100 from early November, and most survey respondents expect prices to keep rising into March or later. Strong sheet prices support mill margins and prime scrap bids.",
@@ -27,7 +54,7 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 4,
+  "rank": 7,
   "category": "Copper",
   "headline": "Copper rises a third day as China supply stays tight",
   "detail": "LME three-month copper rose 1.2% to about $12,510 a ton early Dec 3, and Shanghai gained 1.7%. The Yangshan import premium is near $405, up from $138 six weeks ago, as metal keeps flowing to the US ahead of a possible refined-copper tariff.",
@@ -36,16 +63,16 @@
   "date": "2026-12-03"
  },
  {
-  "rank": 5,
-  "category": "Fed & dollar",
-  "headline": "Dollar near 21-month high as a December Fed hike is all but priced in",
-  "detail": "The dollar index held near 104.7, and the 10-year Treasury yield hit a two-week high of 5.076%. A quarter-point hike at the Dec. 8-9 meeting is largely priced in, which weighs on dollar-priced metals.",
-  "source": "Kitco (Reuters wire)",
-  "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus",
-  "date": "2026-12-02"
+  "rank": 8,
+  "category": "PGMs & converters",
+  "headline": "Platinum and palladium give back gains overnight",
+  "detail": "Platinum was down about 3.8% near $1,308 and palladium down about 2% near $913 in early Friday trading after both rose Thursday. The swings show converter values are still moving day to day, so cat buyers may keep their quotes cautious.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/price/precious-metals",
+  "date": "2026-12-04"
  },
  {
-  "rank": 6,
+  "rank": 9,
   "category": "PGMs & converters",
   "headline": "Palladium jumps nearly 8% and platinum gains",
   "detail": "Palladium rose about 7.9% on Dec. 2 and traded near $970 the next morning, while platinum gained about 2%. Weak ADP jobs data and short covering drove the move, which lifts what catalytic converters are worth.",
@@ -54,7 +81,16 @@
   "date": "2026-12-03"
  },
  {
-  "rank": 7,
+  "rank": 10,
+  "category": "Fed & dollar",
+  "headline": "Jobless claims fall to 181,000 ahead of Friday's payrolls",
+  "detail": "Weekly jobless claims dropped to 181,000, a sign layoffs remain low, and futures still price a quarter-point Fed hike at the Dec 8-9 meeting. The 10-year yield above 5% and a firm dollar remain headwinds for metals.",
+  "source": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am",
+  "date": "2026-12-03"
+ },
+ {
+  "rank": 11,
   "category": "Scrap",
   "headline": "Copper scrap market seized up during November's price crash",
   "detail": "As LME copper fell about 20% in four weeks, big Chinese scrap traders stopped quoting, and the cathode-to-scrap spread briefly fell below RMB 300 a ton against a normal RMB 1,700-1,800. China now takes only 2.7% of US copper scrap exports, so US export flows have moved to Thailand, Canada, Japan, South Korea and India.",
@@ -63,16 +99,7 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 8,
-  "category": "Copper",
-  "headline": "Copper bounces after its worst month since 2011",
-  "detail": "Copper fell almost 15% in November, its steepest monthly drop since 2011, then rebounded on a weaker dollar and better risk appetite. ING expects tight supply and grid and data-center demand to support prices through 2027.",
-  "source": "FinScans",
-  "url": "https://finscans.com/news/2026/12/02/copper-rebounds-after-15-november-drop-as-ing-forecasts",
-  "date": "2026-12-02"
- },
- {
-  "rank": 9,
+  "rank": 12,
   "category": "Steel & iron ore",
   "headline": "Gary council approves US Steel deal backing $3 billion Gary Works upgrade",
   "detail": "Gary's city council voted 7-1 for a tax-increment deal with U.S. Steel tied to Nippon Steel's $3 billion investment at Gary Works. A big mill upgrade next door supports long-term steel and scrap demand in the region.",
@@ -81,25 +108,16 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 10,
-  "category": "Gold & silver",
-  "headline": "Gold gains about $54 and silver jumps more than 3%",
-  "detail": "Gold rose 1.5% to about $3,660 an ounce and silver rose 3.2% to about $44.40 late Dec. 2, despite a 10-year yield near 5.06%. Futures still price roughly a 91.5% chance of a Fed hike next week.",
-  "source": "Kitco News",
-  "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
-  "date": "2026-12-02"
+  "rank": 13,
+  "category": "Copper",
+  "headline": "Chinese buying lifted copper above $5.60 on Thursday",
+  "detail": "Copper futures rose above $5.60 a pound, their highest in more than a week, on strong Chinese buying and firm Yangshan import premiums. Tight Chinese stocks keep supporting prices even as US exchange stocks top 1 million tons.",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/commodity/copper",
+  "date": "2026-12-03"
  },
  {
-  "rank": 11,
-  "category": "Supply shocks",
-  "headline": "Chile's copper output falls again in October",
-  "detail": "Chile mined 425,533 tonnes of copper in October, down 7.2% from a year earlier, and Cochilco expects 2026 output of about 4.94 million tonnes, down 8.4%. Weak supply from the top producer keeps a floor under copper prices.",
-  "source": "Shanghai Metals Market",
-  "url": "https://news.metal.com/newscontent/WX45S4QAD6LCPL2AWTKOT7BA6MOYGKE4DXCRKOA-chiles-october-mine-copper-output-falls-72-to-425533-tonnes",
-  "date": "2026-12-02"
- },
- {
-  "rank": 12,
+  "rank": 14,
   "category": "Tariffs & policy",
   "headline": "USTR proposes overcapacity tariffs of up to 35% on 14 economies",
   "detail": "Under Section 301, USTR proposed tariffs of up to 15-35% on goods from partners including China, the EU, Japan, South Korea and Vietnam. Comments are due Jan. 5 with a hearing on Jan. 25, so new duties could start early next year.",
@@ -108,7 +126,16 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 13,
+  "rank": 15,
+  "category": "Supply shocks",
+  "headline": "Chile's copper output falls again in October",
+  "detail": "Chile mined 425,533 tonnes of copper in October, down 7.2% from a year earlier, and Cochilco expects 2026 output of about 4.94 million tonnes, down 8.4%. Weak supply from the top producer keeps a floor under copper prices.",
+  "source": "Shanghai Metals Market",
+  "url": "https://news.metal.com/newscontent/WX45S4QAD6LCPL2AWTKOT7BA6MOYGKE4DXCRKOA-chiles-october-mine-copper-output-falls-72-to-425533-tonnes",
+  "date": "2026-12-02"
+ },
+ {
+  "rank": 16,
   "category": "Aluminum & nickel",
   "headline": "LME aluminum bounces off a 13-month low after the exchange eases a squeeze",
   "detail": "London aluminum rose to about $2,870 a ton after the LME tightened short-term lending rules to ease a squeeze. Restarting Gulf capacity and record Chinese output are weighing on the market.",
@@ -117,7 +144,16 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 14,
+  "rank": 17,
+  "category": "Autos",
+  "headline": "Nissan to end Altima production at its Mississippi plant in 2028",
+  "detail": "Nissan plans to stop building the Altima sedan at its Canton plant in 2028, while Honda plans to drop gas-only CR-V, Accord and Passport models for a mostly hybrid US lineup. Fewer sedans and more hybrids shift what auto plants buy in steel, aluminum and copper.",
+  "source": "MarkLines",
+  "url": "https://www.marklines.com/en/e-newsletter/latest-contents-20261203",
+  "date": "2026-12-03"
+ },
+ {
+  "rank": 18,
   "category": "Autos",
   "headline": "November US auto sales mostly fall as affordability bites",
   "detail": "Ford sales fell 8.9%, with its EV sales down 72.5%, Toyota fell 8.1% and Hyundai fell 11%, while Honda, Kia and Subaru posted small gains. Weaker auto output means less prime industrial scrap and lower demand for auto sheet.",
@@ -126,25 +162,7 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 15,
-  "category": "Fed & dollar",
-  "headline": "ADP shows only 76,000 private jobs in November",
-  "detail": "Private payrolls rose 76,000, just under the roughly 80,000 expected, and October was revised down to 67,000. The soft number helped metals rally ahead of Friday's official jobs report.",
-  "source": "Kitco News",
-  "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued",
-  "date": "2026-12-02"
- },
- {
-  "rank": 16,
-  "category": "Supply shocks",
-  "headline": "Nyrstar halts its big Dutch zinc smelter",
-  "detail": "Nyrstar stopped production at its 315,000-ton-a-year Budel smelter from Nov. 30, citing energy costs, and gave no restart date. Less zinc supply raises costs for galvanized steel.",
-  "source": "ChemAnalyst",
-  "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/nyrstar-halts-budel-zinc-smelter-removing-315000t-45731",
-  "date": "2026-12-02"
- },
- {
-  "rank": 17,
+  "rank": 19,
   "category": "Aluminum & nickel",
   "headline": "Indonesia plans a deep cut to its 2027 nickel ore quota",
   "detail": "Indonesia plans a 2027 nickel ore quota of 225-250 million tonnes, down from 260-270 million this year, to fight a global surplus. It wants LME nickel back at $18,000-19,000 a ton, which would help nickel and stainless scrap.",
@@ -153,7 +171,7 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 18,
+  "rank": 20,
   "category": "Fed & dollar",
   "headline": "ISM factory index holds at 55.4 as price pressure eases",
   "detail": "The ISM manufacturing PMI was 55.4 in November, near a four-year high, with new orders up to 56.9. The prices index fell 5 points to 70.2, and ISM said steel and aluminum prices are still pushing costs up.",
@@ -162,7 +180,7 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 19,
+  "rank": 21,
   "category": "Tariffs & policy",
   "headline": "US-EU trade deal strained as US steel duties reach 50%",
   "detail": "US duties of up to 50% on some steel and aluminum products, plus a proposed extra tariff on EU goods, are testing last year's trade deal. EU steel exports to the US have fallen 34%, and EU countermeasures are still on hold.",
@@ -171,16 +189,16 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 20,
-  "category": "China",
-  "headline": "China's official factory PMI stays in contraction at 49.4",
-  "detail": "China's official manufacturing PMI edged up to 49.4 in November, still below 50, though the production index returned to growth at 50.5. Weak Chinese factory demand limits support for copper and steel.",
-  "source": "CGTN",
-  "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html",
-  "date": "2026-11-30"
+  "rank": 22,
+  "category": "Construction",
+  "headline": "Freddie Mac 30-year mortgage rate holds at 7.21%",
+  "detail": "The average 30-year fixed rate was 7.21% this week, unchanged from last week and up from 6.19% a year ago. Rates above 7% keep a lid on homebuilding and demand for rebar, wire and building metals.",
+  "source": "Freddie Mac (GlobeNewswire)",
+  "url": "https://www.globenewswire.com/news-release/2026/12/03/3415130/0/en/mortgage-rates-hold-steady-at-7-21.html",
+  "date": "2026-12-03"
  },
  {
-  "rank": 21,
+  "rank": 23,
   "category": "Construction",
   "headline": "US construction spending rebounds 1.7% in October",
   "detail": "October construction spending rose 1.7%, beating forecasts, but was down 1.1% from a year earlier, with home renovations doing most of the lifting. Uneven building activity means mixed demand for rebar and structural steel.",
@@ -189,7 +207,16 @@
   "date": "2026-12-01"
  },
  {
-  "rank": 22,
+  "rank": 24,
+  "category": "China",
+  "headline": "China's official factory PMI stays in contraction at 49.4",
+  "detail": "China's official manufacturing PMI edged up to 49.4 in November, still below 50, though the production index returned to growth at 50.5. Weak Chinese factory demand limits support for copper and steel.",
+  "source": "CGTN",
+  "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html",
+  "date": "2026-11-30"
+ },
+ {
+  "rank": 25,
   "category": "Supply shocks",
   "headline": "Gulf aluminum smelter back to 75% after missile damage",
   "detail": "Emirates Global Aluminium has restarted 987 of 1,262 pots at its Al Taweelah smelter, shut by Iranian strikes in March, and expects full output in early 2027. Returning supply is a headwind for aluminum prices and premiums.",
@@ -198,7 +225,7 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 23,
+  "rank": 26,
   "category": "China",
   "headline": "Iron ore steadies while Chinese hot metal output slips",
   "detail": "Dalian iron ore touched 668 yuan a ton and then traded sideways. Daily hot metal output fell to about 2.34 million tons as environmental curbs and maintenance cut steelmaking in northern China.",
@@ -207,7 +234,7 @@
   "date": "2026-11-27"
  },
  {
-  "rank": 24,
+  "rank": 27,
   "category": "PGMs & converters",
   "headline": "Thieves take catalytic converters from dozens of Dayton transit buses",
   "detail": "An organized group stripped converters from most of Dayton RTA's small Connect buses on Thanksgiving morning. It shows converter theft is still active and keeps scrutiny on core buyers in the Midwest.",
@@ -216,7 +243,7 @@
   "date": "2026-11-27"
  },
  {
-  "rank": 25,
+  "rank": 28,
   "category": "Gold & silver",
   "headline": "Analysts warn gold could slide toward the low $3,000s",
   "detail": "After gold's worst month since 2016, a FOREX.com analyst said a continued dollar rally could push it into the low $3,000s, with $3,500 as key support. Markets also price another Fed hike in January.",
@@ -225,16 +252,7 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 26,
-  "category": "Construction",
-  "headline": "30-year mortgage rate climbs to about 7.26%",
-  "detail": "The average 30-year fixed rate rose to about 7.26%, up roughly 13 basis points in a week, and Zillow sees rates above 7% until at least mid-2027. High borrowing costs hold back homebuilding and demand for building metals.",
-  "source": "Fortune",
-  "url": "https://fortune.com/article/current-mortgage-rates-12-02-2026/",
-  "date": "2026-12-02"
- },
- {
-  "rank": 27,
+  "rank": 29,
   "category": "Autos",
   "headline": "Ford to end car production in Germany, cutting 2,300 jobs",
   "detail": "Ford will stop building cars at its Cologne EV plant in mid-2028 and expects up to $2.2 billion in charges, citing costs and Chinese competition. Automakers cutting EV capacity tempers demand for copper and aluminum.",
@@ -243,7 +261,7 @@
   "date": "2026-12-02"
  },
  {
-  "rank": 28,
+  "rank": 30,
   "category": "China",
   "headline": "China's private factory PMI eases to 51.6",
   "detail": "The RatingDog manufacturing PMI fell to 51.6 in November from 52.0 but beat the 51.5 forecast. Growth in private Chinese factories gives modest support to metals demand.",

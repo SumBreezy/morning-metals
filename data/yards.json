@@ -134,7 +134,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Extrusion",
-  "price": 0.55,
+  "price": 0.65,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -566,7 +566,7 @@
   "material": "Bare bright copper",
   "price": 4.35,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -574,9 +574,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 copper",
-  "price": 4.21,
+  "price": 4.22,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -586,7 +586,7 @@
   "material": "#2 copper",
   "price": 3.77,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -596,7 +596,7 @@
   "material": "#1 insulated wire",
   "price": 2.62,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -606,7 +606,7 @@
   "material": "Yellow brass",
   "price": 2.53,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -616,7 +616,7 @@
   "material": "Red brass",
   "price": 3.19,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -626,7 +626,7 @@
   "material": "Aluminum wheels",
   "price": 0.94,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -636,7 +636,7 @@
   "material": "Cast aluminum",
   "price": 0.38,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -644,9 +644,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum cans",
-  "price": 0.53,
+  "price": 0.54,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -656,7 +656,7 @@
   "material": "304 stainless",
   "price": 0.32,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -664,9 +664,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Car batteries",
-  "price": 0.22,
+  "price": 0.21,
   "unit": "$/lb",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -686,7 +686,7 @@
   "material": "Heavy steel",
   "price": 0.11,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -696,7 +696,7 @@
   "material": "Sheet iron",
   "price": 0.14,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -706,7 +706,7 @@
   "material": "Copper radiators",
   "price": 1.23,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -714,9 +714,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum extrusions",
-  "price": 0.59,
+  "price": 0.58,
   "unit": "$/lb",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-04",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -726,7 +726,7 @@
   "material": "Sheet iron",
   "price": 314,
   "unit": "$/ton",
-  "as_of": "2026-11-07",
+  "as_of": "2026-12-02",
   "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
