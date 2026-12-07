@@ -1,64 +1,92 @@
 [
  {
-  "when": "Fri Dec 4, 7:30am CT",
-  "event": "Employment Situation / nonfarm payrolls (November)",
-  "why": "The last big data point before the FOMC; consensus about 90K jobs and 4.1% unemployment. Moves the dollar, yields and metals.",
-  "source": "BLS",
-  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
- },
- {
-  "when": "Fri Dec 4, 9:00am CT",
-  "event": "University of Michigan consumer sentiment (preliminary December)",
-  "why": "Consumer mood and inflation expectations affect big-ticket buying such as cars and homes.",
-  "source": "FinanceCalendar",
-  "url": "https://www.financecalendar.com/event/us-university-of-michigan-consumer-sentiment-december-2026/"
- },
- {
   "when": "Mon Dec 7 (weekly)",
   "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
-  "why": "Nucor is at $1,345/st and mills ran at 83.6% last week; both are direct signals for ferrous scrap demand.",
+  "why": "Nucor was last at $1,345/st; both are direct signals for ferrous scrap demand at Midwest mills.",
   "source": "Steel Market Update",
   "url": "https://www.steelmarketupdate.com/2026/11/30/nucor-raises-spot-hr-coil-to-1345-ton/"
  },
  {
-  "when": "Tue Dec 8, 7:30am CT",
-  "event": "US trade balance (October)",
-  "why": "Shows import flows of metals and goods under the tariff regime.",
-  "source": "BEA",
-  "url": "https://bea.gov/news/2026/us-international-trade-goods-and-services-september-2026"
+  "when": "Mon Dec 7, 10:00am CT",
+  "event": "NY Fed Survey of Consumer Expectations (November)",
+  "why": "Inflation expectations feed into how far the Fed keeps hiking.",
+  "source": "FatTail",
+  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+ },
+ {
+  "when": "Tue Dec 8 (time not confirmed)",
+  "event": "China trade data (November), including copper, iron ore and steel imports/exports",
+  "why": "Chinese buying of copper and ore and steel exports drive global prices.",
+  "source": "Lundgreen's / Newsquawk",
+  "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
  },
  {
   "when": "Tue Dec 8, 7:30am CT",
-  "event": "Productivity and Costs, Q3 revised",
-  "why": "Unit labor costs are an inflation input for the Fed.",
+  "event": "US trade balance (October) and Q3 productivity and costs (revised)",
+  "why": "Shows import flows under the tariffs; unit labor costs are an inflation input for the Fed.",
+  "source": "BLS / FatTail",
+  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Tue Dec 8, 7:30pm CT (Wed 9:30am Beijing)",
+  "event": "China CPI and PPI (November)",
+  "why": "Factory-gate prices (PPI was +5.7% y/y in October) show Chinese industrial demand for metals.",
+  "source": "Newsquawk / Lundgreen's",
+  "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+ },
+ {
+  "when": "Wed Dec 9, 9:00am CT",
+  "event": "US existing-home sales (November)",
+  "why": "Housing activity drives demand for copper wire, plumbing and appliances; forecasts around 3.6-3.7 million.",
+  "source": "FatTail",
+  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+ },
+ {
+  "when": "Wed Dec 9, 1:00pm CT; press conference 1:30pm CT",
+  "event": "FOMC rate decision and new projections",
+  "why": "A quarter-point hike to 4.00-4.25% is expected; any talk of a bigger hike or a pause will move the dollar, copper and gold.",
+  "source": "Newsquawk / FatTail",
+  "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+ },
+ {
+  "when": "Thu Dec 10, 7:30am CT",
+  "event": "US CPI (November)",
+  "why": "First full inflation read after the Fed; forecasts near 3.7% y/y headline and 2.9% core. A hot number raises odds of a January hike.",
+  "source": "BLS / Newsquawk",
+  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Thu Dec 10, 7:30am CT",
+  "event": "Weekly jobless claims",
+  "why": "After November's payroll drop, claims show whether layoffs are spreading.",
+  "source": "FatTail",
+  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+ },
+ {
+  "when": "Fri Dec 11 (time not confirmed)",
+  "event": "China credit data (November): new loans, total social financing, M2",
+  "why": "Credit growth is a lead indicator for Chinese construction and metals demand.",
+  "source": "Lundgreen's",
+  "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
+ },
+ {
+  "when": "Fri Dec 11 (deadline)",
+  "event": "US federal funding deadline",
+  "why": "A lapse starting Dec 12 could delay government data releases such as PPI.",
+  "source": "FatTail / Newsquawk",
+  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+ },
+ {
+  "when": "Tue Dec 15, 7:30am CT",
+  "event": "US Producer Price Index (November)",
+  "why": "Wholesale prices include metals and steel products.",
   "source": "BLS",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  },
  {
-  "when": "Tue Dec 8, 7:30pm CT",
-  "event": "China CPI and PPI (November)",
-  "why": "Chinese factory-gate prices show industrial demand and deflation pressure for metals. NBS lists 9:30am Beijing time on Dec 9, a preliminary date.",
-  "source": "National Bureau of Statistics of China",
-  "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
- },
- {
-  "when": "Around Dec 7-9 (exact date not confirmed)",
-  "event": "China trade data (November), including copper, ore and steel imports and exports",
-  "why": "Chinese copper and iron ore imports and steel exports drive global prices. October data came out around Nov 10.",
-  "source": "Mitrade",
-  "url": "https://www.mitrade.com/insights/news/live-news/article-6-2243540-20261110"
- },
- {
-  "when": "Tue-Wed Dec 8-9; decision Wed Dec 9, 1:00pm CT; press conference 1:30pm CT",
-  "event": "FOMC meeting",
-  "why": "A 25bp hike to 4.00-4.25% is fully priced. Guidance on further hikes will move the dollar, copper and gold.",
-  "source": "Federal Reserve",
-  "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
- },
- {
-  "when": "Thu Dec 10, 7:30am CT",
-  "event": "Consumer Price Index (November)",
-  "why": "The first inflation read after the Fed decision; it sets expectations for a January hike.",
+  "when": "Thu Dec 17, 7:30am CT",
+  "event": "US import and export prices (November)",
+  "why": "Shows how tariffs are passing through to import costs, including metals.",
   "source": "BLS",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  }
