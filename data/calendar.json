@@ -1,26 +1,5 @@
 [
  {
-  "when": "Mon Dec 7 (weekly)",
-  "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
-  "why": "Nucor was last at $1,345/st; both are direct signals for ferrous scrap demand at Midwest mills.",
-  "source": "Steel Market Update",
-  "url": "https://www.steelmarketupdate.com/2026/11/30/nucor-raises-spot-hr-coil-to-1345-ton/"
- },
- {
-  "when": "Mon Dec 7, 10:00am CT",
-  "event": "NY Fed Survey of Consumer Expectations (November)",
-  "why": "Inflation expectations feed into how far the Fed keeps hiking.",
-  "source": "FatTail",
-  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
- },
- {
-  "when": "Tue Dec 8 (time not confirmed)",
-  "event": "China trade data (November), including copper, iron ore and steel imports/exports",
-  "why": "Chinese buying of copper and ore and steel exports drive global prices.",
-  "source": "Lundgreen's / Newsquawk",
-  "url": "https://www.lundgreensinvestorinsights.com/next-week-in-china-7-11-december-2026/"
- },
- {
   "when": "Tue Dec 8, 7:30am CT",
   "event": "US trade balance (October) and Q3 productivity and costs (revised)",
   "why": "Shows import flows under the tariffs; unit labor costs are an inflation input for the Fed.",
@@ -56,6 +35,13 @@
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  },
  {
+  "when": "Wed Dec 9, 8:45am CT",
+  "event": "Bank of Canada rate decision",
+  "why": "A hike is expected; it moves the Canadian dollar, which matters for cross-border scrap and aluminum trade.",
+  "source": "FatTail",
+  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+ },
+ {
   "when": "Thu Dec 10, 7:30am CT",
   "event": "Weekly jobless claims",
   "why": "After November's payroll drop, claims show whether layoffs are spreading.",
@@ -87,6 +73,20 @@
   "when": "Thu Dec 17, 7:30am CT",
   "event": "US import and export prices (November)",
   "why": "Shows how tariffs are passing through to import costs, including metals.",
+  "source": "BLS",
+  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Mon Dec 14 (weekly)",
+  "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
+  "why": "Nucor was last at $1,345/st with mills eyeing $1,400 for January; both are direct signals for ferrous scrap demand at Midwest mills.",
+  "source": "World Steel Dynamics",
+  "url": "https://www.worldsteeldynamics.com/usa-hrc-spot-market-expected-to-test-1400-ton-as-early-as-this-week/"
+ },
+ {
+  "when": "Fri Dec 18, 9:00am CT",
+  "event": "State employment and unemployment (November)",
+  "why": "Shows how Illinois and Indiana job markets are holding up after the national payroll drop.",
   "source": "BLS",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  }

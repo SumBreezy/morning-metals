@@ -2,128 +2,128 @@
  {
   "group": "Precious & PGMs",
   "metal": "Gold",
-  "price": 3793.4,
+  "price": 3777.3,
   "unit": "$/oz",
-  "change_pct": 1.63,
-  "as_of": "2026-12-04",
-  "source": "Kitco PM report Dec 4 (5:24pm ET, late US trading = day's close): spot ~$3,793.40, +$60.70 / +1.63% after US payrolls fell 6,000; Kitco weekly survey article had $3,794.89, up 6.4% on the week; Rio Times 'Dec 4 close' $3,784 (+0.61%)"
+  "change_pct": -0.44,
+  "as_of": "2026-12-07",
+  "source": "Kitco PM report Dec 7 (late US trading Monday; CAD quotes at 4:34pm ET): spot ~$3,777.30, -$16.80 / -0.44% as a Wall Street tech selloff deepened and gold failed to hold above $3,800. Cross-check: GoldStock Canada Dec 7 close C$5,388.72; Kitco quote page early Dec 8 bid $3,781.40 (+$1.30)"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Silver",
-  "price": 46.24,
+  "price": 45.21,
   "unit": "$/oz",
-  "change_pct": 0.95,
-  "as_of": "2026-12-04",
-  "source": "Kitco PM report Dec 4 (5:24pm ET): spot ~$46.24, +$0.44 / +0.95%; Rio Times 'Dec 4 close' shows $44.54 (-2.55%), conflicting; Kitco used for consistency with prior rows"
+  "change_pct": -2.22,
+  "as_of": "2026-12-07",
+  "source": "Kitco PM report Dec 7 (late US trading Monday): spot ~$45.21, -$1.03 / -2.22%. Cross-check: GoldStock Canada says silver closed 1.5% below Friday in CAD; Kitco quote page early Dec 8 bid $45.60 (+$0.405)"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Platinum",
-  "price": 1381.0,
+  "price": 1370.0,
   "unit": "$/oz",
-  "change_pct": 1.54,
-  "as_of": "2026-12-04",
-  "source": "Kitco Dec 4 close derived from Kitco quote page (Dec 7 4:45am EST): bid $1,386 / ask $1,396 with +$10 session change, so prior close ~$1,381; % vs Dec 3 row ($1,360). Cross-check: GoldStock Canada Dec 4 close C$1,964.20 (+1.65%) \u2248 US$1,383; Trading Economics shows previous $1,349.60 and $1,373.50 on Dec 7"
+  "change_pct": -0.8,
+  "as_of": "2026-12-07",
+  "source": "Kitco Dec 7 close derived from Kitco quote page (Dec 8 5:05am EST): bid $1,364 / ask $1,374 with -$1 session change, so prior close ~$1,370; % vs Dec 4 row ($1,381). Cross-check: GoldStock Canada Dec 7 close C$1,958.32 (-0.96%) \u2248 US$1,373 at the day's gold CAD/USD ratio"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Palladium",
-  "price": 972.0,
+  "price": 959.0,
   "unit": "$/oz",
-  "change_pct": -0.2,
-  "as_of": "2026-12-04",
-  "source": "Kitco Dec 4 close derived from Kitco quote page (Dec 7 4:45am EST): bid $964 / ask $1,004 with +$12 session change, so prior close ~$972. GoldStock Canada Dec 4 close C$1,380.45 (\u2248US$972), -0.19% on the day in CAD terms, used as day change; our Dec 3 row ($934, derived from a wide Kitco bid/ask) looks too low, which would otherwise show a false +4%"
+  "change_pct": -1.34,
+  "as_of": "2026-12-07",
+  "source": "Kitco Dec 7 close derived from Kitco quote page (Dec 8 5:05am EST): bid $932 / ask $972 with -$7 session change, so prior close ~$959; % vs Dec 4 row ($972). Cross-check: GoldStock Canada Dec 7 close C$1,369.11 (-1.35%) \u2248 US$960"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Rhodium",
-  "price": 8825.0,
+  "price": 8625.0,
   "unit": "$/oz",
-  "change_pct": -1.4,
-  "as_of": "2026-12-06",
-  "source": "Kitco bid $8,325 / ask $9,325, midpoint $8,825 (page stamped Dec 6, 2026 18:00 NY, 0.00 change on session; range $7,200-10,600); % vs Dec 3 row ($8,950). Johnson Matthey: platinum.matthey.com price tables returned a client error and matthey.com PGM page showed 'Unable to return current metal price' (MetalPrice API failure, last update 07 Dec 2026 London), so JM not usable. Trading Economics $8,850 (flat, Dec 7). dailymetalprice.com rhodium page failed (client error)"
+  "change_pct": -2.27,
+  "as_of": "2026-12-07",
+  "source": "Kitco bid $8,125 / ask $9,125, midpoint $8,625 (price row stamped Dec 7, 2026 18:00 NY; chart page re-stamped Dec 8 0:03 NY, 'unchanged today'; range $7,200-10,600); % vs Dec 6 row ($8,825). Johnson Matthey: matthey.com PGM page showed 'Unable to return current metal price' (MetalPrice API failure, 'Last update 08 Dec 2026/London', no value), so JM not usable. Trading Economics $8,800 (-$50, Dec 8; CFD series). dailymetalprice.com rhodium page failed (client error)"
  },
  {
   "group": "Base metals",
   "metal": "Copper (COMEX)",
-  "price": 5.58,
+  "price": 5.5,
   "unit": "$/lb",
-  "change_pct": -0.71,
-  "as_of": "2026-12-04",
-  "source": "Trading Economics previous-day value $5.58/lb (Dec 4 close; TE Dec 7 early $5.54, -0.7%, on renewed tech/AI selloff); % vs Dec 3 row ($5.62). TE Dec 4 news said copper dipped below $5.50 intraday Friday. Investing.com and Yahoo HG=F history pages were stale (October), so no CME settle cross-check"
+  "change_pct": -1.41,
+  "as_of": "2026-12-07",
+  "source": "Trading Economics Dec 7 row $5.50/lb, -$0.079 / -1.41% (slipped toward $5.50 Monday on renewed tech/AI selling; Yangshan premium down to ~$410/t). TE shows a rebound to $5.54 (+1.3%) early Dec 8. Rio Times ticker showed $5.57 (-0.22%), conflicting; no CME settle page reachable"
  },
  {
   "group": "Base metals",
   "metal": "Copper (LME official)",
-  "price": 12106.5,
+  "price": 12075.5,
   "unit": "$/t",
-  "change_pct": -1.38,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall): $12,106.50 vs $12,276.50 Dec 3; 3-month $12,175; stocks 343,825 t (-3,700). Beyondex (via Morgan Downey) also -1.38%. Reuters Dec 7: LME 3-month down 0.9% to $12,232.50 in Asia"
+  "change_pct": -0.26,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall): $12,075.50 vs $12,106.50 Dec 4; 3-month $12,145; stocks 340,650 t (-3,175). Reuters Dec 8: LME 3-month up 1.24% to $12,238.50 in Asia on tight China supply"
  },
  {
   "group": "Base metals",
   "metal": "Aluminum (LME)",
-  "price": 2997.5,
+  "price": 2960.5,
   "unit": "$/t",
-  "change_pct": 2.99,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall): $2,997.50; 3-month $2,842; stocks 211,600 t (-225). Day change +2.99% per Beyondex (via Morgan Downey's commodity news); Westmetall Dec 3 price not seen; Dec 2 row $2,961"
+  "change_pct": -1.23,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall): $2,960.50 vs $2,997.50 Dec 4; 3-month $2,816.50; stocks 211,350 t (-250)"
  },
  {
   "group": "Base metals",
   "metal": "Zinc (LME)",
-  "price": 3538.5,
+  "price": 3506.0,
   "unit": "$/t",
-  "change_pct": 0.37,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall): $3,538.50 vs $3,525.50 Dec 3; 3-month $3,541.50; stocks 142,100 t (-175)"
+  "change_pct": -0.92,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall): $3,506 vs $3,538.50 Dec 4; 3-month $3,510; stocks 142,525 t (+425)"
  },
  {
   "group": "Base metals",
   "metal": "Nickel (LME)",
-  "price": 15430.0,
+  "price": 15270.0,
   "unit": "$/t",
-  "change_pct": -1.25,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall): $15,430 vs $15,625 Dec 3; 3-month $15,620; stocks 278,010 t (-30)"
+  "change_pct": -1.04,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall): $15,270 vs $15,430 Dec 4; 3-month $15,490; stocks 278,010 t (0). The Vault Report shows the same cash and 3-month figures"
  },
  {
   "group": "Base metals",
   "metal": "Tin (Shanghai spot)",
-  "price": 41700.0,
+  "price": 41100.0,
   "unit": "$/t",
-  "change_pct": -3.02,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $41,700 vs $43,000 Dec 3; 3-month $41,050; stocks 3,455 t (-30)"
+  "change_pct": -1.44,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $41,100 vs $41,700 Dec 4; 3-month $40,950; stocks 3,405 t (-50). Reuters Dec 8: LME tin up 2.5% in Asia with stocks at a 2026 low"
  },
  {
   "group": "Base metals",
   "metal": "Lead (LME spot)",
-  "price": 1860.0,
+  "price": 1857.0,
   "unit": "$/t",
-  "change_pct": 1.22,
-  "as_of": "2026-12-04",
-  "source": "LME official cash Dec 4 (Westmetall): $1,860 vs $1,837.50 Dec 3; 3-month $1,887; stocks 241,375 t (+350)"
+  "change_pct": -0.16,
+  "as_of": "2026-12-07",
+  "source": "LME official cash Dec 7 (Westmetall): $1,857 vs $1,860 Dec 4; 3-month $1,881; stocks 240,100 t (-1,275)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "US Midwest HRC steel",
-  "price": 1474.0,
+  "price": 1479.0,
   "unit": "$/st",
-  "change_pct": 0.68,
-  "as_of": "2026-12-04",
-  "source": "Trading Economics US HRC (CME Midwest futures basis) Dec 4 $1,474, +$10 / +0.68% vs $1,464 previous (TE's previous differs from the $1,445.10 it showed for Dec 3 last run, likely a contract roll); The Hedge Book front-month $1,458 (+2.8%, stamped Dec 6); Investing.com history stale (October)"
+  "change_pct": 0.34,
+  "as_of": "2026-12-07",
+  "source": "Trading Economics US HRC (CME Midwest futures basis) Dec 7 $1,479, +$5 / +0.34% vs $1,474 previous. World Steel Dynamics Dec 4: Nucor CSP $1,345/st, mills may test $1,400 for January; CME futures well above $1,400"
  },
  {
   "group": "Steel & ferrous",
   "metal": "Iron ore (62% Fe)",
-  "price": 92.2,
+  "price": 91.08,
   "unit": "$/t",
-  "change_pct": -0.41,
-  "as_of": "2026-12-04",
-  "source": "Trading Economics (62% Fe CFR) Dec 4 $92.20, -$0.38 / -0.41% vs $92.58 Dec 3"
+  "change_pct": -1.21,
+  "as_of": "2026-12-07",
+  "source": "Trading Economics (62% Fe CFR Tianjin) Dec 7 $91.08, -$1.12 / -1.21% vs $92.20 Dec 4. Cross-check: MMI seaborne 61% composite $91.35/dmt (-0.65%) Dec 7; SGX Dec contract $90.90; Dalian -0.84% to 649 yuan"
  },
  {
   "group": "Steel & ferrous",
@@ -132,6 +132,6 @@
   "unit": "$/t",
   "change_pct": -2.21,
   "as_of": "2026-11-30",
-  "source": "GMK Center report published Dec 6: a US-origin HMS 1&2 80:20 deal at $398/t CFR Turkey on Nov 30, breaking US sellers' hold above $405; November average $399/t (+$3 m/m); European cargoes $391-396.50 mid/late Nov; % vs Nov 11 row ($407). SMU Dec 3: last US East Coast sale $406.50 early Nov, European buying continued"
+  "source": "Unchanged from last run: no newer dated deal found. GMK Center report published Dec 6: a US-origin HMS 1&2 80:20 deal at $398/t CFR Turkey on Nov 30; November average $399/t (+$3 m/m); % vs Nov 11 row ($407). Checked Dec 8: Kalkine and BigMint Turkey scrap pages failed to load; SMM's latest readable report (Nov 6) had $395-398.50 CFR for December shipment"
  }
 ]

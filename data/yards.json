@@ -664,9 +664,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Car batteries",
-  "price": 0.21,
+  "price": 0.2,
   "unit": "$/lb",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-05",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -726,7 +726,7 @@
   "material": "Sheet iron",
   "price": 314,
   "unit": "$/ton",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-06",
   "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
