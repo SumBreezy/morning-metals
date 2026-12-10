@@ -216,6 +216,12 @@
   "note": "close"
  },
  {
+  "metal": "Aluminum (LME)",
+  "date": "2026-12-08",
+  "price": 2949.0,
+  "note": "close"
+ },
+ {
   "metal": "Copper (COMEX)",
   "date": "2026-09-16",
   "price": 6.5907,
@@ -450,6 +456,12 @@
   "note": "close"
  },
  {
+  "metal": "Copper (COMEX)",
+  "date": "2026-12-09",
+  "price": 5.58,
+  "note": "close"
+ },
+ {
   "metal": "Copper (LME official)",
   "date": "2026-10-16",
   "price": 14595,
@@ -657,6 +669,18 @@
   "metal": "Copper (LME official)",
   "date": "2026-12-07",
   "price": 12075.5,
+  "note": "close"
+ },
+ {
+  "metal": "Copper (LME official)",
+  "date": "2026-12-08",
+  "price": 12095.5,
+  "note": "close"
+ },
+ {
+  "metal": "Copper (LME official)",
+  "date": "2026-12-09",
+  "price": 12195.0,
   "note": "close"
  },
  {
@@ -900,6 +924,12 @@
   "note": "close"
  },
  {
+  "metal": "Gold",
+  "date": "2026-12-09",
+  "price": 3832.1,
+  "note": "close"
+ },
+ {
   "metal": "HMS 1&2 80:20 (Turkey import)",
   "date": "2026-10-03",
   "price": 403,
@@ -921,6 +951,12 @@
   "metal": "HMS 1&2 80:20 (Turkey import)",
   "date": "2026-11-30",
   "price": 398,
+  "note": "close"
+ },
+ {
+  "metal": "HMS 1&2 80:20 (Turkey import)",
+  "date": "2026-12-01",
+  "price": 403,
   "note": "close"
  },
  {
@@ -1164,6 +1200,12 @@
   "note": "close"
  },
  {
+  "metal": "Iron ore (62% Fe)",
+  "date": "2026-12-09",
+  "price": 91.46,
+  "note": "close"
+ },
+ {
   "metal": "Lead (LME spot)",
   "date": "2026-09-01",
   "price": 1874,
@@ -1377,6 +1419,18 @@
   "metal": "Lead (LME spot)",
   "date": "2026-12-07",
   "price": 1857.0,
+  "note": "close"
+ },
+ {
+  "metal": "Lead (LME spot)",
+  "date": "2026-12-08",
+  "price": 1858.0,
+  "note": "close"
+ },
+ {
+  "metal": "Lead (LME spot)",
+  "date": "2026-12-09",
+  "price": 1883.5,
   "note": "close"
  },
  {
@@ -1605,6 +1659,18 @@
   "metal": "Nickel (LME)",
   "date": "2026-12-07",
   "price": 15270.0,
+  "note": "close"
+ },
+ {
+  "metal": "Nickel (LME)",
+  "date": "2026-12-08",
+  "price": 15065.0,
+  "note": "close"
+ },
+ {
+  "metal": "Nickel (LME)",
+  "date": "2026-12-09",
+  "price": 15160.0,
   "note": "close"
  },
  {
@@ -1848,6 +1914,12 @@
   "note": "close"
  },
  {
+  "metal": "Palladium",
+  "date": "2026-12-09",
+  "price": 947.0,
+  "note": "close"
+ },
+ {
   "metal": "Platinum",
   "date": "2026-09-16",
   "price": 1794.38,
@@ -2085,6 +2157,12 @@
   "metal": "Platinum",
   "date": "2026-12-08",
   "price": 1347.0,
+  "note": "close"
+ },
+ {
+  "metal": "Platinum",
+  "date": "2026-12-09",
+  "price": 1394.0,
   "note": "close"
  },
  {
@@ -2382,6 +2460,12 @@
   "note": "daily price, Kitco (bid/ask midpoint)"
  },
  {
+  "metal": "Rhodium",
+  "date": "2026-12-09",
+  "price": 8350.0,
+  "note": "daily price, Kitco (bid/ask midpoint)"
+ },
+ {
   "metal": "Silver",
   "date": "2026-09-16",
   "price": 65.1945,
@@ -2622,6 +2706,12 @@
   "note": "close"
  },
  {
+  "metal": "Silver",
+  "date": "2026-12-09",
+  "price": 46.85,
+  "note": "close"
+ },
+ {
   "metal": "Tin (Shanghai spot)",
   "date": "2026-10-15",
   "price": 55599.97,
@@ -2835,6 +2925,12 @@
   "metal": "Tin (Shanghai spot)",
   "date": "2026-12-07",
   "price": 41100.0,
+  "note": "close"
+ },
+ {
+  "metal": "Tin (Shanghai spot)",
+  "date": "2026-12-08",
+  "price": 42200.0,
   "note": "close"
  },
  {
@@ -3060,6 +3156,12 @@
   "note": "close"
  },
  {
+  "metal": "US Midwest HRC steel",
+  "date": "2026-12-09",
+  "price": 1472.0,
+  "note": "close"
+ },
+ {
   "metal": "Zinc (LME)",
   "date": "2026-09-16",
   "price": 3888.8,
@@ -3279,6 +3381,18 @@
   "metal": "Zinc (LME)",
   "date": "2026-12-07",
   "price": 3506.0,
+  "note": "close"
+ },
+ {
+  "metal": "Zinc (LME)",
+  "date": "2026-12-08",
+  "price": 3481.0,
+  "note": "close"
+ },
+ {
+  "metal": "Zinc (LME)",
+  "date": "2026-12-09",
+  "price": 3503.5,
   "note": "close"
  }
 ]

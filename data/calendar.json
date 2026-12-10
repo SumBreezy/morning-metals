@@ -1,30 +1,9 @@
 [
  {
-  "when": "Wed Dec 9, 8:45am CT",
-  "event": "Bank of Canada rate decision",
-  "why": "A hike is expected; it moves the Canadian dollar, which matters for cross-border scrap and aluminum trade.",
-  "source": "FatTail",
-  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
- },
- {
-  "when": "Wed Dec 9, 9:00am CT",
-  "event": "US existing-home sales (November)",
-  "why": "Housing activity drives demand for copper wire, plumbing and appliances; forecasts around 3.6-3.7 million.",
-  "source": "FatTail",
-  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
- },
- {
-  "when": "Wed Dec 9, 1:00pm CT; press conference 1:30pm CT",
-  "event": "FOMC rate decision and new projections",
-  "why": "A quarter-point hike to 4.00-4.25% is about 95% priced; the new dot plot and Chair Warsh's press conference will set the tone for the dollar, copper and gold.",
-  "source": "Newsquawk / FatTail",
-  "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
- },
- {
   "when": "Thu Dec 10, 7:30am CT",
   "event": "US CPI (November)",
-  "why": "First full inflation read after the Fed; forecasts near 3.7% y/y headline and 2.9% core. A hot number raises odds of a January hike.",
-  "source": "BLS / Newsquawk",
+  "why": "First inflation read after the Fed hike; forecasts near 0.0% m/m headline and 3.9% y/y, core about 0.3% m/m and 3.0% y/y. A hot number lifts odds of more hikes, firming the dollar against copper and gold.",
+  "source": "BLS / Continuum Economics",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  },
  {
@@ -51,8 +30,8 @@
  {
   "when": "Mon Dec 14 (weekly)",
   "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
-  "why": "Nucor was last at $1,345/st with mills eyeing $1,400 for January; both are direct signals for ferrous scrap demand at Midwest mills.",
-  "source": "World Steel Dynamics",
+  "why": "Nucor was last at $1,345/st with mills eyeing $1,400 for January, and US mills ran near 84% of capacity in late November; both are direct signals for ferrous scrap demand at Midwest mills.",
+  "source": "World Steel Dynamics / SteelOrbis",
   "url": "https://www.worldsteeldynamics.com/usa-hrc-spot-market-expected-to-test-1400-ton-as-early-as-this-week/"
  },
  {
