@@ -1,19 +1,5 @@
 [
  {
-  "when": "Thu Dec 10, 7:30am CT",
-  "event": "US CPI (November)",
-  "why": "First inflation read after the Fed hike; forecasts near 0.0% m/m headline and 3.9% y/y, core about 0.3% m/m and 3.0% y/y. A hot number lifts odds of more hikes, firming the dollar against copper and gold.",
-  "source": "BLS / Continuum Economics",
-  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
- },
- {
-  "when": "Thu Dec 10, 7:30am CT",
-  "event": "Weekly jobless claims",
-  "why": "After November's payroll drop, claims show whether layoffs are spreading.",
-  "source": "FatTail",
-  "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
- },
- {
   "when": "Fri Dec 11 (time not confirmed)",
   "event": "China credit data (November): new loans, total social financing, M2",
   "why": "Credit growth is a lead indicator for Chinese construction and metals demand.",
@@ -23,36 +9,64 @@
  {
   "when": "Fri Dec 11 (deadline)",
   "event": "US federal funding deadline",
-  "why": "A lapse starting Dec 12 could delay government data releases such as PPI.",
+  "why": "A lapse starting Dec 12 could delay government data releases such as PPI and retail sales.",
   "source": "FatTail / Newsquawk",
   "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
  },
  {
+  "when": "Mon Dec 14 - Tue Dec 15",
+  "event": "G20 summit in Miami, with a Trump-Xi meeting and possible US deals with Canada and Mexico",
+  "why": "Trade-truce extension and any Section 232 aluminum/steel tariff relief could move copper, aluminum premiums and steel flows.",
+  "source": "Al Jazeera / Steel Market Update",
+  "url": "https://www.steelmarketupdate.com/2026/12/09/potential-us-canada-mexico-trade-deals-could-emerge-around-g20-summit/"
+ },
+ {
   "when": "Mon Dec 14 (weekly)",
   "event": "Nucor weekly HRC consumer spot price, plus AISI weekly raw steel output",
-  "why": "Nucor was last at $1,345/st with mills eyeing $1,400 for January, and US mills ran near 84% of capacity in late November; both are direct signals for ferrous scrap demand at Midwest mills.",
-  "source": "World Steel Dynamics / SteelOrbis",
-  "url": "https://www.worldsteeldynamics.com/usa-hrc-spot-market-expected-to-test-1400-ton-as-early-as-this-week/"
+  "why": "Mills ran at 83.5% in the week ended Dec 5; both are direct signals for ferrous scrap demand at Midwest mills.",
+  "source": "SteelOrbis",
+  "url": "https://www.steelorbis.com/steel-news/latest-news/us-raw-steel-production-decreases-by-02-percent-week-49-2026-1496213.htm"
+ },
+ {
+  "when": "Mon Dec 14, 8:00pm CT",
+  "event": "China industrial output and retail sales (November)",
+  "why": "Factory output and property data show whether Chinese demand for copper, steel and aluminum is holding up.",
+  "source": "LiteFinance",
+  "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
  },
  {
   "when": "Tue Dec 15, 7:30am CT",
-  "event": "US Producer Price Index (November)",
-  "why": "Wholesale prices include metals and steel products.",
-  "source": "BLS",
+  "event": "US Producer Price Index (November) and Empire State manufacturing",
+  "why": "Wholesale prices include metals and steel products; another inflation read after the Fed hike.",
+  "source": "BLS / WiseVoter",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+ },
+ {
+  "when": "Wed Dec 16, 7:30am CT",
+  "event": "US retail sales and industrial production (November); NAHB builder index",
+  "why": "Factory output and builder confidence feed directly into steel, copper and aluminum demand.",
+  "source": "WiseVoter / LiteFinance",
+  "url": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
  },
  {
   "when": "Thu Dec 17, 7:30am CT",
-  "event": "US import and export prices (November)",
-  "why": "Shows how tariffs are passing through to import costs, including metals.",
-  "source": "BLS",
-  "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  "event": "US housing starts (November), Philly Fed survey, jobless claims, import prices",
+  "why": "Housing starts drive copper wire, plumbing and rebar demand; import prices show tariff pass-through on metals.",
+  "source": "WiseVoter / BLS",
+  "url": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
+ },
+ {
+  "when": "Thu Dec 17, 7:15am CT",
+  "event": "European Central Bank rate decision",
+  "why": "ECB policy moves the euro and so the dollar, which sets the tone for metal prices.",
+  "source": "LiteFinance",
+  "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
  },
  {
   "when": "Fri Dec 18, 9:00am CT",
-  "event": "State employment and unemployment (November)",
-  "why": "Shows how Illinois and Indiana job markets are holding up after the national payroll drop.",
-  "source": "BLS",
+  "event": "State employment and unemployment (November); Bank of Japan decision overnight",
+  "why": "Shows how Illinois and Indiana job markets are holding up; a BoJ move can swing the dollar.",
+  "source": "BLS / LiteFinance",
   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
  }
 ]

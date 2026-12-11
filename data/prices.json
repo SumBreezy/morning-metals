@@ -2,128 +2,128 @@
  {
   "group": "Precious & PGMs",
   "metal": "Gold",
-  "price": 3832.1,
+  "price": 3682.2,
   "unit": "$/oz",
-  "change_pct": 1.96,
-  "as_of": "2026-12-09",
-  "source": "Kitco PM report Dec 9 (4:57pm ET): spot $3,832.10, +$73.80 / +1.96% after the Fed hike (gold first sold off to ~$3,720 on the decision, then recovered). Cross-check: Trading Economics shows Dec 9 close $3,832.10 (Dec 10 early trade $3,776, -1.46%); Kitco quote page Dec 9 19:18 bid $3,814 / ask $3,816"
+  "change_pct": -3.91,
+  "as_of": "2026-12-10",
+  "source": "Kitco NY spot Dec 10 17:00 ET: bid $3,682.20 / ask $3,684.20, -$149.50 (-3.90%). Kitco PM report 4:51pm ET: $3,681.70 (-3.91%) after the Fed hike, a 3% stock selloff, dollar near 105 and 10-yr near 4.95%. Cross-check: Golden State Mint ~$3,720 midday; Trading Economics sidebar ~$3,728 early Dec 11"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Silver",
-  "price": 46.85,
+  "price": 43.02,
   "unit": "$/oz",
-  "change_pct": 4.2,
-  "as_of": "2026-12-09",
-  "source": "Kitco PM report Dec 9 (4:57pm ET): spot $46.85, +$1.887 / +4.20%. Cross-check: Kitco quote page Dec 9 19:18 bid $46.63 / ask $46.88 (-$0.245 in new session, implying close ~$46.88); GoldStock Canada close C$67.37 (+5.46% from open). Trading Economics early Dec 10: $45.38 (-3.43%)"
+  "change_pct": -8.18,
+  "as_of": "2026-12-10",
+  "source": "Kitco NY spot Dec 10 17:00 ET: bid $43.02 / ask $43.27, -$3.861 (Kitco -8.24% vs its own prior close). Kitco PM report: $43.14 (-7.98%). Cross-check: Golden State Mint ~$44.20 midday (-5%); Trading Economics ~$43.93 early Dec 11"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Platinum",
-  "price": 1394.0,
+  "price": 1305.0,
   "unit": "$/oz",
-  "change_pct": 3.49,
-  "as_of": "2026-12-09",
-  "source": "Kitco Dec 9 close derived from Kitco quote page (Dec 9 19:18 EST): bid $1,382 / ask $1,392 with -$7 new-session change, so close ~$1,394; Kitco chart page 5:21pm bid $1,389 / ask $1,399, +$47 (+3.5%), day range $1,331-1,409; % vs Dec 8 row ($1,347). Cross-check: GoldStock Canada close C$2,005.39 (+4.34% from open, ~US$1,396). Note: Trading Economics (futures basis) shows Dec 9 close $1,355.10 and $1,330 early Dec 10 (-1.9%), near 16-month lows"
+  "change_pct": -6.38,
+  "as_of": "2026-12-10",
+  "source": "Kitco NY spot Dec 10 17:00 ET: bid $1,300 / ask $1,310 (midpoint $1,305), -$89 (-6.41%); % here vs Dec 9 row ($1,394). Cross-check: Golden State Mint ~$1,327 midday (-5%); Trading Economics (futures basis) previous close $1,302.70, $1,295.50 early Dec 11"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Palladium",
-  "price": 947.0,
+  "price": 906.0,
   "unit": "$/oz",
-  "change_pct": 0.64,
-  "as_of": "2026-12-09",
-  "source": "Kitco Dec 9 close derived from Kitco quote page (Dec 9 19:18 EST): bid $924 / ask $964, midpoint $944, -$3 new-session change, so close ~$947; % vs Dec 8 row ($941). Cross-check: GoldStock Canada close C$1,364.95 (+2% from open, ~US$950); Golden State Mint ~$935 mid-afternoon (-0.7%)"
+  "change_pct": -4.33,
+  "as_of": "2026-12-10",
+  "source": "Kitco NY spot Dec 10 17:00 ET: bid $886 / ask $926 (midpoint $906), -$41 (-4.42%); % vs Dec 9 row ($947). Cross-check: Golden State Mint ~$922 midday (-3%); Trading Economics previous close $911, $904 early Dec 11"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Rhodium",
   "price": 8350.0,
   "unit": "$/oz",
-  "change_pct": -0.89,
-  "as_of": "2026-12-09",
-  "source": "Kitco bid $7,850 / ask $8,850, midpoint $8,350 (price row stamped Dec 9, 2026 18:00 NY); % vs Dec 8 row ($8,425). Johnson Matthey: matthey.com PGM page showed no prices ('Unable to return current metal price', 'MetalPrice Api Failed', 'Last update 10 Dec 2026/London'), so JM not usable. Trading Economics $8,700 (0%, Dec 9). dailymetalprice.com Dec 9 CA$180,645/lb (~US$8,620/oz at ~1.436 CAD/USD). MeltValue dealer midpoint $7,884 (Dec 9 1:02pm ET). Kitco used as the first source with a dated price"
+  "change_pct": 0.0,
+  "as_of": "2026-12-10",
+  "source": "Kitco bid $7,850 / ask $8,850, midpoint $8,350, unchanged (Kitco NY table stamped Dec 10, 2026 17:00 ET); % vs Dec 9 row ($8,350). Johnson Matthey: platinum.matthey.com base-price page showed no price table or date, so JM not usable. Trading Economics $8,600 (0%, Dec 11 CFD). MeltValue dealer midpoint $7,838.56 (Dec 10 6:04am ET, -1.15%). dailymetalprice.com not reached by search. Kitco used as the first source with a dated price"
  },
  {
   "group": "Base metals",
   "metal": "Copper (COMEX)",
-  "price": 5.58,
+  "price": 5.49,
   "unit": "$/lb",
-  "change_pct": 1.45,
-  "as_of": "2026-12-09",
-  "source": "Trading Economics: Dec 10 page shows previous close $5.58 (Dec 9) and early Dec 10 $5.54 (-0.66%); % vs Dec 8 row ($5.50). Cross-check: MetalCharts COMEX $5.60 at 7:10pm ET Dec 9 (+0.7% over 24h). TE Dec 9: futures held above $5.50 on tight China supply; China Nov imports 503,000 t"
+  "change_pct": -1.61,
+  "as_of": "2026-12-10",
+  "source": "COMEX close Dec 10 $5.4935/lb (ScrapMonster weekly report, Dec 11), down ~22c on the week; % vs Dec 9 row ($5.58). Cross-check: Trading Economics previous close $5.48, early Dec 11 ~$5.42-5.43 (two-week low on tech selloff and hawkish Fed)"
  },
  {
   "group": "Base metals",
   "metal": "Copper (LME official)",
-  "price": 12195.0,
+  "price": 12270.0,
   "unit": "$/t",
-  "change_pct": 0.82,
-  "as_of": "2026-12-09",
-  "source": "LME official cash Dec 9 (Westmetall): $12,195 vs $12,095.50 Dec 8; 3-month $12,265; stocks 336,525 t (-2,400). Dec 8: cash $12,095.50, 3-month $12,160, stocks 338,925 t"
+  "change_pct": 0.62,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall): $12,270 vs $12,195 Dec 9; 3-month $12,291; stocks 331,075 t (-5,450). ScrapMonster: LME 3-month closed $12,115.50 Dec 10"
  },
  {
   "group": "Base metals",
   "metal": "Aluminum (LME)",
-  "price": 2949.0,
+  "price": 3080.0,
   "unit": "$/t",
-  "change_pct": -0.39,
-  "as_of": "2026-12-08",
-  "source": "LME official cash Dec 8 (Westmetall): $2,949 vs $2,960.50 Dec 7; 3-month $2,814; stocks 210,700 t (-650). Dec 9 official not yet on Westmetall, so Dec 8 used. Trading Economics Dec 9: $2,807.15 (-0.42%, 3-month basis), near a 1-year low; SMM: LME 3-month closed $2,813 overnight Dec 9 (-0.27%)"
+  "change_pct": 3.36,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall): $3,080 vs $2,980 Dec 9 (Dec 8 $2,949); 3-month $2,812; stocks 210,000 t (+300). Cash jumped on the squeeze: cash-3M spread hit $267 Thursday before LME cut its lending threshold to 30% (eased to $167). Trading Economics 3-month basis ~$2,742 early Dec 11"
  },
  {
   "group": "Base metals",
   "metal": "Zinc (LME)",
-  "price": 3503.5,
+  "price": 3550.0,
   "unit": "$/t",
-  "change_pct": 0.65,
-  "as_of": "2026-12-09",
-  "source": "LME official cash Dec 9 (Westmetall): $3,503.50 vs $3,481 Dec 8; 3-month $3,497.50; stocks 148,075 t (+3,850)"
+  "change_pct": 1.33,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall): $3,550 vs $3,503.50 Dec 9; 3-month $3,535; stocks 147,850 t (-225)"
  },
  {
   "group": "Base metals",
   "metal": "Nickel (LME)",
-  "price": 15160.0,
+  "price": 15240.0,
   "unit": "$/t",
-  "change_pct": 0.63,
-  "as_of": "2026-12-09",
-  "source": "LME official cash Dec 9 (Westmetall): $15,160 vs $15,065 Dec 8; 3-month $15,365; stocks 280,938 t (-108). Trading Economics early Dec 10: $15,400 (+0.42%)"
+  "change_pct": 0.53,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall): $15,240 vs $15,160 Dec 9; 3-month $15,450; stocks 280,488 t (-450). Trading Economics early Dec 11: $15,228 (-0.47%)"
  },
  {
   "group": "Base metals",
   "metal": "Tin (Shanghai spot)",
-  "price": 42200.0,
+  "price": 42125.0,
   "unit": "$/t",
-  "change_pct": 2.68,
-  "as_of": "2026-12-08",
-  "source": "LME official cash Dec 8 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $42,200 vs $41,100 Dec 7; 3-month $42,000; stocks 3,405 t (0). Dec 9 official not yet on Westmetall. SMM Dec 10: LME 3-month $41,585 electronic at 15:00 Beijing Dec 9 (-0.69%); SMM #1 spot 326,350 yuan/t Dec 9 (-3,000)"
+  "change_pct": 0.27,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $42,125 vs $42,010 Dec 9 (Dec 8 $42,200); 3-month $41,950; stocks 3,460 t (+20). Trading Economics Dec 10: $41,538 (-1.68%)"
  },
  {
   "group": "Base metals",
   "metal": "Lead (LME spot)",
-  "price": 1883.5,
+  "price": 1909.0,
   "unit": "$/t",
-  "change_pct": 1.37,
-  "as_of": "2026-12-09",
-  "source": "LME official cash Dec 9 (Westmetall): $1,883.50 vs $1,858 Dec 8; 3-month $1,890; stocks 238,650 t (-400)"
+  "change_pct": 1.35,
+  "as_of": "2026-12-10",
+  "source": "LME official cash Dec 10 (Westmetall): $1,909 vs $1,883.50 Dec 9; 3-month $1,912.50; stocks 236,500 t (-2,150)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "US Midwest HRC steel",
-  "price": 1472.0,
+  "price": 1473.0,
   "unit": "$/st",
-  "change_pct": -0.47,
-  "as_of": "2026-12-09",
-  "source": "Trading Economics US HRC (CME Midwest futures basis) Dec 9 $1,472.08 (TE shows -0.13% vs its $1,474 previous; header widget showed $1,477); % here vs Dec 7 row ($1,479). TE: Dec 3 high of $1,461 was the highest since April 2022. World Steel Dynamics Dec 4: Nucor CSP $1,345/st, mills may test $1,400 for January"
+  "change_pct": 0.07,
+  "as_of": "2026-12-10",
+  "source": "Trading Economics US HRC (CME Midwest futures basis): Dec 10 close $1,473.00; $1,475.09 early Dec 11 (+0.14%). Near 4-1/2-year highs (Dec 3 high $1,461 was highest since April 2022). iScrap Dec 9: steel futures flat at $1,479"
  },
  {
   "group": "Steel & ferrous",
   "metal": "Iron ore (62% Fe)",
-  "price": 91.46,
+  "price": 90.98,
   "unit": "$/t",
-  "change_pct": 0.6,
-  "as_of": "2026-12-09",
-  "source": "Trading Economics (62% Fe CFR) Dec 9 close $91.46, +$0.55 / +0.61% vs $90.91 Dec 8. Dalian (CNY) early Dec 10: 645.5 yuan (-0.84%)"
+  "change_pct": -0.52,
+  "as_of": "2026-12-10",
+  "source": "Trading Economics (62% Fe CFR) Dec 10 close $90.98, -$0.48 / -0.52% vs $91.46 Dec 9. Singapore futures fell to $87.85 on Dec 11 (lowest since Nov 19) on weak China steel demand"
  },
  {
   "group": "Steel & ferrous",
@@ -132,6 +132,6 @@
   "unit": "$/t",
   "change_pct": 1.26,
   "as_of": "2026-12-01",
-  "source": "Kalkine (published Dec 2): US-origin HMS 1&2 80:20 tradable at about $403/t CFR Turkey on Dec 1 (EU-origin $392); assessment $401/t CFR for Nov 25-27 (US/premium $398-404, Baltic $392-395). This is a tradable level, not a confirmed deal; last confirmed US deal $398/t CFR Nov 30 (GMK Center). % vs Nov 30 row ($398). ScrapMonster Dec 7: November average $399/t; Habas furnace outage cut Turkish demand. No newer dated deal found Dec 10"
+  "source": "Kept from Dec 1 (no newer confirmed deal found): Kalkine (Dec 2) US-origin HMS 1&2 80:20 tradable ~$403/t CFR Turkey on Dec 1 (EU-origin $392). Newer indications only, not deals: ScrapMonster weekly report (Dec 11) Turkey HMS 80:20 quotes ~$395-399/t CFR and LME steel scrap CFR Turkey $390/t on Dec 10; ScrapMonster Dec 7: November average $399/t"
  }
 ]
