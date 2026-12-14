@@ -464,7 +464,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Bare bright copper",
-  "price": 4.35,
+  "price": 4.45,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -474,7 +474,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "#1 copper",
-  "price": 4.25,
+  "price": 4.35,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -484,7 +484,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "#2 copper",
-  "price": 4.1,
+  "price": 4.15,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -494,7 +494,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Yellow brass",
-  "price": 2.58,
+  "price": 2.6,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -504,7 +504,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Sheet aluminum",
-  "price": 0.48,
+  "price": 0.45,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -524,7 +524,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "304 stainless",
-  "price": 0.44,
+  "price": 0.43,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -564,9 +564,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Bare bright copper",
-  "price": 4.32,
+  "price": 4.27,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -574,9 +574,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 copper",
-  "price": 4.13,
+  "price": 4.08,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -584,9 +584,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#2 copper",
-  "price": 3.67,
+  "price": 3.61,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -594,9 +594,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 insulated wire",
-  "price": 2.61,
+  "price": 2.52,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -604,9 +604,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Yellow brass",
-  "price": 2.49,
+  "price": 2.45,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -616,7 +616,7 @@
   "material": "Red brass",
   "price": 3.13,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -624,9 +624,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum wheels",
-  "price": 0.94,
+  "price": 0.93,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -636,7 +636,7 @@
   "material": "Cast aluminum",
   "price": 0.38,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -646,7 +646,7 @@
   "material": "Aluminum cans",
   "price": 0.53,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -656,7 +656,7 @@
   "material": "304 stainless",
   "price": 0.32,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -666,7 +666,7 @@
   "material": "Car batteries",
   "price": 0.2,
   "unit": "$/lb",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-12",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -674,7 +674,7 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Cast iron rotors",
-  "price": 0.2,
+  "price": 0.21,
   "unit": "$/lb",
   "as_of": "2026-12-07",
   "url": "https://metalrecap.com/scrap-price/alsip/"
@@ -686,7 +686,7 @@
   "material": "Heavy steel",
   "price": 0.11,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -694,9 +694,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Sheet iron",
-  "price": 0.14,
+  "price": 0.15,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -704,9 +704,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Copper radiators",
-  "price": 1.19,
+  "price": 1.15,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -716,7 +716,7 @@
   "material": "Aluminum extrusions",
   "price": 0.57,
   "unit": "$/lb",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-14",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -726,7 +726,7 @@
   "material": "Sheet iron",
   "price": 314,
   "unit": "$/ton",
-  "as_of": "2026-12-06",
+  "as_of": "2026-11-06",
   "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
@@ -1518,6 +1518,56 @@
   "unit": "$/net ton",
   "as_of": "2026-11-23",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
+ },
+ {
+  "yard": "Merrillville Metal Recycling",
+  "area": "Hobart, IN",
+  "address": "Hobart, IN (street address not listed)",
+  "material": "Prepared heavy melt",
+  "price": 291,
+  "unit": "$/ton",
+  "as_of": "2026-12-06",
+  "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
+ },
+ {
+  "yard": "Merrillville Metal Recycling",
+  "area": "Hobart, IN",
+  "address": "Hobart, IN (street address not listed)",
+  "material": "Prepared plate & structural",
+  "price": 291,
+  "unit": "$/ton",
+  "as_of": "2026-12-06",
+  "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
+ },
+ {
+  "yard": "Merrillville Metal Recycling",
+  "area": "Hobart, IN",
+  "address": "Hobart, IN (street address not listed)",
+  "material": "Auto cast",
+  "price": 381,
+  "unit": "$/ton",
+  "as_of": "2026-12-06",
+  "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
+ },
+ {
+  "yard": "Merrillville Metal Recycling",
+  "area": "Hobart, IN",
+  "address": "Hobart, IN (street address not listed)",
+  "material": "Steel motor blocks",
+  "price": 291,
+  "unit": "$/ton",
+  "as_of": "2026-12-06",
+  "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
+ },
+ {
+  "yard": "Merrillville Metal Recycling",
+  "area": "Hobart, IN",
+  "address": "Hobart, IN (street address not listed)",
+  "material": "Steel",
+  "price": 224,
+  "unit": "$/ton",
+  "as_of": "2026-12-06",
+  "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
   "yard": "American Scrap Metal",
