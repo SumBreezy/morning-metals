@@ -1,17 +1,17 @@
 [
  {
-  "when": "Mon Dec 14 - Tue Dec 15",
-  "event": "G20 leaders' summit in Miami, including a Trump-Xi meeting",
-  "why": "Talks on extending the US-China trade truce (expires Jan 10) can move copper and the dollar.",
-  "source": "NewsLantern",
-  "url": "https://newslantern.com/news/27905/2026-12-13/trump-opens-g20-miami-summit-as-xi-arrives-for-us-china-trade-truce"
+  "when": "Tue Dec 15 (time not confirmed)",
+  "event": "Trump-Xi meeting at the G20 in Miami",
+  "why": "The US-China trade truce expires Jan 10; an extension or a breakdown can move copper and the dollar.",
+  "source": "PiQ Markets",
+  "url": "https://piqmarkets.com/story/xi-and-trump-split-on-tariffs-as-g20-summit-opens-in-miami"
  },
  {
-  "when": "Mon Dec 14 (afternoon, time not confirmed)",
-  "event": "AISI weekly US raw steel production (week ended Dec 12)",
-  "why": "Mill run rates drive demand for ferrous scrap.",
-  "source": "SteelOrbis",
-  "url": "https://www.steelorbis.com/steel-news/latest-news/us-raw-steel-production-decreases-by-02-percent-week-49-2026-1496213.htm"
+  "when": "Tue Dec 15 (takes effect)",
+  "event": "LME halves aluminum lending premiums and its spread cap",
+  "why": "Meant to calm the cash squeeze, so cash aluminum could drop toward the three-month price.",
+  "source": "The Company Chronicle",
+  "url": "https://thecompanychronicle.com/story/lme-aluminum-squeeze-third-intervention-december-14-2026"
  },
  {
   "when": "By Tue Dec 15 (time not confirmed)",
@@ -19,13 +19,6 @@
   "why": "Credit growth is a lead indicator for Chinese construction and metals demand.",
   "source": "IUX24",
   "url": "https://www.iux24.com/news/china-new-bank-lending-expected-to-rebound-in-november-despite-weak-demand-20261209/"
- },
- {
-  "when": "Mon Dec 14 night / Tue Dec 15 Beijing (time not confirmed)",
-  "event": "China November activity data: industrial output, retail sales, investment, property",
-  "why": "Shows whether China's steel and construction slump is deepening.",
-  "source": "Newsquawk",
-  "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
  },
  {
   "when": "Tue Dec 15, 7:30am",
@@ -110,5 +103,12 @@
   "why": "Shows whether funds are adding or cutting metal bets.",
   "source": "Helious calendar",
   "url": "https://helious.io/calendar/2026-w51"
+ },
+ {
+  "when": "Mon Dec 21 (usual Monday release, time not confirmed)",
+  "event": "AISI weekly US raw steel production (week ending Dec 19)",
+  "why": "Shows whether last week's 4.3% drop in mill output was a blip; it drives ferrous scrap demand.",
+  "source": "American Iron and Steel Institute",
+  "url": "https://www.steel.org/industry-data/"
  }
 ]
