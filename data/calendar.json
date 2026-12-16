@@ -1,59 +1,31 @@
 [
  {
-  "when": "Tue Dec 15 (time not confirmed)",
-  "event": "Trump-Xi meeting at the G20 in Miami",
-  "why": "The US-China trade truce expires Jan 10; an extension or a breakdown can move copper and the dollar.",
-  "source": "PiQ Markets",
-  "url": "https://piqmarkets.com/story/xi-and-trump-split-on-tariffs-as-g20-summit-opens-in-miami"
- },
- {
-  "when": "Tue Dec 15 (takes effect)",
-  "event": "LME halves aluminum lending premiums and its spread cap",
-  "why": "Meant to calm the cash squeeze, so cash aluminum could drop toward the three-month price.",
-  "source": "The Company Chronicle",
-  "url": "https://thecompanychronicle.com/story/lme-aluminum-squeeze-third-intervention-december-14-2026"
- },
- {
-  "when": "By Tue Dec 15 (time not confirmed)",
-  "event": "China November credit data: new loans, total social financing, M2",
-  "why": "Credit growth is a lead indicator for Chinese construction and metals demand.",
-  "source": "IUX24",
-  "url": "https://www.iux24.com/news/china-new-bank-lending-expected-to-rebound-in-november-despite-weak-demand-20261209/"
- },
- {
-  "when": "Tue Dec 15, 7:30am",
-  "event": "US Producer Price Index (November) and NY Empire State manufacturing",
-  "why": "Hot inflation would firm up January Fed hike bets and the dollar.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
- },
- {
   "when": "Wed Dec 16, 7:30am",
   "event": "US retail sales (November)",
   "why": "Consumer spending, including autos, shapes demand for steel and aluminum.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
  },
  {
   "when": "Wed Dec 16, 8:15am",
   "event": "US industrial production and capacity utilization (November)",
   "why": "Factory output tracks industrial scrap generation and metals demand.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
  },
  {
   "when": "Wed Dec 16, 8:45am",
   "event": "S&P Global flash US PMIs (December)",
   "why": "Early read on December manufacturing activity.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "source": "Saxo",
+  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
  },
  {
   "when": "Wed Dec 16, 9:00am",
   "event": "NAHB homebuilder sentiment index (December)",
-  "why": "Builder mood points to future housing starts and copper/steel use.",
-  "source": "RealtyWire",
-  "url": "https://realtywire.com/week-ahead-real-estate-december-14-2026/"
+  "why": "November was a 14-year low; builder mood points to future copper and steel use.",
+  "source": "NAHB",
+  "url": "https://www.nahb.org/news-and-economics/housing-economics/indices/nahb-wells-fargo-housing-market-index-release-dates"
  },
  {
   "when": "Wed Dec 16, after market close",
@@ -64,38 +36,45 @@
  },
  {
   "when": "Thu Dec 17, 7:30am",
-  "event": "US housing starts and building permits (November); jobless claims; Philly Fed",
+  "event": "US housing starts and building permits (November); Philly Fed",
   "why": "Housing is a major user of copper wire, rebar and aluminum.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "source": "Scotiabank calendar",
+  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+ },
+ {
+  "when": "Thu Dec 17, 7:30am",
+  "event": "US weekly jobless claims; import and export prices (November)",
+  "why": "Job market strength feeds into Fed hike odds and the dollar.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Thu Dec 17, 9:00am",
+  "event": "US pending home sales (November)",
+  "why": "Shows whether the housing slump is getting worse.",
+  "source": "Scotiabank calendar",
+  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
  },
  {
   "when": "Thu Dec 17 (times not confirmed)",
   "event": "Bank of England and European Central Bank rate decisions",
-  "why": "Moves in the euro and pound shift the dollar, which moves metal prices.",
-  "source": "Newsquawk",
-  "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
- },
- {
-  "when": "Thu Dec 17 (time not confirmed)",
-  "event": "Freddie Mac weekly mortgage rates",
-  "why": "Mortgage rates have climbed to about 7.23% after the Fed hike.",
-  "source": "RealtyWire",
-  "url": "https://realtywire.com/week-ahead-real-estate-december-14-2026/"
+  "why": "Markets expect hikes; moves in the pound and euro shift the dollar, which moves metal prices.",
+  "source": "Saxo",
+  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
  },
  {
   "when": "Fri Dec 18 (overnight, time not confirmed)",
   "event": "Bank of Japan rate decision",
-  "why": "Yen moves can swing the dollar and risk appetite.",
-  "source": "Newsquawk",
-  "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+  "why": "A hike to 1.50% is expected; yen moves can swing the dollar.",
+  "source": "Saxo",
+  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
  },
  {
   "when": "Fri Dec 18, 9:00am",
-  "event": "University of Michigan final consumer sentiment and inflation expectations (December)",
+  "event": "University of Michigan final consumer sentiment (December)",
   "why": "Inflation expectations feed into Fed hike odds.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "source": "Scotiabank calendar",
+  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
  },
  {
   "when": "Fri Dec 18, 2:30pm",
@@ -107,8 +86,36 @@
  {
   "when": "Mon Dec 21 (usual Monday release, time not confirmed)",
   "event": "AISI weekly US raw steel production (week ending Dec 19)",
-  "why": "Shows whether last week's 4.3% drop in mill output was a blip; it drives ferrous scrap demand.",
+  "why": "Shows whether the recent 4.3% drop in mill output was a blip; it drives ferrous scrap demand.",
   "source": "American Iron and Steel Institute",
   "url": "https://www.steel.org/industry-data/"
+ },
+ {
+  "when": "Tue Dec 22, 9:00am",
+  "event": "US consumer confidence and Richmond Fed manufacturing (December)",
+  "why": "Signals demand for cars, appliances and factory goods.",
+  "source": "Scotiabank calendar",
+  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+ },
+ {
+  "when": "Wed Dec 23, 7:30am",
+  "event": "US GDP (third-quarter final), personal income and spending with PCE inflation, durable goods orders (November)",
+  "why": "PCE is the Fed's preferred inflation measure; durable goods track metal-heavy manufacturing.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Wed Dec 23, 9:00am",
+  "event": "US new home sales (November)",
+  "why": "New homes use more copper, steel and aluminum than resales.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Thu Dec 24, 7:30am",
+  "event": "US weekly jobless claims",
+  "why": "Last labor reading before Christmas, when thin trading can exaggerate price moves.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
  }
 ]
