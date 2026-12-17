@@ -1,43 +1,8 @@
 [
  {
-  "when": "Wed Dec 16, 7:30am",
-  "event": "US retail sales (November)",
-  "why": "Consumer spending, including autos, shapes demand for steel and aluminum.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
-  "when": "Wed Dec 16, 8:15am",
-  "event": "US industrial production and capacity utilization (November)",
-  "why": "Factory output tracks industrial scrap generation and metals demand.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
-  "when": "Wed Dec 16, 8:45am",
-  "event": "S&P Global flash US PMIs (December)",
-  "why": "Early read on December manufacturing activity.",
-  "source": "Saxo",
-  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
- },
- {
-  "when": "Wed Dec 16, 9:00am",
-  "event": "NAHB homebuilder sentiment index (December)",
-  "why": "November was a 14-year low; builder mood points to future copper and steel use.",
-  "source": "NAHB",
-  "url": "https://www.nahb.org/news-and-economics/housing-economics/indices/nahb-wells-fargo-housing-market-index-release-dates"
- },
- {
-  "when": "Wed Dec 16, after market close",
-  "event": "Lennar fourth-quarter results",
-  "why": "A large homebuilder's outlook on demand at 7%+ mortgage rates.",
-  "source": "RealtyWire",
-  "url": "https://realtywire.com/week-ahead-real-estate-december-14-2026/"
- },
- {
   "when": "Thu Dec 17, 7:30am",
   "event": "US housing starts and building permits (November); Philly Fed",
-  "why": "Housing is a major user of copper wire, rebar and aluminum.",
+  "why": "Builder confidence just fell to 24, near a 15-year low; housing is a major user of copper wire, rebar and aluminum.",
   "source": "Scotiabank calendar",
   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
  },
@@ -56,11 +21,11 @@
   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
  },
  {
-  "when": "Thu Dec 17 (times not confirmed)",
+  "when": "Thu Dec 17, early morning (usually 6:00am and 7:15am)",
   "event": "Bank of England and European Central Bank rate decisions",
-  "why": "Markets expect hikes; moves in the pound and euro shift the dollar, which moves metal prices.",
-  "source": "Saxo",
-  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
+  "why": "A European hike is seen as nearly certain and a British one is a closer call; surprises move the dollar and metals.",
+  "source": "SpreadEx",
+  "url": "https://www.spreadex.com/financials/news-analysis/spreadex-market-update/17-12-2026"
  },
  {
   "when": "Fri Dec 18 (overnight, time not confirmed)",
