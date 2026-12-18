@@ -1,40 +1,5 @@
 [
  {
-  "when": "Thu Dec 17, 7:30am",
-  "event": "US housing starts and building permits (November); Philly Fed",
-  "why": "Builder confidence just fell to 24, near a 15-year low; housing is a major user of copper wire, rebar and aluminum.",
-  "source": "Scotiabank calendar",
-  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
- },
- {
-  "when": "Thu Dec 17, 7:30am",
-  "event": "US weekly jobless claims; import and export prices (November)",
-  "why": "Job market strength feeds into Fed hike odds and the dollar.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
-  "when": "Thu Dec 17, 9:00am",
-  "event": "US pending home sales (November)",
-  "why": "Shows whether the housing slump is getting worse.",
-  "source": "Scotiabank calendar",
-  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
- },
- {
-  "when": "Thu Dec 17, early morning (usually 6:00am and 7:15am)",
-  "event": "Bank of England and European Central Bank rate decisions",
-  "why": "A European hike is seen as nearly certain and a British one is a closer call; surprises move the dollar and metals.",
-  "source": "SpreadEx",
-  "url": "https://www.spreadex.com/financials/news-analysis/spreadex-market-update/17-12-2026"
- },
- {
-  "when": "Fri Dec 18 (overnight, time not confirmed)",
-  "event": "Bank of Japan rate decision",
-  "why": "A hike to 1.50% is expected; yen moves can swing the dollar.",
-  "source": "Saxo",
-  "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026"
- },
- {
   "when": "Fri Dec 18, 9:00am",
   "event": "University of Michigan final consumer sentiment (December)",
   "why": "Inflation expectations feed into Fed hike odds.",
@@ -54,6 +19,13 @@
   "why": "Shows whether the recent 4.3% drop in mill output was a blip; it drives ferrous scrap demand.",
   "source": "American Iron and Steel Institute",
   "url": "https://www.steel.org/industry-data/"
+ },
+ {
+  "when": "Mon Dec 21 (time not confirmed)",
+  "event": "Volkswagen union committee votes on recommending strikes",
+  "why": "Strikes could begin once the labor truce ends at year end; that would cut demand for steel, aluminum and converter metals.",
+  "source": "Automotive Supply Chain Risk Digest",
+  "url": "https://automotive-risk-digest.elmanalytics.com/p/automotive-supply-chain-risk-digest-513-20261217"
  },
  {
   "when": "Tue Dec 22, 9:00am",
@@ -80,6 +52,13 @@
   "when": "Thu Dec 24, 7:30am",
   "event": "US weekly jobless claims",
   "why": "Last labor reading before Christmas, when thin trading can exaggerate price moves.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Wed Dec 30, 1:00pm",
+  "event": "Fed minutes from the December meeting",
+  "why": "Shows how close officials are to a January rate hike; a tough tone would lift the dollar.",
   "source": "Xoomar calendar",
   "url": "https://xoomar.com/markets/calendar"
  }
