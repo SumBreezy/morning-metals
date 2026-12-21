@@ -1,31 +1,17 @@
 [
  {
-  "when": "Fri Dec 18, 9:00am",
-  "event": "University of Michigan final consumer sentiment (December)",
-  "why": "Inflation expectations feed into Fed hike odds.",
-  "source": "Scotiabank calendar",
-  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
- },
- {
-  "when": "Fri Dec 18, 2:30pm",
-  "event": "CFTC Commitments of Traders (gold, copper positioning)",
-  "why": "Shows whether funds are adding or cutting metal bets.",
-  "source": "Helious calendar",
-  "url": "https://helious.io/calendar/2026-w51"
+  "when": "Mon Dec 21 (time not confirmed)",
+  "event": "Volkswagen union commission votes on warning strikes",
+  "why": "A yes vote clears the way for January walkouts, which would cut demand for steel, aluminum and converter metals.",
+  "source": "Reuters via TradingView",
+  "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q1QV:0-ig-metall-s-commission-to-vote-on-warning-strikes-at-volkswagen-on-december-21/"
  },
  {
   "when": "Mon Dec 21 (usual Monday release, time not confirmed)",
   "event": "AISI weekly US raw steel production (week ending Dec 19)",
-  "why": "Shows whether the recent 4.3% drop in mill output was a blip; it drives ferrous scrap demand.",
+  "why": "Mill output drives ferrous scrap demand.",
   "source": "American Iron and Steel Institute",
   "url": "https://www.steel.org/industry-data/"
- },
- {
-  "when": "Mon Dec 21 (time not confirmed)",
-  "event": "Volkswagen union committee votes on recommending strikes",
-  "why": "Strikes could begin once the labor truce ends at year end; that would cut demand for steel, aluminum and converter metals.",
-  "source": "Automotive Supply Chain Risk Digest",
-  "url": "https://automotive-risk-digest.elmanalytics.com/p/automotive-supply-chain-risk-digest-513-20261217"
  },
  {
   "when": "Tue Dec 22, 9:00am",
@@ -36,10 +22,17 @@
  },
  {
   "when": "Wed Dec 23, 7:30am",
-  "event": "US GDP (third-quarter final), personal income and spending with PCE inflation, durable goods orders (November)",
-  "why": "PCE is the Fed's preferred inflation measure; durable goods track metal-heavy manufacturing.",
+  "event": "US PCE inflation with personal income and spending (November)",
+  "why": "The week's big one: this is the Fed's preferred inflation measure. A hot number would lift the dollar and weigh on metals.",
   "source": "Xoomar calendar",
   "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Wed Dec 23, 7:30am",
+  "event": "US durable goods orders (November) and third-quarter GDP (final)",
+  "why": "Durable goods track metal-heavy manufacturing; orders are forecast to slip about 0.5%.",
+  "source": "RoboForex week ahead",
+  "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
  },
  {
   "when": "Wed Dec 23, 9:00am",
@@ -56,9 +49,30 @@
   "url": "https://xoomar.com/markets/calendar"
  },
  {
+  "when": "Thu Dec 24, 12:00pm",
+  "event": "US stock markets close early; closed Fri Dec 25 for Christmas",
+  "why": "Expect thin metals trading and few fresh prices until Monday, Dec 28.",
+  "source": "RoboForex week ahead",
+  "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+ },
+ {
+  "when": "Wed Dec 30, 8:45am",
+  "event": "Chicago PMI (December)",
+  "why": "A direct read on factory activity in our area.",
+  "source": "Scotiabank calendar",
+  "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
+ },
+ {
   "when": "Wed Dec 30, 1:00pm",
   "event": "Fed minutes from the December meeting",
   "why": "Shows how close officials are to a January rate hike; a tough tone would lift the dollar.",
+  "source": "Xoomar calendar",
+  "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Thu Dec 31, 7:30am",
+  "event": "US weekly jobless claims",
+  "why": "Very low claims keep pressure on the Fed to raise rates.",
   "source": "Xoomar calendar",
   "url": "https://xoomar.com/markets/calendar"
  }
