@@ -1,19 +1,5 @@
 [
  {
-  "when": "Mon Dec 21 (time not confirmed)",
-  "event": "Volkswagen union commission votes on warning strikes",
-  "why": "A yes vote clears the way for January walkouts, which would cut demand for steel, aluminum and converter metals.",
-  "source": "Reuters via TradingView",
-  "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q1QV:0-ig-metall-s-commission-to-vote-on-warning-strikes-at-volkswagen-on-december-21/"
- },
- {
-  "when": "Mon Dec 21 (usual Monday release, time not confirmed)",
-  "event": "AISI weekly US raw steel production (week ending Dec 19)",
-  "why": "Mill output drives ferrous scrap demand.",
-  "source": "American Iron and Steel Institute",
-  "url": "https://www.steel.org/industry-data/"
- },
- {
   "when": "Tue Dec 22, 9:00am",
   "event": "US consumer confidence and Richmond Fed manufacturing (December)",
   "why": "Signals demand for cars, appliances and factory goods.",
@@ -44,7 +30,7 @@
  {
   "when": "Thu Dec 24, 7:30am",
   "event": "US weekly jobless claims",
-  "why": "Last labor reading before Christmas, when thin trading can exaggerate price moves.",
+  "why": "Very low claims keep pressure on the Fed to raise rates.",
   "source": "Xoomar calendar",
   "url": "https://xoomar.com/markets/calendar"
  },
@@ -54,6 +40,20 @@
   "why": "Expect thin metals trading and few fresh prices until Monday, Dec 28.",
   "source": "RoboForex week ahead",
   "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+ },
+ {
+  "when": "Mon Dec 28 (usual Monday release, time not confirmed)",
+  "event": "AISI weekly US raw steel production (week ending Dec 26)",
+  "why": "Mill output shows how much scrap the mills are melting heading into January buying.",
+  "source": "American Iron and Steel Institute",
+  "url": "https://www.steel.org/industry-data/"
+ },
+ {
+  "when": "Tue Dec 29, 8:00am",
+  "event": "S&P CoreLogic Case-Shiller home prices (October)",
+  "why": "Another read on housing, which drives copper and steel demand.",
+  "source": "S&P Dow Jones Indices",
+  "url": "https://www.spglobal.com/spdji/en/index-family/indicators/sp-corelogic-case-shiller/"
  },
  {
   "when": "Wed Dec 30, 8:45am",
@@ -70,10 +70,24 @@
   "url": "https://xoomar.com/markets/calendar"
  },
  {
+  "when": "Wed Dec 30 (evening Central)",
+  "event": "China official manufacturing PMI (December)",
+  "why": "China uses about half the world's copper and steel; a weak reading pressures metals.",
+  "source": "National Bureau of Statistics of China",
+  "url": "https://www.stats.gov.cn/english/"
+ },
+ {
   "when": "Thu Dec 31, 7:30am",
   "event": "US weekly jobless claims",
   "why": "Very low claims keep pressure on the Fed to raise rates.",
   "source": "Xoomar calendar",
   "url": "https://xoomar.com/markets/calendar"
+ },
+ {
+  "when": "Fri Jan 1",
+  "event": "US markets closed for New Year's Day; US threat of 50% tariff on Canadian vehicles and parts takes effect if no deal",
+  "why": "A tariff hike would hit car output on both sides of the border and metal demand.",
+  "source": "N Globe",
+  "url": "https://nglobenews.com/en/article/canada-carney-us-tariff-deal-almost-there-holidays-2026-12-19"
  }
 ]

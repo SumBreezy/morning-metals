@@ -4,7 +4,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Bare bright copper",
-  "price": 4.4,
+  "price": 4.47,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -14,7 +14,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 copper",
-  "price": 4.29,
+  "price": 4.36,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -24,7 +24,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#2 copper",
-  "price": 4.1,
+  "price": 4.17,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -34,7 +34,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Sheet copper",
-  "price": 4.0,
+  "price": 4.07,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -44,7 +44,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Buss bar",
-  "price": 4.1,
+  "price": 4.17,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -54,7 +54,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 insulated wire (90%)",
-  "price": 3.71,
+  "price": 3.77,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -64,7 +64,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "#1 insulated wire (80%)",
-  "price": 3.23,
+  "price": 3.29,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -74,7 +74,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Romex",
-  "price": 2.37,
+  "price": 2.41,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -84,7 +84,7 @@
   "area": "Chicago Heights",
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "material": "Wire harness",
-  "price": 1.48,
+  "price": 1.52,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices"
@@ -275,7 +275,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "Tin coated copper",
-  "price": 4.13,
+  "price": 4.2,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -285,7 +285,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "#1 house wire",
-  "price": 2.9,
+  "price": 2.95,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -295,7 +295,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "#2 insulated wire (60%)",
-  "price": 2.18,
+  "price": 2.22,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -445,7 +445,7 @@
   "address": "551 E. Lincoln Hwy, Chicago Heights, IL",
   "url": "https://www.bigdaddyscrap.com/what-we-buy-prices",
   "material": "Heliax wire",
-  "price": 1.94,
+  "price": 1.98,
   "unit": "$/lb",
   "as_of": ""
  },
@@ -464,16 +464,6 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Bare bright copper",
-  "price": 4.45,
-  "unit": "$/lb",
-  "as_of": "",
-  "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
- },
- {
-  "yard": "Central Metal Recycling",
-  "area": "West Side Chicago",
-  "address": "5618 W. Fillmore St, Chicago, IL 60644",
-  "material": "#1 copper",
   "price": 4.35,
   "unit": "$/lb",
   "as_of": "",
@@ -483,8 +473,18 @@
   "yard": "Central Metal Recycling",
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
+  "material": "#1 copper",
+  "price": 4.25,
+  "unit": "$/lb",
+  "as_of": "",
+  "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
+ },
+ {
+  "yard": "Central Metal Recycling",
+  "area": "West Side Chicago",
+  "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "#2 copper",
-  "price": 4.15,
+  "price": 4.1,
   "unit": "$/lb",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -544,7 +544,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Unprepared HMS",
-  "price": 245,
+  "price": 250,
   "unit": "$/net ton",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -554,7 +554,7 @@
   "area": "West Side Chicago",
   "address": "5618 W. Fillmore St, Chicago, IL 60644",
   "material": "Sheet iron",
-  "price": 230,
+  "price": 240,
   "unit": "$/net ton",
   "as_of": "",
   "url": "https://centralmetalrecycling.net/pricing-recycling-central-metal/"
@@ -564,9 +564,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Bare bright copper",
-  "price": 4.14,
+  "price": 4.12,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -574,9 +574,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 copper",
-  "price": 3.96,
+  "price": 3.94,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -584,9 +584,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#2 copper",
-  "price": 3.43,
+  "price": 3.41,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -594,9 +594,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 insulated wire",
-  "price": 2.51,
+  "price": 2.49,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -604,9 +604,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Yellow brass",
-  "price": 2.36,
+  "price": 2.34,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -614,9 +614,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Red brass",
-  "price": 3.09,
+  "price": 3.06,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -626,7 +626,7 @@
   "material": "Aluminum wheels",
   "price": 0.91,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -636,7 +636,7 @@
   "material": "Cast aluminum",
   "price": 0.38,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -646,7 +646,7 @@
   "material": "Aluminum cans",
   "price": 0.51,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -656,7 +656,7 @@
   "material": "304 stainless",
   "price": 0.32,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -674,9 +674,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Cast iron rotors",
-  "price": 0.17,
+  "price": 0.19,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -686,7 +686,7 @@
   "material": "Heavy steel",
   "price": 0.11,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -694,9 +694,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Sheet iron",
-  "price": 0.14,
+  "price": 0.15,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -706,7 +706,7 @@
   "material": "Copper radiators",
   "price": 1.06,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -716,7 +716,7 @@
   "material": "Aluminum extrusions",
   "price": 0.56,
   "unit": "$/lb",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -726,7 +726,7 @@
   "material": "Sheet iron",
   "price": 314,
   "unit": "$/ton",
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-09",
   "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
