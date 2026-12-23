@@ -2,128 +2,128 @@
  {
   "group": "Precious & PGMs",
   "metal": "Gold",
-  "price": 3617.7,
+  "price": 3598.5,
   "unit": "$/oz",
-  "change_pct": -1.07,
-  "as_of": "2026-12-21",
-  "source": "Kitco NY spot close Mon Dec 21: bid $3,617.70 (worked out from Kitco's Dec 21 23:05 ET table, bid $3,609.20, -$8.50 vs the close); % vs Dec 18 row. Cross-check: COMEX Feb settled $3,635.90 (-$42.00, -1.1%). USAGOLD had gold at $3,638 (-0.7%) during the day ahead of Wednesday's PCE data"
+  "change_pct": -0.53,
+  "as_of": "2026-12-22",
+  "source": "Kitco NY spot close Tue Dec 22: bid $3,598.50 (worked out from Kitco's Dec 23 01:20 ET table, bid $3,592.20, -$6.30 vs the close); % vs Dec 21 row. Cross-check: Kitco news had spot gold at $3,595.50 (-$22.20, -0.6%) at 4:28pm ET; Rio Times had $3,606 (-0.5%) as the 10-year Treasury yield topped 5%"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Silver",
-  "price": 41.97,
+  "price": 41.46,
   "unit": "$/oz",
-  "change_pct": -1.87,
-  "as_of": "2026-12-21",
-  "source": "Kitco NY spot close Mon Dec 21: bid $41.97 (worked out from Kitco's Dec 21 23:05 ET table, bid $41.58, -$0.39 vs the close); % vs Dec 18 row. Cross-check: COMEX Mar settled $42.306 (-$0.833, -1.9%). Trading Economics says silver is testing a 15-month low near $42"
+  "change_pct": -1.22,
+  "as_of": "2026-12-22",
+  "source": "Kitco NY spot close Tue Dec 22: bid $41.46 (worked out from Kitco's Dec 23 01:20 ET table, bid $40.88, -$0.578 vs the close); % vs Dec 21 row. Cross-check: Kitco news had spot silver at $41.35 (-1.5%) at 4:28pm ET"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Platinum",
-  "price": 1325.0,
+  "price": 1315.0,
   "unit": "$/oz",
-  "change_pct": -0.6,
-  "as_of": "2026-12-21",
-  "source": "Kitco NY spot close Mon Dec 21: midpoint $1,325 (bid $1,320 / ask $1,330, worked out from Kitco's 23:05 ET table, bid $1,314 / ask $1,324, -$6 vs the close); % vs Dec 18 row. NYMEX Jan settled $1,315.70 (-$4.90)"
+  "change_pct": -0.75,
+  "as_of": "2026-12-22",
+  "source": "Kitco NY spot close Tue Dec 22: midpoint $1,315 (bid $1,310 / ask $1,320, worked out from Kitco's Dec 23 01:20 ET table, bid $1,297 / ask $1,307, -$13 vs the close); % vs Dec 21 row. Kitco platinum chart page also implies a $1,310 bid close"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Palladium",
-  "price": 919.0,
+  "price": 908.0,
   "unit": "$/oz",
-  "change_pct": -1.08,
-  "as_of": "2026-12-21",
-  "source": "Kitco NY spot close Mon Dec 21: midpoint $919 (bid $899 / ask $939, worked out from Kitco's 23:05 ET table, bid $893 / ask $933, -$6 vs the close); % vs Dec 18 row. NYMEX Mar settled $914.10 (-$4.20)"
+  "change_pct": -1.2,
+  "as_of": "2026-12-22",
+  "source": "Kitco NY spot close Tue Dec 22: midpoint $908 (bid $888 / ask $928, worked out from Kitco's Dec 23 01:20 ET table, bid $883 / ask $923, -$5 vs the close); % vs Dec 21 row. GoldStockCanada had palladium down 1.4% in Canadian dollars Tuesday"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Rhodium",
-  "price": 8450.0,
+  "price": 8500.0,
   "unit": "$/oz",
-  "change_pct": 0.0,
-  "as_of": "2026-12-21",
-  "source": "Kitco bid $7,950 / ask $8,950, midpoint $8,450 (Kitco table stamped Dec 21, 2026 18:00 ET, 0.00% day change); % vs Dec 18 row. Johnson Matthey failed: no JM price table could be reached (only its base-price disclaimer page loaded, with no prices). Other numbers seen: Trading Economics $8,650 (Dec 22, unchanged). Kitco used as the first source with a dated price within 3 business days"
+  "change_pct": 0.59,
+  "as_of": "2026-12-22",
+  "source": "Kitco bid $8,000 / ask $9,000, midpoint $8,500 (Kitco table stamped Dec 22, 2026 18:00 ET, 0.00% day change shown); % vs Dec 21 row ($8,450). Johnson Matthey failed: still no JM price table reachable (only its base-price disclaimer page loads, with no prices). Other numbers seen: Trading Economics $8,675 (Dec 22/23, prior close $8,650). Kitco used as the first source with a dated price within 3 business days"
  },
  {
   "group": "Base metals",
   "metal": "Copper (COMEX)",
-  "price": 5.4825,
+  "price": 5.39,
   "unit": "$/lb",
-  "change_pct": 0.6,
-  "as_of": "2026-12-21",
-  "source": "COMEX March copper settled Mon Dec 21 at $5.4825/lb, +$0.0325 (CME daily bulletin, preliminary). December contract settled $5.4160, January $5.4290. Early Tuesday nearby copper was about $5.40, down 0.3% (Trading Economics)"
+  "change_pct": -0.55,
+  "as_of": "2026-12-22",
+  "source": "COMEX copper about $5.39/lb at the Tue Dec 22 close (Trading Economics: $5.39 early Dec 23, +0.07% vs prior close; Monday it showed $5.42). CME settlement table could not be loaded, so this is TE's nearby price, not the March settle used in the Dec 21 row ($5.4825); change_pct is on TE's own basis ($5.42 -> $5.39). MetalCharts showed $5.40 (-0.5%) on Dec 22. Copper fell as the US chip-export bill revived AI-demand worries"
  },
  {
   "group": "Base metals",
   "metal": "Copper (LME official)",
-  "price": 11961.0,
+  "price": 11858.0,
   "unit": "$/t",
-  "change_pct": 0.8,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall): $11,961 vs $11,866 Dec 18. 3-month official $12,031. Early Tuesday 3-month was up 0.3% at $12,039 (Reuters via Business Recorder)"
+  "change_pct": -0.86,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall): $11,858 vs $11,961 Dec 21. 3-month official $11,910 (Rio Times: 3-month down about 1.0% from $12,031)"
  },
  {
   "group": "Base metals",
   "metal": "Aluminum (LME)",
-  "price": 2895.0,
+  "price": 2780.0,
   "unit": "$/t",
-  "change_pct": -1.03,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall): $2,895 vs $2,925 Dec 18. 3-month official $2,702, so metal for immediate delivery still costs about $193 more"
+  "change_pct": -3.97,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall): $2,780 vs $2,895 Dec 21. 3-month official $2,695.50, so the premium for immediate metal shrank to about $85 from $193"
  },
  {
   "group": "Base metals",
   "metal": "Zinc (LME)",
-  "price": 3550.5,
+  "price": 3565.0,
   "unit": "$/t",
-  "change_pct": 0.4,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall): $3,550.50 vs $3,536.50 Dec 18. 3-month official $3,541"
+  "change_pct": 0.41,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall): $3,565 vs $3,550.50 Dec 21. 3-month official $3,558; zinc was the only LME metal up Tuesday (Business Recorder)"
  },
  {
   "group": "Base metals",
   "metal": "Nickel (LME)",
-  "price": 14900.0,
+  "price": 14770.0,
   "unit": "$/t",
-  "change_pct": 0.64,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall): $14,900 vs $14,805 Dec 18. 3-month official $15,090"
+  "change_pct": -0.87,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall): $14,770 vs $14,900 Dec 21. 3-month official $14,970"
  },
  {
   "group": "Base metals",
   "metal": "Tin (Shanghai spot)",
-  "price": 42100.0,
+  "price": 41425.0,
   "unit": "$/t",
-  "change_pct": 2.31,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $42,100 vs $41,150 Dec 18. 3-month official $41,605"
+  "change_pct": -1.6,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall), used as no SMM spot in $/t (same basis as prior rows): $41,425 vs $42,100 Dec 21. 3-month official $41,255"
  },
  {
   "group": "Base metals",
   "metal": "Lead (LME spot)",
-  "price": 1851.5,
+  "price": 1854.5,
   "unit": "$/t",
-  "change_pct": 0.24,
-  "as_of": "2026-12-21",
-  "source": "LME official cash price Dec 21 (Westmetall): $1,851.50 vs $1,847 Dec 18. 3-month official $1,874"
+  "change_pct": 0.16,
+  "as_of": "2026-12-22",
+  "source": "LME official cash price Dec 22 (Westmetall): $1,854.50 vs $1,851.50 Dec 21. 3-month official $1,873"
  },
  {
   "group": "Steel & ferrous",
   "metal": "US Midwest HRC steel",
-  "price": 1478.0,
+  "price": 1481.0,
   "unit": "$/st",
-  "change_pct": 0.27,
-  "as_of": "2026-12-21",
-  "source": "Trading Economics US HRC (CME Midwest futures basis): previous close $1,478 (Dec 21); % vs Dec 18 row ($1,474). Early Tuesday TE showed $1,481. Other check: CME January HRC settled $1,457, +$5 (Dec 21)"
+  "change_pct": 0.2,
+  "as_of": "2026-12-22",
+  "source": "Trading Economics US HRC (CME Midwest futures basis): previous close $1,481 (Dec 22); % vs Dec 21 row ($1,478). Early Wednesday TE showed $1,491 (+0.7%)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "Iron ore (62% Fe)",
-  "price": 89.16,
+  "price": 89.0,
   "unit": "$/t",
-  "change_pct": -0.39,
-  "as_of": "2026-12-21",
-  "source": "Trading Economics (62% Fe CFR, CFD basis) Dec 21: $89.16, -$0.35 vs $89.51 Dec 18. GMK Center: KORE 62% Fe Qingdao was $87.60 on Dec 17, down 5% in a month"
+  "change_pct": -0.18,
+  "as_of": "2026-12-22",
+  "source": "Trading Economics (62% Fe CFR Tianjin, CFD basis) Dec 22: $89.00, -$0.16 vs $89.16 Dec 21. Singapore futures touched a 4-year low near $85 on Dec 21 (Reuters)"
  },
  {
   "group": "Steel & ferrous",
@@ -132,6 +132,6 @@
   "unit": "$/t",
   "change_pct": 1.26,
   "as_of": "2026-12-01",
-  "source": "Kept from Dec 1 (no newer confirmed deal found, checked again Dec 22): Kalkine (Dec 2) US-origin HMS 1&2 80:20 tradable ~$403/t CFR Turkey on Dec 1 (EU-origin $392). S&P Global (via SteelOrbis, Dec 21) says Turkish import scrap averaged $378/t CFR in Jan-Nov and expects prices to stay rangebound in 2027"
+  "source": "Kept from Dec 1 (no newer confirmed deal found, checked again Dec 23): Kalkine (Dec 2) put HMS 1&2 80:20 at $401/t CFR Turkey for Nov 25-27, with US/premium-origin tradable at $398-404 (row uses $403 for US origin on Dec 1). BigMint reported an $8/t drop on lower European offers but its page could not be read to confirm the level or date"
  }
 ]
