@@ -1,26 +1,5 @@
 [
  {
-  "when": "Wed Dec 23, 7:30am",
-  "event": "US PCE inflation with personal income and spending (November)",
-  "why": "The week's big one: this is the Fed's preferred inflation measure. A hot number would lift the dollar and weigh on metals.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
-  "when": "Wed Dec 23, 7:30am",
-  "event": "US durable goods orders (November) and third-quarter GDP (final)",
-  "why": "Durable goods track metal-heavy manufacturing; orders are forecast to slip about 0.5%.",
-  "source": "RoboForex week ahead",
-  "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
- },
- {
-  "when": "Wed Dec 23, 9:00am",
-  "event": "US new home sales (November)",
-  "why": "New homes use more copper, steel and aluminum than resales.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
   "when": "Thu Dec 24, 7:30am",
   "event": "US weekly jobless claims",
   "why": "Very low claims keep pressure on the Fed to raise rates.",
@@ -82,5 +61,19 @@
   "why": "A tariff hike would hit car output on both sides of the border and metal demand.",
   "source": "N Globe",
   "url": "https://nglobenews.com/en/article/canada-carney-us-tariff-deal-almost-there-holidays-2026-12-19"
+ },
+ {
+  "when": "Mon Jan 4, 9:00am (usual first-business-day release, not confirmed)",
+  "event": "ISM manufacturing index (December)",
+  "why": "The first big US factory reading of the new year; factory activity drives demand for steel, aluminum and copper.",
+  "source": "Institute for Supply Management",
+  "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"
+ },
+ {
+  "when": "Fri Jan 8, 7:30am (usual schedule, not confirmed)",
+  "event": "US jobs report (December)",
+  "why": "A strong jobs number would add to January rate-hike odds and lift the dollar.",
+  "source": "Bureau of Labor Statistics",
+  "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
  }
 ]
