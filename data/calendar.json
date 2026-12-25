@@ -1,17 +1,17 @@
 [
  {
-  "when": "Thu Dec 24, 7:30am",
-  "event": "US weekly jobless claims",
-  "why": "Very low claims keep pressure on the Fed to raise rates.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
+  "when": "Sat Dec 26, about 7:30pm (Sun Dec 27 in Beijing; usual monthly date, not confirmed)",
+  "event": "China industrial profits (January-November)",
+  "why": "Falling factory profits in China point to weaker demand for copper, steel and aluminum.",
+  "source": "National Bureau of Statistics of China",
+  "url": "https://www.stats.gov.cn/english/"
  },
  {
-  "when": "Thu Dec 24, 12:00pm",
-  "event": "US stock markets close early; closed Fri Dec 25 for Christmas",
-  "why": "Expect thin metals trading and few fresh prices until Monday, Dec 28.",
-  "source": "RoboForex week ahead",
-  "url": "https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/"
+  "when": "Mon Dec 28",
+  "event": "US metals and stock markets back to a full session after Christmas",
+  "why": "First full trading day for fresh copper, gold and PGM prices after the holiday.",
+  "source": "CME Group holiday calendar",
+  "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf"
  },
  {
   "when": "Mon Dec 28 (usual Monday release, time not confirmed)",

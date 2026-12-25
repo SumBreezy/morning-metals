@@ -582,6 +582,12 @@
   "note": "close"
  },
  {
+  "metal": "Copper (COMEX)",
+  "date": "2026-12-24",
+  "price": 5.455,
+  "note": "close"
+ },
+ {
   "metal": "Copper (LME official)",
   "date": "2026-10-16",
   "price": 14595,
@@ -1170,6 +1176,12 @@
   "note": "close"
  },
  {
+  "metal": "Gold",
+  "date": "2026-12-24",
+  "price": 3636.1,
+  "note": "close"
+ },
+ {
   "metal": "HMS 1&2 80:20 (Turkey import)",
   "date": "2026-10-03",
   "price": 403,
@@ -1503,6 +1515,12 @@
   "metal": "Iron ore (62% Fe)",
   "date": "2026-12-23",
   "price": 88.89,
+  "note": "close"
+ },
+ {
+  "metal": "Iron ore (62% Fe)",
+  "date": "2026-12-24",
+  "price": 88.81,
   "note": "close"
  },
  {
@@ -2400,6 +2418,12 @@
   "note": "close"
  },
  {
+  "metal": "Palladium",
+  "date": "2026-12-24",
+  "price": 935.0,
+  "note": "close"
+ },
+ {
   "metal": "Platinum",
   "date": "2026-09-16",
   "price": 1794.38,
@@ -2703,6 +2727,12 @@
   "metal": "Platinum",
   "date": "2026-12-23",
   "price": 1357.0,
+  "note": "close"
+ },
+ {
+  "metal": "Platinum",
+  "date": "2026-12-24",
+  "price": 1384.0,
   "note": "close"
  },
  {
@@ -3066,6 +3096,12 @@
   "note": "daily price, Kitco bid/ask midpoint"
  },
  {
+  "metal": "Rhodium",
+  "date": "2026-12-24",
+  "price": 9800.0,
+  "note": "daily price, Kitco bid/ask midpoint"
+ },
+ {
   "metal": "Silver",
   "date": "2026-09-16",
   "price": 65.1945,
@@ -3369,6 +3405,12 @@
   "metal": "Silver",
   "date": "2026-12-23",
   "price": 41.99,
+  "note": "close"
+ },
+ {
+  "metal": "Silver",
+  "date": "2026-12-24",
+  "price": 42.5,
   "note": "close"
  },
  {
