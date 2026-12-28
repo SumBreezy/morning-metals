@@ -1,17 +1,24 @@
 [
  {
-  "when": "Sat Dec 26, about 7:30pm (Sun Dec 27 in Beijing; usual monthly date, not confirmed)",
-  "event": "China industrial profits (January-November)",
-  "why": "Falling factory profits in China point to weaker demand for copper, steel and aluminum.",
-  "source": "National Bureau of Statistics of China",
-  "url": "https://www.stats.gov.cn/english/"
+  "when": "Mon Dec 28, 7:30am",
+  "event": "US goods trade balance and wholesale/retail inventories (November, advance)",
+  "why": "Imports and stockpiles show how much metal and goods are flowing; first data of the week.",
+  "source": "PrimeXBT calendar",
+  "url": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
  },
  {
-  "when": "Mon Dec 28",
-  "event": "US metals and stock markets back to a full session after Christmas",
-  "why": "First full trading day for fresh copper, gold and PGM prices after the holiday.",
-  "source": "CME Group holiday calendar",
-  "url": "https://www.cmegroup.com/tools-information/holiday-calendar/files/2026/christmas-holiday-settlement-times-2026.pdf"
+  "when": "Mon Dec 28, 9:30am",
+  "event": "Dallas Fed manufacturing index (December)",
+  "why": "An early read on factory demand for steel and aluminum.",
+  "source": "PrimeXBT calendar",
+  "url": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
+ },
+ {
+  "when": "Mon Dec 28 (all day)",
+  "event": "US markets back to a full session; London Metal Exchange still closed for the UK holiday, reopens Tue Dec 29",
+  "why": "COMEX copper and gold trade today, but fresh LME prices for aluminum, nickel, zinc and lead come Tuesday.",
+  "source": "Business Recorder (Reuters)",
+  "url": "https://www.brecorder.com/news/40455286"
  },
  {
   "when": "Mon Dec 28 (usual Monday release, time not confirmed)",
@@ -57,10 +64,10 @@
  },
  {
   "when": "Fri Jan 1",
-  "event": "US markets closed for New Year's Day; US threat of 50% tariff on Canadian vehicles and parts takes effect if no deal",
-  "why": "A tariff hike would hit car output on both sides of the border and metal demand.",
-  "source": "N Globe",
-  "url": "https://nglobenews.com/en/article/canada-carney-us-tariff-deal-almost-there-holidays-2026-12-19"
+  "event": "US markets closed for New Year's Day; deadline for Trump to sign or veto the chip export bill; US threat of 50% tariff on Canadian vehicles and parts",
+  "why": "A veto fight or China rare earth curbs, or a tariff hike on Canadian cars, would hit auto output and metal demand.",
+  "source": "Tech Times (Reuters)",
+  "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
  },
  {
   "when": "Mon Jan 4, 9:00am (usual first-business-day release, not confirmed)",
@@ -75,5 +82,12 @@
   "why": "A strong jobs number would add to January rate-hike odds and lift the dollar.",
   "source": "Bureau of Labor Statistics",
   "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+ },
+ {
+  "when": "Sun Jan 10",
+  "event": "China's pause on its broader rare earth export rules ends",
+  "why": "If the pause isn't extended, supply worries for magnets and chips could jolt car and electronics makers.",
+  "source": "Tech Times (Reuters)",
+  "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
  }
 ]

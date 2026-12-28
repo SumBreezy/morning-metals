@@ -564,9 +564,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Bare bright copper",
-  "price": 4.11,
+  "price": 4.14,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -574,9 +574,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#1 copper",
-  "price": 3.93,
+  "price": 3.91,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -584,9 +584,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "#2 copper",
-  "price": 3.4,
+  "price": 3.36,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -596,7 +596,7 @@
   "material": "#1 insulated wire",
   "price": 2.48,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -604,9 +604,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Yellow brass",
-  "price": 2.34,
+  "price": 2.33,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -614,9 +614,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Red brass",
-  "price": 3.06,
+  "price": 3.07,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -624,9 +624,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum wheels",
-  "price": 0.91,
+  "price": 0.9,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -636,7 +636,7 @@
   "material": "Cast aluminum",
   "price": 0.38,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -644,9 +644,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum cans",
-  "price": 0.52,
+  "price": 0.5,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -656,7 +656,7 @@
   "material": "304 stainless",
   "price": 0.32,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -686,7 +686,7 @@
   "material": "Heavy steel",
   "price": 0.11,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -696,7 +696,7 @@
   "material": "Sheet iron",
   "price": 0.15,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -704,9 +704,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Copper radiators",
-  "price": 1.06,
+  "price": 0.98,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -714,9 +714,9 @@
   "area": "Alsip / southwest suburbs (MetalRecap 30-day avg)",
   "address": "",
   "material": "Aluminum extrusions",
-  "price": 0.56,
+  "price": 0.55,
   "unit": "$/lb",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-28",
   "url": "https://metalrecap.com/scrap-price/alsip/"
  },
  {
@@ -726,7 +726,7 @@
   "material": "Sheet iron",
   "price": 314,
   "unit": "$/ton",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-09",
   "url": "https://scrap-monitor.com/prices/steel-iron-ferrous-gary/"
  },
  {
@@ -734,19 +734,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Cans",
-  "price": 0.6,
+  "price": 0.7,
   "unit": "$/lb",
-  "as_of": "2026-11-12",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Old Sheet Clean",
-  "price": 0.45,
-  "unit": "$/lb",
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -793,40 +783,20 @@
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "#1 Copper",
-  "price": 4.15,
-  "unit": "$/lb",
-  "as_of": "2026-11-12",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "#1 Insulated Copper Wire",
-  "price": 2.0,
-  "unit": "$/lb",
-  "as_of": "2026-11-12",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
   "material": "#2 Copper",
-  "price": 4.0,
+  "price": 3.85,
   "unit": "$/lb",
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
   "yard": "Indiana yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "#2 Insulated Copper Wire",
-  "price": 1.3,
+  "material": "Bare Bright Copper",
+  "price": 4.05,
   "unit": "$/lb",
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -847,16 +817,6 @@
   "price": 0.6,
   "unit": "$/lb",
   "as_of": "2026-10-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Cast Iron",
-  "price": 0.08,
-  "unit": "$/lb",
-  "as_of": "2026-09-29",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
@@ -960,43 +920,13 @@
   "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
  },
  {
-  "yard": "Indiana yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Zinc Die Cast",
-  "price": 0.4,
-  "unit": "$/lb",
-  "as_of": "2026-09-29",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/indiana/state/3379"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "6061 Aluminum",
-  "price": 0.7,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "ACSR Wire",
-  "price": 0.35,
+  "price": 0.77,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Al/Cu Radiators /Fe",
-  "price": 1.9,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1004,9 +934,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Al/Cu Radiators",
-  "price": 2.15,
+  "price": 2.43,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1014,9 +944,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Breakage",
-  "price": 0.2,
+  "price": 0.13,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1024,9 +954,19 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Cans",
-  "price": 0.65,
+  "price": 0.85,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
+  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
+ },
+ {
+  "yard": "Illinois yard average",
+  "area": "Statewide (ScrapMonster)",
+  "address": "",
+  "material": "Aluminum Car Wheels",
+  "price": 1.0,
+  "unit": "$/lb",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1034,29 +974,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Cast",
-  "price": 0.6,
+  "price": 0.66,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Cast Wheels",
-  "price": 0.9,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Extrusion",
-  "price": 0.75,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1064,9 +984,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Extrusion Unclean",
-  "price": 0.6,
+  "price": 0.71,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1074,9 +994,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum MLC Clips",
-  "price": 0.65,
+  "price": 0.82,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1084,19 +1004,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Old Sheet Clean",
-  "price": 0.6,
+  "price": 0.74,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Radiators /Fe",
-  "price": 0.35,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1104,89 +1014,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Aluminum Radiators",
-  "price": 0.6,
+  "price": 0.77,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum",
-  "price": 0.6,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Dirty",
-  "price": 0.2,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Starters",
-  "price": 0.2,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Aluminum Turning",
-  "price": 0.25,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Chrome Wheels",
-  "price": 0.65,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "E.C. Aluminum Wire",
-  "price": 0.95,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Insulated Aluminum Wire",
-  "price": 0.35,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Magnesium Clean",
-  "price": 0.1,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1194,39 +1024,29 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Painted Aluminum",
-  "price": 0.65,
+  "price": 0.8,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Brass Radiator /Fe",
-  "price": 1.72,
+  "material": "Prepared 6061 Aluminum Extrusion",
+  "price": 0.76,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Brass Radiator",
-  "price": 2.35,
+  "material": "Prepared 6063 Aluminum Extrusion",
+  "price": 1.1,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Brass Dirty",
-  "price": 1.2,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1234,9 +1054,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Red Brass",
-  "price": 2.95,
+  "price": 3.85,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1244,39 +1064,29 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Yellow Brass",
-  "price": 2.55,
+  "price": 2.9,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Yellow Brass Turnings",
-  "price": 1.55,
+  "material": "#1 Copper Tube",
+  "price": 4.49,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "#1 Copper",
-  "price": 4.35,
+  "material": "#1 Copper Wire",
+  "price": 4.5,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "#1 Insulated Copper Wire",
-  "price": 2.4,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1284,29 +1094,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "#2 Copper",
-  "price": 4.05,
+  "price": 4.33,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "#2 Insulated Copper Wire",
-  "price": 1.45,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Alternator",
-  "price": 0.28,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1314,19 +1104,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Bare Bright Copper",
-  "price": 4.5,
+  "price": 4.6,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Brass Shells",
-  "price": 2,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1334,79 +1114,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Copper Sheet",
-  "price": 3.85,
+  "price": 4.28,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Copper Transformer",
-  "price": 0.4,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Electric Motors",
-  "price": 0.3,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Harness Wire",
-  "price": 1.3,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Low Grade ICW",
-  "price": 0.2,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Xmas Lights",
-  "price": 0.4,
-  "unit": "$/lb",
-  "as_of": "2026-11-23",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Cellular Phones",
-  "price": 2.8,
-  "unit": "$/lb",
-  "as_of": "2026-11-19",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Hard Drives w/ Boards",
-  "price": 0.75,
-  "unit": "$/lb",
-  "as_of": "2026-11-19",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1414,19 +1124,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Laptops",
-  "price": 0.47,
+  "price": 0.08,
   "unit": "$/lb",
-  "as_of": "2026-11-19",
-  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
- },
- {
-  "yard": "Illinois yard average",
-  "area": "Statewide (ScrapMonster)",
-  "address": "",
-  "material": "Medium Grade Boards",
-  "price": 4,
-  "unit": "$/lb",
-  "as_of": "2026-11-19",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1453,10 +1153,20 @@
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Lead",
-  "price": 0.4,
+  "material": "Auto Batteries",
+  "price": 0.2,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
+  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
+ },
+ {
+  "yard": "Illinois yard average",
+  "area": "Statewide (ScrapMonster)",
+  "address": "",
+  "material": "Lead",
+  "price": 0.48,
+  "unit": "$/lb",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1464,9 +1174,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Lead Wheel Weights",
-  "price": 0.1,
+  "price": 0.06,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1474,9 +1184,9 @@
   "area": "Statewide (ScrapMonster)",
   "address": "",
   "material": "Steel Case Batteries",
-  "price": 0.1,
+  "price": 0.18,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
@@ -1493,20 +1203,30 @@
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "316 Stainless Steel Solid",
-  "price": 0.55,
+  "material": "201 Stainless Steel",
+  "price": 0.18,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
   "yard": "Illinois yard average",
   "area": "Statewide (ScrapMonster)",
   "address": "",
-  "material": "Stainless Steel",
-  "price": 0.4,
+  "material": "301 Prepared Stainless Steel",
+  "price": 0.25,
   "unit": "$/lb",
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-28",
+  "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
+ },
+ {
+  "yard": "Illinois yard average",
+  "area": "Statewide (ScrapMonster)",
+  "address": "",
+  "material": "304 Prepared Stainless Steel",
+  "price": 0.46,
+  "unit": "$/lb",
+  "as_of": "2026-12-28",
   "url": "https://www.scrapmonster.com/scrap-yards/prices/illinois/state/3378"
  },
  {
