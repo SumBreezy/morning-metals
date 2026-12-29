@@ -2,56 +2,56 @@
  {
   "group": "Precious & PGMs",
   "metal": "Gold",
-  "price": 3636.1,
+  "price": 3592.9,
   "unit": "$/oz",
-  "change_pct": 0.31,
-  "as_of": "2026-12-24",
-  "source": "Kitco NY spot Thu Dec 24 at the 1:45pm ET holiday close: bid $3,636.10 / ask $3,638.10 (Kitco showed +$11.20, +0.31%); % vs Dec 23 row. Cross-check: USAGOLD ticker $3,636.80 (+0.31%) on Dec 24 | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; early Mon Dec 28 Kitco showed $3,607.20 bid (-0.79%) in overnight trade"
+  "change_pct": -1.19,
+  "as_of": "2026-12-28",
+  "source": "Kitco NY spot Dec 28 close $3,592.90, worked out from Kitco's evening quote (bid $3,606.90 at 10:25pm ET, shown +$14.00 vs the Dec 28 close); % vs Dec 24 row. Cross-check: Golden State Mint ~$3,590 (-1.3%); Gold Stock Canada close -1.2%. Fell on a firmer dollar and Fed rate-hike bets"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Silver",
-  "price": 42.5,
+  "price": 41.79,
   "unit": "$/oz",
-  "change_pct": 1.21,
-  "as_of": "2026-12-24",
-  "source": "Kitco NY spot Thu Dec 24 at the 1:45pm ET holiday close: bid $42.50 / ask $42.75 (Kitco showed +$0.518, +1.23%); % vs Dec 23 row. Cross-check: USAGOLD ticker $42.62 (+1.25%) | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; early Mon Dec 28 Kitco showed $41.89 bid (-1.43%) overnight"
+  "change_pct": -1.67,
+  "as_of": "2026-12-28",
+  "source": "Kitco NY spot Dec 28 close ~$41.79 (evening bid $42.14 shown +$0.355 vs close); % vs Dec 24 row. Cross-check: Reuters via El-Balad $41.79 (-1.6%), Golden State Mint ~$41.70"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Platinum",
-  "price": 1384.0,
+  "price": 1379.0,
   "unit": "$/oz",
-  "change_pct": 1.99,
-  "as_of": "2026-12-24",
-  "source": "Kitco NY spot Thu Dec 24 at the 1:45pm ET holiday close: midpoint $1,384 (bid $1,379 / ask $1,389; Kitco showed +$27, +2.0%); % vs Dec 23 row. Cross-check: USAGOLD ticker $1,384.40 (+2.15%) | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; early Mon Dec 28 Kitco showed $1,384/$1,394 (+0.36%) overnight"
+  "change_pct": -0.36,
+  "as_of": "2026-12-28",
+  "source": "Kitco NY spot Dec 28 close, midpoint ~$1,379 (evening bid $1,397 / ask $1,407 shown +$23 vs close); % vs Dec 24 row. Cross-check: Golden State Mint ~$1,374 (-0.4%), Gold Stock Canada -0.7% in CAD"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Palladium",
-  "price": 935.0,
+  "price": 926.0,
   "unit": "$/oz",
-  "change_pct": 0.32,
-  "as_of": "2026-12-24",
-  "source": "Kitco NY spot Thu Dec 24 at the 1:45pm ET holiday close: midpoint $935 (bid $915 / ask $955; Kitco showed +$3, +0.33%); % vs Dec 23 row | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; early Mon Dec 28 Kitco showed $918/$958 overnight"
+  "change_pct": -0.96,
+  "as_of": "2026-12-28",
+  "source": "Kitco NY spot Dec 28 close, midpoint ~$926 (evening bid $921 / ask $961 shown +$15 vs close); % vs Dec 24 row. Cross-check: Gold Stock Canada -0.97% in CAD; Golden State Mint ~$933"
  },
  {
   "group": "Precious & PGMs",
   "metal": "Rhodium",
-  "price": 9800.0,
+  "price": 8775.0,
   "unit": "$/oz",
-  "change_pct": 15.29,
-  "as_of": "2026-12-24",
-  "source": "Kitco Dec 24 close: bid $9,300 / ask $10,300, midpoint $9,800 (Kitco rhodium chart page, stamped Dec 27 12:29pm NY, still shows bid $9,300, +$1,300, +16.25%); % vs Dec 23 row ($8,500). Johnson Matthey failed: its PGM table said 'Unable to return current metal price on selected Date' with no numbers (stamped 28 Dec 2026/Hong Kong). Conflicting numbers seen: Kitco text-quotes page early Mon Dec 28 (12:49am ET) showed $8,275/$9,275 (mid $8,775) flat; Trading Economics $8,850 (Dec 24, prev $8,825); Money Metals $9,425 (Dec 27); SP Angel $8,850 (Dec 24). dailymetalprice.com not reached. Sources disagree widely in thin holiday trade; no new trading day since Dec 24"
+  "change_pct": -10.46,
+  "as_of": "2026-12-28",
+  "source": "Kitco Dec 28 (stamped 1:00pm and 6:00pm ET): bid $8,275 / ask $9,275, midpoint $8,775, Kitco shows 0.00 change; % vs Dec 24 row ($9,800, which came from a Kitco quote that other sources did not back up). Johnson Matthey failed again: its PGM page showed 'MetalPrice Api Failed' and no numbers (stamped 29 Dec 2026/London). Other numbers seen: Trading Economics $8,850 flat (stamped Dec 29); dailymetalprice.com Dec 28 down 0.12% vs Dec 24 (quoted only in CFP francs); SMASH Recycling ticker $8,850 unchanged (Dec 28)"
  },
  {
   "group": "Base metals",
   "metal": "Copper (COMEX)",
-  "price": 5.455,
+  "price": 5.4,
   "unit": "$/lb",
-  "change_pct": 0.83,
-  "as_of": "2026-12-24",
-  "source": "Trading Economics COMEX copper $5.455/lb on Thu Dec 24 (previous close $5.41, +0.81%), lifted by Chile keeping Los Bronces shut and high China import premiums. CME settlement table could not be loaded; same basis as earlier rows; % vs Dec 23 row | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; TE previous close $5.46 confirms; early Mon Dec 28 TE showed $5.41 (-0.8%) overnight"
+  "change_pct": -1.01,
+  "as_of": "2026-12-28",
+  "source": "Trading Economics COMEX copper: previous close ~$5.40/lb = Mon Dec 28 settle (TE showed $5.43, +0.57%, early Dec 29); % vs Dec 24 row. SMASH Recycling ticker showed copper lower Dec 28 morning ($5.47-5.48). CME settlement table not loaded; TE figures slightly inconsistent, so treat as approximate"
  },
  {
   "group": "Base metals",
@@ -60,7 +60,7 @@
   "unit": "$/t",
   "change_pct": 0.87,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $11,946 vs $11,843 Dec 23. LME closed Dec 25 and Mon Dec 28 (UK holidays), reopens Tue Dec 29"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $11,946 vs $11,843 Dec 23. LME closed Dec 25 and Mon Dec 28 (UK holidays), reopens Tue Dec 29 | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Base metals",
@@ -69,7 +69,7 @@
   "unit": "$/t",
   "change_pct": -4.08,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $2,657 vs $2,770 Dec 23 (-$113, the squeeze unwound). AL Circle: cash bid $2,656 / offer $2,657, 3-month $2,638.50-2,639; LME stocks up to 223,925 t"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $2,657 vs $2,770 Dec 23 (-$113, the squeeze unwound). AL Circle: cash bid $2,656 / offer $2,657, 3-month $2,638.50-2,639; LME stocks up to 223,925 t | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Base metals",
@@ -78,7 +78,7 @@
   "unit": "$/t",
   "change_pct": 1.82,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $3,688 vs $3,622 Dec 23"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $3,688 vs $3,622 Dec 23 | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Base metals",
@@ -87,7 +87,7 @@
   "unit": "$/t",
   "change_pct": 0.44,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $14,805 vs $14,740 Dec 23"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $14,805 vs $14,740 Dec 23 | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Base metals",
@@ -96,7 +96,7 @@
   "unit": "$/t",
   "change_pct": -0.23,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $41,505 vs $41,600 Dec 23 (LME official used, same basis as prior rows; no SMM spot in $/t)"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $41,505 vs $41,600 Dec 23 (LME official used, same basis as prior rows; no SMM spot in $/t) | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Base metals",
@@ -105,33 +105,33 @@
   "unit": "$/t",
   "change_pct": 1.04,
   "as_of": "2026-12-24",
-  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $1,892 vs $1,872.50 Dec 23"
+  "source": "LME official cash price Dec 24 (MeltValue; KME shows the same Dec 24 LME official figures): $1,892 vs $1,872.50 Dec 23 | Checked Dec 29 (4am CT): LME was shut Dec 25-28 for UK holidays and reopens today, so Dec 24 is still the latest official price; new ones due about 6:30am CT"
  },
  {
   "group": "Steel & ferrous",
   "metal": "US Midwest HRC steel",
-  "price": 1493.0,
+  "price": 1495.0,
   "unit": "$/st",
-  "change_pct": 0.2,
-  "as_of": "2026-12-24",
-  "source": "Trading Economics US HRC (CME Midwest futures basis): previous close $1,493 = the Dec 24 settle, +$3 vs the Dec 23 row ($1,490). Early Mon Dec 28 TE showed $1,484 (-0.6%), not a settle. Nucor CSP $1,385/st (Dec 21, 22nd straight weekly rise)"
+  "change_pct": 0.13,
+  "as_of": "2026-12-28",
+  "source": "Trading Economics US HRC (CME Midwest futures basis): previous close $1,495 = the Dec 28 settle, +$2 vs the Dec 24 row. Early Dec 29 TE showed $1,487 (-0.5%), not a settle"
  },
  {
   "group": "Steel & ferrous",
   "metal": "Iron ore (62% Fe)",
-  "price": 88.81,
+  "price": 88.7,
   "unit": "$/t",
-  "change_pct": -0.09,
-  "as_of": "2026-12-24",
-  "source": "Trading Economics (62% Fe CFR Tianjin, CFD basis): $88.81, last traded Dec 24 (TE stamps it Dec 25, flat for the holiday) vs $88.89 Dec 23 | Checked Dec 28: no trading Dec 25-27, so Dec 24 is still the latest close ; TE still $88.81 (stamped Dec 25, unchanged)"
+  "change_pct": -0.12,
+  "as_of": "2026-12-28",
+  "source": "Trading Economics (62% Fe CFR Tianjin, CFD basis): $88.70 on Dec 28 vs $88.81 previous close (-0.12%)"
  },
  {
   "group": "Steel & ferrous",
   "metal": "HMS 1&2 80:20 (Turkey import)",
-  "price": 403,
+  "price": 386.35,
   "unit": "$/t",
-  "change_pct": 1.26,
-  "as_of": "2026-12-01",
-  "source": "Kept from Dec 1 (no newer confirmed deal found, checked again Dec 28): Kalkine (Dec 2) put HMS 1&2 80:20 at $401/t CFR Turkey for Nov 25-27, with US/premium-origin tradable at $398-404 (row uses $403 for US origin on Dec 1). S&P Global (via SteelOrbis, Dec 21) expects Turkish scrap to stay rangebound into 2027 but gave no new deal price; BigMint pages could not be read"
+  "change_pct": -4.13,
+  "as_of": "2026-12-24",
+  "source": "Fastmarkets HMS 1&2 80:20 US-origin CFR Turkey $386.35/t dated Dec 24 (as listed on the TDC Ventures scrap market tracker); Kallanish daily $384/t (Dec 22). % vs Dec 1 row ($403). Market drifted lower in December as Turkish mills bought cheaper billet"
  }
 ]

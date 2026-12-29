@@ -1,31 +1,10 @@
 [
  {
-  "when": "Mon Dec 28, 7:30am",
-  "event": "US goods trade balance and wholesale/retail inventories (November, advance)",
-  "why": "Imports and stockpiles show how much metal and goods are flowing; first data of the week.",
-  "source": "PrimeXBT calendar",
-  "url": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
- },
- {
-  "when": "Mon Dec 28, 9:30am",
-  "event": "Dallas Fed manufacturing index (December)",
-  "why": "An early read on factory demand for steel and aluminum.",
-  "source": "PrimeXBT calendar",
-  "url": "https://primexbt.com/news/us-goods-trade-balance-and-retail-inventories-due-monday-december-28/"
- },
- {
-  "when": "Mon Dec 28 (all day)",
-  "event": "US markets back to a full session; London Metal Exchange still closed for the UK holiday, reopens Tue Dec 29",
-  "why": "COMEX copper and gold trade today, but fresh LME prices for aluminum, nickel, zinc and lead come Tuesday.",
-  "source": "Business Recorder (Reuters)",
-  "url": "https://www.brecorder.com/news/40455286"
- },
- {
-  "when": "Mon Dec 28 (usual Monday release, time not confirmed)",
-  "event": "AISI weekly US raw steel production (week ending Dec 26)",
-  "why": "Mill output shows how much scrap the mills are melting heading into January buying.",
-  "source": "American Iron and Steel Institute",
-  "url": "https://www.steel.org/industry-data/"
+  "when": "Tue Dec 29, about 6:30am",
+  "event": "London Metal Exchange back after the Dec 25-28 UK holidays: first new official prices since Christmas Eve",
+  "why": "Fresh LME copper, aluminum, nickel, zinc and lead prices show whether last week's aluminum drop and copper gains held.",
+  "source": "London Metal Exchange",
+  "url": "https://www.lme.com/market-data/reports-and-data/lme-closing-prices"
  },
  {
   "when": "Tue Dec 29, 8:00am",
@@ -75,6 +54,20 @@
   "why": "The first big US factory reading of the new year; factory activity drives demand for steel, aluminum and copper.",
   "source": "Institute for Supply Management",
   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"
+ },
+ {
+  "when": "Mon Jan 4 (usual Monday release, time not confirmed)",
+  "event": "AISI weekly US raw steel production (holiday weeks)",
+  "why": "Shows how hard mills ran over the holidays, a guide to January scrap buying.",
+  "source": "American Iron and Steel Institute",
+  "url": "https://www.steel.org/industry-data/"
+ },
+ {
+  "when": "First week of January (usual timing, not confirmed)",
+  "event": "January US ferrous scrap trade settles (shredded, busheling, HMS)",
+  "why": "Sets what Midwest mills pay for scrap for the month; firm steel prices argue for steady to higher numbers.",
+  "source": "Fastmarkets",
+  "url": "https://www.fastmarkets.com/insights/us-scrap-trends-outlook-december-2026/"
  },
  {
   "when": "Fri Jan 8, 7:30am (usual schedule, not confirmed)",

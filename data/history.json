@@ -594,6 +594,12 @@
   "note": "close"
  },
  {
+  "metal": "Copper (COMEX)",
+  "date": "2026-12-28",
+  "price": 5.4,
+  "note": "close"
+ },
+ {
   "metal": "Copper (LME official)",
   "date": "2026-10-16",
   "price": 14595,
@@ -1194,6 +1200,12 @@
   "note": "close"
  },
  {
+  "metal": "Gold",
+  "date": "2026-12-28",
+  "price": 3592.9,
+  "note": "close"
+ },
+ {
   "metal": "HMS 1&2 80:20 (Turkey import)",
   "date": "2026-10-03",
   "price": 403,
@@ -1221,6 +1233,12 @@
   "metal": "HMS 1&2 80:20 (Turkey import)",
   "date": "2026-12-01",
   "price": 403,
+  "note": "close"
+ },
+ {
+  "metal": "HMS 1&2 80:20 (Turkey import)",
+  "date": "2026-12-24",
+  "price": 386.35,
   "note": "close"
  },
  {
@@ -1533,6 +1551,12 @@
   "metal": "Iron ore (62% Fe)",
   "date": "2026-12-24",
   "price": 88.81,
+  "note": "close"
+ },
+ {
+  "metal": "Iron ore (62% Fe)",
+  "date": "2026-12-28",
+  "price": 88.7,
   "note": "close"
  },
  {
@@ -2448,6 +2472,12 @@
   "note": "close"
  },
  {
+  "metal": "Palladium",
+  "date": "2026-12-28",
+  "price": 926.0,
+  "note": "close"
+ },
+ {
   "metal": "Platinum",
   "date": "2026-09-16",
   "price": 1794.38,
@@ -2757,6 +2787,12 @@
   "metal": "Platinum",
   "date": "2026-12-24",
   "price": 1384.0,
+  "note": "close"
+ },
+ {
+  "metal": "Platinum",
+  "date": "2026-12-28",
+  "price": 1379.0,
   "note": "close"
  },
  {
@@ -3126,6 +3162,12 @@
   "note": "daily price, Kitco bid/ask midpoint"
  },
  {
+  "metal": "Rhodium",
+  "date": "2026-12-28",
+  "price": 8775.0,
+  "note": "daily price, Kitco bid/ask midpoint"
+ },
+ {
   "metal": "Silver",
   "date": "2026-09-16",
   "price": 65.1945,
@@ -3435,6 +3477,12 @@
   "metal": "Silver",
   "date": "2026-12-24",
   "price": 42.5,
+  "note": "close"
+ },
+ {
+  "metal": "Silver",
+  "date": "2026-12-28",
+  "price": 41.79,
   "note": "close"
  },
  {
@@ -4023,6 +4071,12 @@
   "metal": "US Midwest HRC steel",
   "date": "2026-12-24",
   "price": 1493.0,
+  "note": "close"
+ },
+ {
+  "metal": "US Midwest HRC steel",
+  "date": "2026-12-28",
+  "price": 1495.0,
   "note": "close"
  },
  {
