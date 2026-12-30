@@ -1,19 +1,5 @@
 [
  {
-  "when": "Tue Dec 29, about 6:30am",
-  "event": "London Metal Exchange back after the Dec 25-28 UK holidays: first new official prices since Christmas Eve",
-  "why": "Fresh LME copper, aluminum, nickel, zinc and lead prices show whether last week's aluminum drop and copper gains held.",
-  "source": "London Metal Exchange",
-  "url": "https://www.lme.com/market-data/reports-and-data/lme-closing-prices"
- },
- {
-  "when": "Tue Dec 29, 8:00am",
-  "event": "S&P CoreLogic Case-Shiller home prices (October)",
-  "why": "Another read on housing, which drives copper and steel demand.",
-  "source": "S&P Dow Jones Indices",
-  "url": "https://www.spglobal.com/spdji/en/index-family/indicators/sp-corelogic-case-shiller/"
- },
- {
   "when": "Wed Dec 30, 8:45am",
   "event": "Chicago PMI (December)",
   "why": "A direct read on factory activity in our area.",
@@ -23,9 +9,9 @@
  {
   "when": "Wed Dec 30, 1:00pm",
   "event": "Fed minutes from the December meeting",
-  "why": "Shows how close officials are to a January rate hike; a tough tone would lift the dollar.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
+  "why": "Markets price about an 85% chance of a January hike; a tough tone would lift the dollar and weigh on metals.",
+  "source": "Longbridge (Reuters)",
+  "url": "https://longbridge.com/en/news/309835854"
  },
  {
   "when": "Wed Dec 30 (evening Central)",
@@ -43,10 +29,10 @@
  },
  {
   "when": "Fri Jan 1",
-  "event": "US markets closed for New Year's Day; deadline for Trump to sign or veto the chip export bill; US threat of 50% tariff on Canadian vehicles and parts",
-  "why": "A veto fight or China rare earth curbs, or a tariff hike on Canadian cars, would hit auto output and metal demand.",
-  "source": "Tech Times (Reuters)",
-  "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+  "event": "US markets closed for New Year's Day; chip export law takes effect; threatened 50% US tariff on Canadian vehicles and parts (no order signed as of Dec 28)",
+  "why": "A tariff hike on Canadian cars or a Chinese rare earth response would hit auto output and metal demand.",
+  "source": "The Boston Report",
+  "url": "https://thebostonreport.com/2026/12/29/canada-auto-tariffs-automakers-friday-deadline"
  },
  {
   "when": "Mon Jan 4, 9:00am (usual first-business-day release, not confirmed)",
@@ -65,7 +51,7 @@
  {
   "when": "First week of January (usual timing, not confirmed)",
   "event": "January US ferrous scrap trade settles (shredded, busheling, HMS)",
-  "why": "Sets what Midwest mills pay for scrap for the month; firm steel prices argue for steady to higher numbers.",
+  "why": "Sets what Midwest mills pay for scrap for the month; steel scrap index gains on Dec 29 and firm coil prices argue for steady to higher numbers.",
   "source": "Fastmarkets",
   "url": "https://www.fastmarkets.com/insights/us-scrap-trends-outlook-december-2026/"
  },
