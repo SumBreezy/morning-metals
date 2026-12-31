@@ -1,254 +1,263 @@
 [
  {
   "rank": 1,
-  "category": "Gold & silver",
-  "headline": "Gold slides about 1.4% and silver nearly 1.8% as rate-hike talk lifts the dollar",
-  "detail": "Gold ended Tuesday near $3,543 and silver near $41.05 after a report that the Fed may need to push rates above neutral; a firmer dollar and 5% Treasury yields keep pressure on precious metals.",
-  "source": "Gold Stock Canada / Kitco",
-  "url": "https://goldstockcanada.com/news/post-market-summary-for-precious-metals-december-29-2026-3525",
-  "date": "2026-12-29"
+  "category": "Copper",
+  "headline": "US slaps a 15% tariff on refined copper from Jan 1, rising to 30% in 2028",
+  "detail": "The order also covers copper alloys, and Commerce plans to add more copper products within weeks. Expect US copper prices, and what mills and brokers pay for copper scrap, to jump.",
+  "source": "The White House",
+  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+  "date": "2026-12-30"
  },
  {
   "rank": 2,
-  "category": "Aluminum & nickel",
-  "headline": "London aluminum sinks to an 18-month low as the squeeze breaks",
-  "detail": "The LME cash price fell to $2,560 a ton Tuesday from $2,657 on Christmas Eve after the exchange tightened its rules a fourth time and big holders sold out; surplus worries add to the drop, which can soften aluminum scrap bids.",
-  "source": "Kitco (Reuters)",
-  "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/aluminum-price-hits-18-month-low-squeeze-fades-surplus-looms",
-  "date": "2026-12-29"
+  "category": "Copper",
+  "headline": "COMEX copper spikes as much as 18% overnight, trading above $6 a pound",
+  "detail": "London copper rose as much as 8.5% to about $13,030 a ton and Shanghai hit its daily limit. The gap between US and London prices is back, which usually pulls US scrap bids higher.",
+  "source": "Seoul Economic Daily",
+  "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent",
+  "date": "2026-12-31"
  },
  {
   "rank": 3,
-  "category": "Scrap",
-  "headline": "North American copper scrap drops 5 cents a pound while steel scrap edges up",
-  "detail": "ScrapMonster's index cut bare bright, #1 and #2 copper by 5 cents and most aluminum grades by 1-6 cents on Dec 29, while shredded, busheling and HMS rose $5-10 a ton ahead of January mill buying.",
-  "source": "ScrapMonster",
-  "url": "https://www.scrapmonster.com/news/daily-scrap-metal-price-report/north-american-scrap-metal-update-copper-and-aluminum-drops-steel-edged-higher-2026-12-30/100812",
-  "date": "2026-12-29"
+  "category": "Gold & silver",
+  "headline": "Fed minutes show almost every official sees more rate hikes ahead",
+  "detail": "Policymakers worry policy is not tight enough to tame inflation, and markets see a January hike as likely. That kept the dollar near a 22-month high and pushed gold to about $3,523, a five-week low.",
+  "source": "PU Prime",
+  "url": "https://www.puprime.com/dollar-strengthens-as-hawkish-fed-minutes-weigh-on-gold/",
+  "date": "2026-12-31"
  },
  {
   "rank": 4,
-  "category": "Copper",
-  "headline": "Copper eases but China's record import premium keeps a floor under it",
-  "detail": "LME copper slipped 0.5% Tuesday and COMEX settled near $5.39 a pound, but the premium paid for copper shipped into China hit a record $550 a ton, a sign of tight physical supply.",
-  "source": "Kitco (Reuters)",
-  "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/aluminum-price-hits-18-month-low-squeeze-fades-surplus-looms",
-  "date": "2026-12-29"
+  "category": "Scrap",
+  "headline": "US copper scrap index rises 7 cents a pound; aluminum slips, steel flat",
+  "detail": "Bare bright, #1 and #2 copper all gained 7 cents and brass rose 2 cents before the tariff news. Ferrous grades like shred and busheling held steady.",
+  "source": "ScrapMonster",
+  "url": "https://www.scrapmonster.com/news/daily-scrap-metal-price-report/north-america-scrap-metal-prices-copper-up-7lb-aluminum-slips-on-the-index-2026-12-31/100824",
+  "date": "2026-12-30"
  },
  {
   "rank": 5,
-  "category": "Supply shocks",
-  "headline": "Chile says the $5 billion Anglo-Codelco copper plan must be reviewed after the Los Bronces spill",
-  "detail": "The mine stays shut after discharges into a river near Santiago, a court extended the halt to Jan 15, and regulators have filed charges that could cost it its permit; lost output keeps copper supply tight.",
-  "source": "Rio Times",
-  "url": "https://riotimesonline.com/chile-reviews-us5-billion-codelco-anglo-copper-deal",
-  "date": "2026-12-28"
+  "category": "Copper",
+  "headline": "Analysts say the copper tariff will keep pulling metal into the US through 2027",
+  "detail": "US stocks are about 1.7 million tons, about a year of use, but the 30% step-up in 2028 encourages more imports now. Chile, Peru and Canada are expected to seek exemptions.",
+  "source": "Reuters via Yahoo Finance",
+  "url": "https://finance.yahoo.com/markets/commodities/articles/reaction-us-imposing-import-tariffs-060401802.html",
+  "date": "2026-12-31"
  },
  {
   "rank": 6,
+  "category": "Aluminum & nickel",
+  "headline": "London aluminum falls to its lowest since June 2025 as the squeeze ends",
+  "detail": "Three-month aluminum dropped 1.25% to $2,518 and the LME cut its backwardation cap again. New Indonesian smelters are expected to push the market into surplus next year, which weighs on aluminum scrap.",
+  "source": "Reuters via Business Recorder",
+  "url": "https://www.brecorder.com/news/40456017/aluminium-hits-18-month-low-as-lme-squeeze-unwinds-supply-outlook-improves",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 7,
+  "category": "Aluminum & nickel",
+  "headline": "Nickel hits a one-year low; Shanghai nickel lowest since 2020",
+  "detail": "Chinese producers in Indonesia dropped planned output cuts as their margins improved. That is bad news for stainless scrap values.",
+  "source": "Reuters via Business Recorder",
+  "url": "https://www.brecorder.com/news/40456017/aluminium-hits-18-month-low-as-lme-squeeze-unwinds-supply-outlook-improves",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 8,
+  "category": "Tariffs & policy",
+  "headline": "Trump signs the Chinese car ban into law",
+  "detail": "Carmakers with 25% or more Chinese ownership are barred from selling or building cars in the US, possibly until 2042. It keeps cheap Chinese EVs out and protects US auto output, and so demand for steel and aluminum.",
+  "source": "The National",
+  "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 9,
+  "category": "Autos",
+  "headline": "Canada's auto industry waits on Trump's 50% tariff, due tomorrow with no order signed",
+  "detail": "Trade lawyers see a good chance of a delay, but the US ambassador says higher tariffs are still likely. A hike would hit plants on both sides of the border and the scrap they produce.",
+  "source": "BNN Bloomberg",
+  "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/canadas-auto-industry-cautiously-optimistic-as-trumps-tariff-increase-looms/",
+  "date": "2026-12-31"
+ },
+ {
+  "rank": 10,
+  "category": "China",
+  "headline": "China's factories shrink for a third month; construction weakens",
+  "detail": "The official factory index was 49.5 in December, below the 50 growth line, and construction fell to 48.8. Weak Chinese building means less demand for steel and copper.",
+  "source": "Stock Analysis",
+  "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+  "date": "2026-12-31"
+ },
+ {
+  "rank": 11,
+  "category": "Gold & silver",
+  "headline": "Silver and platinum jump about 4% overnight as gold bounces back",
+  "detail": "After falling on Wednesday, gold was up about 1% near $3,561 and silver near $42.10 early Thursday. The copper tariff shock lifted buying across metals.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/charts/silver",
+  "date": "2026-12-31"
+ },
+ {
+  "rank": 12,
+  "category": "PGMs & converters",
+  "headline": "Rhodium rises $200 at Kitco to $8,475 bid",
+  "detail": "It is the first move in rhodium in several days; Trading Economics shows $8,900. Higher rhodium helps converter values, though palladium fell about 2.6% on the day.",
+  "source": "Kitco",
+  "url": "https://www.kitco.com/charts/rhodium",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 13,
+  "category": "PGMs & converters",
+  "headline": "Palladium falls about 2.6% and platinum dips on auto demand worries",
+  "detail": "Dealers pointed to worries about future car demand and a strong dollar. Palladium is the main metal in most gasoline converters, so its drop weighs on cat prices.",
+  "source": "Golden State Mint",
+  "url": "https://www.goldenstatemint.com/blog/on-the-spot-with-gsm-precious-metals-market-report-for-12-30-2026/",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 14,
   "category": "Scrap",
-  "headline": "Turkish import scrap slips to about $380 a ton",
-  "detail": "Kallanish put HMS 1&2 80:20 into Turkey at $380 on Dec 28 and SteelOrbis at $375-382, down a few dollars on the week as Turkish mills hold back; weak export bids can cap East Coast ferrous prices.",
-  "source": "TDC Ventures scrap tracker (Kallanish, SteelOrbis)",
+  "headline": "Turkish import scrap holds near $380 a ton",
+  "detail": "HMS 80:20 cargoes into Turkey stayed around $375-382 a ton this week with no new big deals. Export demand sets the floor for East Coast and Great Lakes shred prices.",
+  "source": "TDC Ventures (Kallanish, SteelOrbis)",
   "url": "https://intel.tdcventures.com/public/markets",
   "date": "2026-12-29"
  },
  {
-  "rank": 7,
+  "rank": 15,
   "category": "Scrap",
   "headline": "US prime scrap ends 2026 up about 27% from a year ago",
-  "detail": "SteelOrbis says US #1 busheling averaged about $505 a metric ton in December and shredded about $480, each up roughly 25-27% on the year after gains each month since October.",
+  "detail": "Busheling has run well above Turkish import prices all year as US mills competed for prime grades. January trades are due next week.",
   "source": "SteelOrbis",
   "url": "https://www.steelorbis.com/steel-news/latest-news/steelorbis-year-end-review-same-scrap-three-price-stories-how-the-us-turkey-and-europe-priced-ferrous-scrap-in-2026-1501173.htm",
   "date": "2026-12-29"
  },
  {
-  "rank": 8,
-  "category": "Autos",
-  "headline": "Automakers wait on a 50% tariff on Canadian vehicles due Friday, with no order signed",
-  "detail": "As of Dec 28 no order had been issued for the threatened Jan 1 hike, and US officials have floated a short delay; a 50% rate would hit Detroit-area supply chains and parts flows across the border.",
-  "source": "The Boston Report",
-  "url": "https://thebostonreport.com/2026/12/29/canada-auto-tariffs-automakers-friday-deadline",
-  "date": "2026-12-29"
+  "rank": 16,
+  "category": "China",
+  "headline": "China's copper scrap falls 300 yuan a ton; aluminum and stainless also lower",
+  "detail": "Most Chinese nonferrous scrap grades slipped before the US tariff news, while ferrous held. Weak Chinese scrap demand limits export bids for US material.",
+  "source": "ScrapMonster",
+  "url": "https://www.scrapmonster.com/news/daily-scrap-metal-price-report/china-copper-scrap-slips-cny-300mt-amid-broad-market-decline-2026-12-31/100823",
+  "date": "2026-12-30"
  },
  {
-  "rank": 9,
-  "category": "Construction",
-  "headline": "Home prices rise only 1.9% a year in October, with Chicago leading the nation",
-  "detail": "The Case-Shiller national index slowed again, trailing inflation for a 17th month, but Chicago posted the top gain at 6.5%; a cooling housing market means less copper and steel demand from new building.",
-  "source": "WRE News (S&P Cotality Case-Shiller)",
-  "url": "https://wrenews.com/sp-cotality-case-shiller-u-s-home-prices-rise-1-9-in-october-as-chicago-leads-and-inflation-outpaces-gains-for-17th-month/",
-  "date": "2026-12-29"
+  "rank": 17,
+  "category": "Steel & iron ore",
+  "headline": "US coil steel futures ease to $1,485 a ton",
+  "detail": "Midwest hot-rolled coil futures slipped $10 from Monday but stay high. Strong coil prices keep mills buying scrap.",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/commodity/hrc-steel",
+  "date": "2026-12-30"
  },
  {
-  "rank": 10,
+  "rank": 18,
+  "category": "Steel & iron ore",
+  "headline": "Iron ore slips to $88.30 near a four-year low",
+  "detail": "Chinese port stocks are swelling while mills cut output. Cheap iron ore means less support for global steel and scrap prices.",
+  "source": "Trading Economics",
+  "url": "https://tradingeconomics.com/commodity/iron-ore",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 19,
   "category": "Fed & dollar",
-  "headline": "Fed minutes today at 1pm Central, with an 85% chance of a January hike priced in",
-  "detail": "Traders will read the December minutes for how firm the push for a January quarter-point hike is; a tough tone would lift the dollar and weigh on metals priced in dollars.",
-  "source": "Longbridge (Reuters, CME FedWatch)",
-  "url": "https://longbridge.com/en/news/309835854",
+  "headline": "Dollar index holds near 107 with an 84% chance of a January rate hike priced in",
+  "detail": "Traders also see a 62% chance of another hike in March. A strong dollar makes metals priced in dollars cost more abroad and usually pushes prices down.",
+  "source": "FXStreet",
+  "url": "https://www.fxstreet.com/news/fomc-minutes-set-to-reinforce-hawkish-fed-expectations-202612301500",
+  "date": "2026-12-30"
+ },
+ {
+  "rank": 20,
+  "category": "Supply shocks",
+  "headline": "Chile says the $5 billion Anglo-Codelco copper plan must be reviewed after a spill",
+  "detail": "The review could delay new output at Los Bronces. Slower mine growth supports copper prices over time.",
+  "source": "Rio Times",
+  "url": "https://riotimesonline.com/chile-reviews-us5-billion-codelco-anglo-copper-deal",
   "date": "2026-12-28"
  },
  {
-  "rank": 11,
+  "rank": 21,
   "category": "Supply shocks",
-  "headline": "Peru declares a nationwide electricity emergency through May over El Ni\u00f1o",
-  "detail": "The emergency runs Jan 1 to May 31 to head off heat-driven outages; Peru is one of the world's top copper producers, so power problems could add to mine supply risks.",
+  "headline": "Peru declares an electricity emergency through May over El Ni\u00f1o",
+  "detail": "Peru is the world's third-biggest copper producer, and power cuts could slow mines and smelters.",
   "source": "Euronews",
   "url": "https://euronews.com/2026/12/28/peru-declares-nationwide-electricity-emergency-over-el-nino-blackout-risk",
   "date": "2026-12-28"
  },
  {
-  "rank": 12,
-  "category": "Steel & iron ore",
-  "headline": "Iron ore slips to $88.50 as China's mills cut output",
-  "detail": "The 62% benchmark eased Tuesday as Chinese hot metal output fell to a nine-month low and only about 7% of mills are making money; weak ore points to soft global steel outside the US.",
-  "source": "Trading Economics / The Nation (Reuters)",
-  "url": "https://tradingeconomics.com/commodity/iron-ore",
-  "date": "2026-12-29"
- },
- {
-  "rank": 13,
-  "category": "Steel & iron ore",
-  "headline": "US coil steel futures hold near $1,485-1,495 a ton",
-  "detail": "Midwest hot-rolled futures stayed close to multi-year highs into the last days of the year, which keeps mills buying scrap and supports a firm January ferrous settle.",
-  "source": "Trading Economics",
-  "url": "https://tradingeconomics.com/commodity/hrc-steel",
-  "date": "2026-12-29"
- },
- {
-  "rank": 14,
-  "category": "Steel & iron ore",
-  "headline": "U.S. Steel lines up a $475 million upgrade at Gary Works",
-  "detail": "A new degasser for auto-grade steel at Gary is part of about $7 billion in U.S. Steel/Nippon projects, a long-term plus for NW Indiana scrap demand.",
-  "source": "Shanghai Metals Market (Industrial Info)",
-  "url": "https://news.metal.com/newscontent/NNA7BMVHM655B6N7L45UQWT2V6QXTPYS7VEUP3Y-smm-steel-us-steel-advances-7-billion-usd-us-project-pipeline-gary-works-adds-475-million-usd-rh-degasser",
-  "date": "2026-12-25"
- },
- {
-  "rank": 15,
-  "category": "PGMs & converters",
-  "headline": "Platinum ticks up near a six-week high as a 2027 shortfall is forecast",
-  "detail": "Platinum rose about 0.3% to near $1,383 Tuesday while palladium was flat near $925; the World Platinum Investment Council sees a 2027 deficit, which supports converter values.",
-  "source": "Trading Economics / Kitco",
-  "url": "https://tradingeconomics.com/commodity/platinum/news/612709",
-  "date": "2026-12-28"
- },
- {
-  "rank": 16,
-  "category": "PGMs & converters",
-  "headline": "Rhodium holds at $8,275 bid at Kitco; dealers quote about $8,850",
-  "detail": "Kitco's rhodium bid was unchanged Dec 29, and dailymetalprice.com and Trading Economics both show $8,850 flat, so converter rhodium values are steady this week.",
-  "source": "Kitco",
-  "url": "https://www.kitco.com/charts/rhodium",
-  "date": "2026-12-29"
- },
- {
-  "rank": 17,
+  "rank": 22,
   "category": "Aluminum & nickel",
-  "headline": "Nickel touches a one-year low in London",
-  "detail": "The LME nickel official cash price fell to $14,625 a ton Tuesday from $14,805 before Christmas; cheap nickel pressures stainless scrap prices.",
-  "source": "Kitco (Reuters)",
-  "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/aluminum-price-hits-18-month-low-squeeze-fades-surplus-looms",
-  "date": "2026-12-29"
- },
- {
-  "rank": 18,
-  "category": "Aluminum & nickel",
-  "headline": "Indonesian nickel miners send workers home awaiting 2027 permits",
-  "detail": "Several mines in Central Sulawesi paused while waiting on 2027 quota approvals, with Indonesia planning to cap 2027 ore output at 225-250 million tonnes. Tighter ore could firm nickel and stainless scrap prices.",
-  "source": "Shanghai Metals Market",
+  "headline": "Indonesian nickel miners send workers home while waiting on 2027 permits",
+  "detail": "Some mines in Banggai stopped while government output quotas are pending. A delay could tighten nickel ore supply early in 2027.",
+  "source": "SMM",
   "url": "https://news.metal.com/newscontent/3DJLDOWN6HPSHMRF6BOS4DPYOBPZY5TUBYEWGUI-smm-nickel-market-flash-banggai-nickel-miners-send-staff-home-pending-2027-rkab",
   "date": "2026-12-27"
  },
  {
-  "rank": 19,
-  "category": "Copper",
-  "headline": "China's copper stocks fall below 50,000 tons and spot premiums climb",
-  "detail": "Stockpiles in China's main regions dropped by about 24,000 tons in a week to under 50,000, versus over 190,000 a year ago, and Shanghai spot premiums rose, signaling tight metal heading into New Year.",
-  "source": "Shanghai Metals Market",
-  "url": "https://news.metal.com/newscontent/77JEGB5ALDQ4Y7TR37IVV46DKLPY3YBDHKPVPSY-holidays-in-china-and-ex-china-arrive-market-transactions-trend-calm-smm-copper-morning-meeting-summary",
-  "date": "2026-12-28"
+  "rank": 23,
+  "category": "Steel & iron ore",
+  "headline": "U.S. Steel lines up a $475 million upgrade at Gary Works",
+  "detail": "The new degasser will let Gary make more high-grade steel. More output at Gary means steady scrap and pig iron demand in our area.",
+  "source": "SMM",
+  "url": "https://news.metal.com/newscontent/NNA7BMVHM655B6N7L45UQWT2V6QXTPYS7VEUP3Y-smm-steel-us-steel-advances-7-billion-usd-us-project-pipeline-gary-works-adds-475-million-usd-rh-degasser",
+  "date": "2026-12-25"
  },
  {
-  "rank": 20,
-  "category": "Autos",
-  "headline": "US new-car sales head for their first yearly drop since 2022",
-  "detail": "Cox Automotive sees 2026 sales near 16.1 million, down about 1.6%, and J.D. Power puts December's annual sales pace at 16.2 million; fewer new cars means fewer end-of-life and production scrap flows over time.",
-  "source": "Ford Authority (Cox Automotive)",
-  "url": "https://fordauthority.com/2026/12/new-vehicle-sales-in-us-projected-to-fall-for-first-time-in-four-years/",
-  "date": "2026-12-23"
+  "rank": 24,
+  "category": "Construction",
+  "headline": "Home prices rise only 1.9% a year in October, with Chicago leading",
+  "detail": "Chicago posted the biggest gain of any big city. Slow price growth and high rates keep new building, and steel and copper use, soft.",
+  "source": "WRE News",
+  "url": "https://wrenews.com/sp-cotality-case-shiller-u-s-home-prices-rise-1-9-in-october-as-chicago-leads-and-inflation-outpaces-gains-for-17th-month/",
+  "date": "2026-12-29"
  },
  {
-  "rank": 21,
+  "rank": 25,
   "category": "Construction",
   "headline": "New home sales sink to the lowest since 2022",
-  "detail": "November sales fell 11% to a 562,000 yearly pace, about 26% below a year ago, and unsold supply rose to 10 months. Fewer homes being built means less copper wire, pipe and steel demand into 2027.",
-  "source": "StockAnalysis",
+  "detail": "Fewer new homes sold means fewer starts ahead, cutting demand for rebar, wire and pipe.",
+  "source": "Stock Analysis",
   "url": "https://stockanalysis.com/news/us-new-home-sales-november-2026/",
   "date": "2026-12-23"
  },
  {
-  "rank": 22,
-  "category": "China",
-  "headline": "China's scrap prices fall: copper down 900 yuan a ton, aluminum down up to 400",
-  "detail": "ScrapMonster's China index cut bare bright and #1/#2 copper by 900 yuan a ton on Dec 29 and aluminum grades by 200-400 yuan, tracking Shanghai futures lower.",
-  "source": "ScrapMonster",
-  "url": "https://www.scrapmonster.com/news/daily-scrap-metal-price-report/china-scrap-market-slide-copper-sheds-cny-900mt-aluminum-follows-2026-12-30/100811",
-  "date": "2026-12-29"
+  "rank": 26,
+  "category": "Autos",
+  "headline": "US new-car sales head for their first yearly drop since 2022",
+  "detail": "Fewer new cars sold means fewer trade-ins and slower plant output. Over time that means less factory scrap and fewer junk cars.",
+  "source": "Ford Authority",
+  "url": "https://fordauthority.com/2026/12/new-vehicle-sales-in-us-projected-to-fall-for-first-time-in-four-years/",
+  "date": "2026-12-23"
  },
  {
-  "rank": 23,
+  "rank": 27,
   "category": "China",
   "headline": "China lays out 2027 priorities: easier money, housing fixes, car buying",
-  "detail": "Beijing's ministries plan to keep monetary policy loose, steady the property market by matching land supply to unsold homes, and push auto consumption, but gave no big new stimulus figure, a mild plus for metals demand.",
+  "detail": "Beijing promised more support for its property market and car sales. Real stimulus would help demand for steel and copper.",
   "source": "CGTN",
   "url": "https://news.cgtn.com/news/2026-12-27/China-s-government-departments-outline-economic-priorities-for-2027-1TdtGJNWFgs/share_amp.html",
   "date": "2026-12-27"
  },
  {
-  "rank": 24,
-  "category": "China",
-  "headline": "China's factory profits slow sharply in November; car makers' profits down 28%",
-  "detail": "Industrial profits rose 14.8% for Jan-Nov but only 4.9% in November, with metal smelters' profits up 62% and auto makers' down 28.5%, a mixed signal for China's metal demand.",
-  "source": "Shanghai Metals Market",
-  "url": "https://news.metal.com/newscontent/RHF5RJBQRTNGHELI5F5JJBPRA4OD467ET7IFL4I-chinas-jan%E2%80%93nov-industrial-profits-rise-148-electronics-sector-profits-double",
-  "date": "2026-12-28"
- },
- {
-  "rank": 25,
+  "rank": 28,
   "category": "Tariffs & policy",
-  "headline": "Chip export bill becomes law Jan 1 without Trump's signature; China warns of retaliation",
-  "detail": "Trump said he would not sign but would let the bill take effect, and Beijing has warned of a response; any Chinese curbs on rare earths would hit carmakers and electronics.",
+  "headline": "Chip export bill becomes law Jan 1; China warns it may retaliate",
+  "detail": "China could answer with rare earth limits that hurt carmakers and electronics makers.",
   "source": "AZFamily",
   "url": "https://www.azfamily.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/?outputType=amp",
   "date": "2026-12-27"
  },
  {
-  "rank": 26,
-  "category": "Tariffs & policy",
-  "headline": "US and China extend their trade truce six months, to July 10",
-  "detail": "The two sides agreed to keep tariffs low and keep easing export limits, including on Chinese rare earths, instead of letting the truce run out January 10. That removes a big January risk for metals demand and factory activity.",
-  "source": "BNN Bloomberg",
-  "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
-  "date": "2026-12-23"
- },
- {
-  "rank": 27,
+  "rank": 29,
   "category": "Fed & dollar",
   "headline": "The dollar heads for its best year since 2022, up about 8%",
-  "detail": "The dollar index ended an eight-week winning streak at 106.06 on Christmas Eve but is still up about 8% for 2026 on Fed hikes; a strong dollar makes metals dearer for foreign buyers.",
+  "detail": "A strong dollar has been one reason gold and base metals ended the year lower.",
   "source": "24/7 Wall St.",
   "url": "https://247wallst.com/investing/2026/12/26/the-u-s-dollars-8-week-winning-streak-just-ended-its-best-year-since-2022-is-still-within-reach/",
   "date": "2026-12-26"
- },
- {
-  "rank": 28,
-  "category": "Gold & silver",
-  "headline": "Gold is on track for its worst year since 2013",
-  "detail": "Gold is down more than 16% this year and over 13% this quarter as markets price an 85% chance of a January Fed hike.",
-  "source": "Business Today (Reuters)",
-  "url": "https://www.businesstoday.com.my/2026/12/28/gold-heads-for-worst-annual-performance-since-2013-prices-slide-1/",
-  "date": "2026-12-28"
  }
 ]
