@@ -1,28 +1,14 @@
 [
  {
-  "when": "Thu Dec 31, 7:30am",
-  "event": "US weekly jobless claims",
-  "why": "Very low claims keep pressure on the Fed to raise rates.",
-  "source": "Xoomar calendar",
-  "url": "https://xoomar.com/markets/calendar"
- },
- {
   "when": "Fri Jan 1",
-  "event": "US markets closed for New Year's Day; 15% US tariff on refined copper starts; chip export law takes effect; threatened 50% US tariff on Canadian vehicles (no order signed as of Dec 31)",
-  "why": "The copper tariff should keep US copper and copper scrap prices above London; a Canadian car tariff would hit auto output.",
-  "source": "The White House; BNN Bloomberg",
-  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
- },
- {
-  "when": "Coming weeks (date not set)",
-  "event": "Commerce Department proposal to add more copper products to the tariffs",
-  "why": "If wire, tube or other copper products are added, US copper demand and scrap prices could move again.",
+  "event": "US markets closed for New Year's Day; 15% US tariff on refined copper, the Chinese car ban and the chip export law take effect; threatened 50% tariff on Canadian vehicles (no order seen as of Dec 31)",
+  "why": "The copper tariff should keep US copper and copper scrap above London; a Canadian car tariff would hit auto output.",
   "source": "The White House",
   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
  },
  {
   "when": "Sun Jan 3 (evening Central, usual timing, not confirmed)",
-  "event": "China Caixin manufacturing PMI (December)",
+  "event": "China RatingDog/S&P manufacturing PMI (December)",
   "why": "A second read on Chinese factories after the official index showed a third month of shrinking.",
   "source": "S&P Global",
   "url": "https://www.pmi.spglobal.com/"
@@ -30,9 +16,16 @@
  {
   "when": "Mon Jan 4, 9:00am (usual first-business-day release, not confirmed)",
   "event": "ISM manufacturing index (December)",
-  "why": "The first big US factory reading of the new year; factory activity drives demand for steel, aluminum and copper.",
+  "why": "The first big US factory reading of the year; factory activity drives demand for steel, aluminum and copper.",
   "source": "Institute for Supply Management",
   "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/"
+ },
+ {
+  "when": "Mon Jan 4, 9:00am (usual timing, not confirmed)",
+  "event": "US construction spending (November)",
+  "why": "Shows whether building is still slowing, a guide to rebar, wire and pipe demand.",
+  "source": "US Census Bureau",
+  "url": "https://www.census.gov/construction/c30/current/index.html"
  },
  {
   "when": "Mon Jan 4 (usual Monday release, time not confirmed)",
@@ -42,11 +35,32 @@
   "url": "https://www.steel.org/industry-data/"
  },
  {
+  "when": "Mon Jan 4 (first trading day)",
+  "event": "COMEX and LME trading resumes with the copper tariff in force",
+  "why": "The first full session under the tariff shows whether the $6 copper price and the US premium over London hold.",
+  "source": "Kavi Market Brief",
+  "url": "https://kavimarketbrief.substack.com/p/market-brief-dec-31-2026-priced-for"
+ },
+ {
+  "when": "Tue Jan 5",
+  "event": "Comments due on USTR's proposed Section 301 overcapacity tariffs (up to 15% on EU, Japan, Korea and others; up to 40% on China)",
+  "why": "New tariffs on imported cars and parts would change auto output and costs.",
+  "source": "Foley & Lardner via National Law Review",
+  "url": "https://natlawreview.com/article/foley-automotive-update-december-2026"
+ },
+ {
   "when": "First week of January (usual timing, not confirmed)",
   "event": "January US ferrous scrap trade settles (shredded, busheling, HMS)",
-  "why": "Sets what Midwest mills pay for scrap for the month; firm coil prices argue for steady to higher numbers.",
-  "source": "Fastmarkets",
-  "url": "https://www.fastmarkets.com/insights/us-scrap-trends-outlook-december-2026/"
+  "why": "Sets what Midwest mills pay for scrap this month; SteelOrbis expects US prices to keep rising into early 2027.",
+  "source": "SteelOrbis",
+  "url": "https://www.steelorbis.com/steel-news/latest-news/steelorbis-year-end-review-same-scrap-three-price-stories-how-the-us-turkey-and-europe-priced-ferrous-scrap-in-2026-1501173.htm"
+ },
+ {
+  "when": "Thu Jan 7, 7:30am (usual schedule, not confirmed)",
+  "event": "US weekly jobless claims",
+  "why": "Very low claims keep pressure on the Fed to raise rates.",
+  "source": "US Department of Labor",
+  "url": "https://www.dol.gov/ui/data.pdf"
  },
  {
   "when": "Fri Jan 8, 7:30am (usual schedule, not confirmed)",
@@ -61,5 +75,12 @@
   "why": "If the pause isn't extended, supply worries for magnets and chips could jolt car and electronics makers.",
   "source": "Tech Times (Reuters)",
   "url": "https://www.techtimes.com/articles/332976/20261224/china-weighs-rare-earth-curbs-reaching-foreign-made-chip-tools-over-us-bill.htm"
+ },
+ {
+  "when": "Coming weeks (date not set)",
+  "event": "Commerce Department proposal to add more copper products to the tariffs",
+  "why": "If wire, tube or scrap-related products are added, US copper and scrap prices could move again.",
+  "source": "The White House",
+  "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
  }
 ]
